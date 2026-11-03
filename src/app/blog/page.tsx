@@ -19,6 +19,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "punnamada-lake-speed-boat-ride-alleppey",
+    title: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
+    excerpt:
+      "Short on time in Alleppey? Experience the pulse of Kerala's boat racing heritage with a 10-minute speed boat sprint down the official 1.4 km Nehru Trophy race track on Punnamada Lake.",
+    date: "November 2026",
+    readTime: "7 min read",
+    category: "Lake & Heritage",
+    image: "/punnamada_lake_speed_boat.jpg",
+    imageAlt: "Speed boat gliding across Punnamada Lake along the Nehru Trophy race track in Alleppey",
+  },
+  {
     slug: "kainakary-village-canal-speed-boat-tour",
     title: "Kainakary Village Backwater Guide: Canals, Paddy Fields & Speed Boat Tour (2026)",
     excerpt:
