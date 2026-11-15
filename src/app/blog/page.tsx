@@ -19,6 +19,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "how-to-book-speed-boat-alleppey",
+    title: "How to Book a Speed Boat in Alleppey: Jetty Arrival, Parking & Direct Operator Tips (2026)",
+    excerpt:
+      "Planning a speed boat trip in Alleppey? Avoid 30–40% broker markups at Finishing Point. Get our local arrival checklist, parking guide, UPI tips, and direct operator booking guide.",
+    date: "November 2026",
+    readTime: "7 min read",
+    category: "Booking Guide",
+    image: "/alleppey_speedboat_booking_guide.jpg",
+    imageAlt: "Private speed boat docked cleanly at Finishing Point jetty in Alleppey, Kerala — arrival and direct booking guide",
+  },
+  {
     slug: "punnamada-lake-speed-boat-ride-alleppey",
     title: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
     excerpt:
