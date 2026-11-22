@@ -166,7 +166,7 @@ function DesktopCalendarDropdown({ open, onClose, anchorRef, popupRef, children 
     window.addEventListener('resize', pos);
     window.addEventListener('scroll', pos, true);
     return () => { window.removeEventListener('resize', pos); window.removeEventListener('scroll', pos, true); };
-  }, [open, anchorRef, popupRef, popupRef.current]);
+  }, [open, anchorRef, popupRef]);
 
   if (!open || typeof document === 'undefined') return null;
   return createPortal(

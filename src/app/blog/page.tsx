@@ -19,6 +19,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "best-time-of-day-speed-boat-alleppey",
+    title: "Best Time of Day for a Speed Boat Ride in Alleppey: Morning vs Sunset (2026 Guide)",
+    excerpt:
+      "Planning your backwater cruise? Discover why 6:30–8:30 AM sunrise mist and 4:30–6:30 PM golden hour are the best times for speed boating in Alleppey, plus Kerala Maritime Board curfew rules.",
+    date: "November 2026",
+    readTime: "7 min read",
+    category: "Timings & Planning Guide",
+    image: "/alleppey_best_time_of_day_speedboat.jpg",
+    imageAlt: "Speed boat cruising across Alleppey backwaters during golden hour sunset",
+  },
+  {
     slug: "how-to-book-speed-boat-alleppey",
     title: "How to Book a Speed Boat in Alleppey: Jetty Arrival, Parking & Direct Operator Tips (2026)",
     excerpt:

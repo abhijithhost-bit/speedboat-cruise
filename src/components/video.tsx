@@ -160,7 +160,7 @@ export default function Video({
         // params.append("origin", typeof window !== 'undefined' ? window.location.origin : '');
 
         return `https://www.youtube.com/embed/${playbackId}?${params.toString()}`;
-    }, [playbackId, loop, controls, startTime]);
+    }, [playbackId, loop, controls, startTime, autoplay, muted]);
 
     return (
         <div style={containerStyle} className={className}>
