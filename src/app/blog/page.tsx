@@ -19,6 +19,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-vs-kumarakom",
+    title: "Alleppey vs Kumarakom: Which Backwater Destination Is Better?",
+    excerpt:
+      "Choosing between Alleppey and Kumarakom for your Kerala backwater trip? Compare narrow village canals vs wide Vembanad Lake resorts, boat rates, Kochi access, and day-trip value.",
+    date: "November 2026",
+    readTime: "9 min read",
+    category: "Destination Comparison",
+    image: "/blog/alleppey-vs-kumarakom.jpg",
+    imageAlt: "Private speed boat gliding from palm-lined Alleppey canals onto open Vembanad Lake toward Kumarakom",
+  },
+  {
     slug: "best-time-of-day-speed-boat-alleppey",
     title: "Best Time of Day for a Speed Boat Ride in Alleppey: Morning vs Sunset (2026 Guide)",
     excerpt:
