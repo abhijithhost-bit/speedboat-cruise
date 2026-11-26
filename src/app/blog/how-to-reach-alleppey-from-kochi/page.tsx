@@ -513,10 +513,12 @@ export default function HowToReachAlleppeyFromKochiPage() {
               <h2 className="text-lg font-bold text-gray-900 mb-4">Continue Planning Your Trip</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {[
+                  { href: "/blog/alleppey-vs-kumarakom", label: "Alleppey vs Kumarakom Guide" },
                   { href: "/blog/alleppey-1-day-trip-itinerary", label: "Alleppey 1-Day Itinerary" },
                   { href: "/blog/alleppey-speed-boat-cost-price-guide-2026", label: "Speed Boat Cost Guide 2026" },
                   { href: "/blog/best-time-to-visit-alleppey-backwaters", label: "Best Time to Visit Alleppey" },
                   { href: "/blog/alleppey-speed-boat-routes-guide", label: "Speed Boat Routes Explained" },
+                  { href: "/blog/how-to-book-speed-boat-alleppey", label: "How to Book a Speed Boat in Alleppey" },
                 ].map((link) => (
                   <Link
                     key={link.href}

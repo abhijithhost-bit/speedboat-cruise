@@ -586,7 +586,13 @@ export default function AlleppeyOneDayItineraryPage() {
               <h3 className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-4">
                 Recommended Reading for Your Alleppey Trip
               </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <Link
+                  href="/blog/alleppey-vs-kumarakom"
+                  className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-all text-xs font-semibold text-gray-700 hover:text-emerald-700 hover:shadow-sm"
+                >
+                  🌴 Alleppey vs Kumarakom: Which Wins for Day Trips? →
+                </Link>
                 <Link
                   href="/blog/alleppey-speed-boat-routes-guide"
                   className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-all text-xs font-semibold text-gray-700 hover:text-emerald-700 hover:shadow-sm"

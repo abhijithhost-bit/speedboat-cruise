@@ -166,6 +166,9 @@ export default function ThingsToDo() {
             <div className="mt-12 pt-8 border-t border-gray-200">
               <h3 className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-4">Related Articles</h3>
               <div className="flex flex-col sm:flex-row gap-4">
+                <Link href="/blog/alleppey-vs-kumarakom" className="flex-1 p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-colors text-sm font-medium text-gray-700 hover:text-emerald-700">
+                  Alleppey vs Kumarakom — Which Is Better? →
+                </Link>
                 <Link href="/blog/speed-boat-vs-houseboat-alleppey" className="flex-1 p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-colors text-sm font-medium text-gray-700 hover:text-emerald-700">
                   Speed Boat vs Houseboat — Which is Better? →
                 </Link>
