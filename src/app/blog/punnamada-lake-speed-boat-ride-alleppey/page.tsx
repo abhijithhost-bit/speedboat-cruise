@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
   title: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
@@ -691,6 +692,8 @@ export default function PunnamadaLakeSpeedBoatGuidePage() {
           </div>
         </div>
       </article>
+
+      <SubpageFooter />
     </main>
   );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
   title: "Alleppey Speed Boat Cost & Price Guide 2026",
@@ -111,15 +112,17 @@ export default function BlogPost() {
         </div>
       </article>
 
-      {/* Footer */}
-      <footer className="container mx-auto px-4 sm:px-6 mt-20 pt-8 border-t border-gray-100 text-center text-sm text-gray-500">
+      {/* Back link */}
+      <div className="container mx-auto px-4 sm:px-6 mt-20 pb-8 text-center text-sm text-gray-500">
         <Link href="/blog" className="hover:text-emerald-600 transition-colors inline-flex items-center gap-2">
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
           Back to all articles
         </Link>
-      </footer>
+      </div>
+
+      <SubpageFooter />
     </main>
   );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
   title: "How to Book a Speed Boat in Alleppey: Jetty Arrival, Parking & Direct Operator Tips (2026)",
@@ -743,6 +744,8 @@ export default function HowToBookSpeedBoatAlleppeyPage() {
           </div>
         </div>
       </article>
+
+      <SubpageFooter />
     </main>
   );
 }

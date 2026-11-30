@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions | Speed Boat Cruise Alleppey",
@@ -110,6 +111,13 @@ export default function TermsAndConditionsPage() {
                     </div>
                   </div>
                 </div>
+                <p className="mt-4 text-sm text-gray-700">
+                  For full details on refund timelines, rescheduling, and no-shows, please see our dedicated{" "}
+                  <Link href="/cancellation-and-refund" className="text-emerald-700 font-semibold underline hover:text-emerald-800">
+                    Cancellation &amp; Refund Policy
+                  </Link>
+                  .
+                </p>
               </div>
 
               {/* 3. Safety & Conduct */}
@@ -215,19 +223,7 @@ export default function TermsAndConditionsPage() {
         </div>
       </section>
 
-      {/* Footer nav */}
-      <footer className="border-t border-gray-100 py-8 text-center text-sm text-gray-500">
-        <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
-          <Link href="/" className="hover:text-emerald-600 transition-colors">Home</Link>
-          <Link href="/about" className="hover:text-emerald-600 transition-colors">About</Link>
-          <Link href="/gallery" className="hover:text-emerald-600 transition-colors">Gallery</Link>
-          <Link href="/blog" className="hover:text-emerald-600 transition-colors">Blog</Link>
-          <Link href="/contact" className="hover:text-emerald-600 transition-colors">Contact</Link>
-          <Link href="/privacy-policy" className="hover:text-emerald-600 transition-colors">Privacy Policy</Link>
-          <Link href="/terms-and-conditions" className="hover:text-emerald-600 transition-colors">Terms of Service</Link>
-        </div>
-        <p className="mt-4">© {new Date().getFullYear()} Speed Boat Cruise Alleppey. All rights reserved.</p>
-      </footer>
+      <SubpageFooter />
     </main>
   );
 }

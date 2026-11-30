@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
   title: "Contact Us | Speed Boat Cruise Alleppey",
@@ -120,7 +121,7 @@ export default function ContactPage() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2 text-center">Finishing Point, Alappuzha</h3>
+              <h2 className="text-xl font-bold text-gray-900 mb-2 text-center">Finishing Point, Alappuzha</h2>
               <p className="text-sm text-gray-500 mb-8 text-center max-w-xs">Click below to view our exact departure location on Google Maps.</p>
               <a
                 href="https://share.google/0dp8xJCrAQLo0HVdQ"
@@ -192,19 +193,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Footer nav */}
-      <footer className="border-t border-gray-100 py-8 text-center text-sm text-gray-500">
-        <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
-          <Link href="/" className="hover:text-emerald-600 transition-colors">Home</Link>
-          <Link href="/about" className="hover:text-emerald-600 transition-colors">About</Link>
-          <Link href="/gallery" className="hover:text-emerald-600 transition-colors">Gallery</Link>
-          <Link href="/blog" className="hover:text-emerald-600 transition-colors">Blog</Link>
-          <Link href="/contact" className="hover:text-emerald-600 transition-colors">Contact</Link>
-          <Link href="/privacy-policy" className="hover:text-emerald-600 transition-colors">Privacy Policy</Link>
-          <Link href="/terms-and-conditions" className="hover:text-emerald-600 transition-colors">Terms of Service</Link>
-        </div>
-        <p className="mt-4">© {new Date().getFullYear()} Speed Boat Cruise Alleppey. All rights reserved.</p>
-      </footer>
+      <SubpageFooter />
     </main>
   );
 }

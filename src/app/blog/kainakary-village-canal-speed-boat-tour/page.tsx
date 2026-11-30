@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
   title: "Kainakary Village Backwater Guide: Canals, Paddy Fields & Speed Boat Tour (2026)",
@@ -702,6 +703,8 @@ export default function KainakaryVillageSpeedBoatGuidePage() {
           </div>
         </div>
       </article>
+
+      <SubpageFooter />
     </main>
   );
 }
