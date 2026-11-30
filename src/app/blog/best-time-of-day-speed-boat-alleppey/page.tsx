@@ -472,7 +472,15 @@ export default function BestTimeOfDaySpeedBoatAlleppeyPage() {
                 4. Midday Cruising (11:00 AM – 3:00 PM): Heat, Shade &amp; Fast Sprints
               </h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Many travelers arrive in Alleppey by cab or train from Kochi around noon and want to jump onto the water immediately. Can you take a speed boat during the middle of the day?
+                Many travelers arrive in Alleppey by cab or train from{" "}
+                <Link href="/blog/how-to-reach-alleppey-from-kochi" className="text-emerald-700 font-semibold underline">
+                  Kochi
+                </Link>{" "}
+                around noon—or drive down by early afternoon along the{" "}
+                <Link href="/blog/munnar-to-alleppey-distance-route-guide" className="text-emerald-700 font-semibold underline">
+                  Munnar to Alleppey route
+                </Link>
+                —and want to jump onto the water immediately. Can you take a speed boat during the middle of the day?
               </p>
 
               <p className="text-gray-700 leading-relaxed mb-4">

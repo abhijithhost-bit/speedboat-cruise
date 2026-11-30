@@ -588,6 +588,18 @@ export default function AlleppeyOneDayItineraryPage() {
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <Link
+                  href="/blog/munnar-to-alleppey-distance-route-guide"
+                  className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-all text-xs font-semibold text-gray-700 hover:text-emerald-700 hover:shadow-sm"
+                >
+                  ⛰️ Munnar to Alleppey: Distance, Route &amp; Cab Guide →
+                </Link>
+                <Link
+                  href="/blog/how-to-reach-alleppey-from-kochi"
+                  className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-all text-xs font-semibold text-gray-700 hover:text-emerald-700 hover:shadow-sm"
+                >
+                  🚗 How to Reach Alleppey from Kochi &amp; COK →
+                </Link>
+                <Link
                   href="/blog/alleppey-vs-kumarakom"
                   className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 transition-all text-xs font-semibold text-gray-700 hover:text-emerald-700 hover:shadow-sm"
                 >

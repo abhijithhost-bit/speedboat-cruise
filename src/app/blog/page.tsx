@@ -19,6 +19,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "munnar-to-alleppey-distance-route-guide",
+    title: "Munnar to Alleppey: Distance, Best Route, Cab & Bus Guide (2026–2027)",
+    excerpt:
+      "Planning the classic hills-to-backwaters trip from Munnar to Alleppey? Compare all 4 road routes (160–195+ km), cab & KSRTC bus fares, waterfall stops, and afternoon speed boat slots.",
+    date: "November 2026",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/munnar-to-alleppey-distance-route-guide.jpg",
+    imageAlt: "Private white speed boat gliding across palm-fringed Alleppey backwater canals with misty green hills on the horizon",
+  },
+  {
     slug: "alleppey-vs-kumarakom",
     title: "Alleppey vs Kumarakom: Which Backwater Destination Is Better?",
     excerpt:

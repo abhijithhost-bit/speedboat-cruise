@@ -448,9 +448,13 @@ export default function AlleppeyVsKumarakomPage() {
                     🚆 Direct Highway &amp; Rail Access (Zero Detours)
                   </h3>
                   <p className="text-sm text-gray-700 leading-relaxed">
-                    Alleppey sits directly along <strong>NH66</strong> (~53 km / 1.5 hours from Kochi) and boasts its own railway station (<strong>Alappuzha / ALLP</strong>), just ~3 km from Finishing Point Jetty. Kumarakom has no railway station—train passengers must disembark at Kottayam (~16 km away) and hire a separate cab. For Kochi-to-Alleppey cab fares and timings, see our{" "}
+                    Alleppey sits directly along <strong>NH66</strong> (~53 km / 1.5 hours from Kochi) and boasts its own railway station (<strong>Alappuzha / ALLP</strong>), just ~3 km from Finishing Point Jetty. Kumarakom has no railway station—train passengers must disembark at Kottayam (~16 km away) and hire a separate cab. For cab fares and timings, see our{" "}
                     <Link href="/blog/how-to-reach-alleppey-from-kochi" className="text-emerald-700 font-semibold underline">
                       Kochi to Alleppey travel guide
+                    </Link>{" "}
+                    or our{" "}
+                    <Link href="/blog/munnar-to-alleppey-distance-route-guide" className="text-emerald-700 font-semibold underline">
+                      Munnar to Alleppey route guide
                     </Link>
                     .
                   </p>

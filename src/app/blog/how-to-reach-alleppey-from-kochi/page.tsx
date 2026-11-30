@@ -513,6 +513,7 @@ export default function HowToReachAlleppeyFromKochiPage() {
               <h2 className="text-lg font-bold text-gray-900 mb-4">Continue Planning Your Trip</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {[
+                  { href: "/blog/munnar-to-alleppey-distance-route-guide", label: "Munnar to Alleppey: Distance & Routes" },
                   { href: "/blog/alleppey-vs-kumarakom", label: "Alleppey vs Kumarakom Guide" },
                   { href: "/blog/alleppey-1-day-trip-itinerary", label: "Alleppey 1-Day Itinerary" },
                   { href: "/blog/alleppey-speed-boat-cost-price-guide-2026", label: "Speed Boat Cost Guide 2026" },
