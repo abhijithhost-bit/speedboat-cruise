@@ -352,8 +352,8 @@ export default function HowToBookSpeedBoatAlleppeyPage() {
               <ul className="list-disc pl-5 space-y-2 text-gray-700 text-sm mb-6">
                 <li><strong>Distance from Alleppey Railway Station (ALLP):</strong> Approx. 4.5 km (12–15 minutes by autorickshaw or taxi).</li>
                 <li><strong>Distance from KSRTC Central Bus Stand:</strong> Approx. 2.5 km (7–10 minutes).</li>
-                <li><strong>Distance from Alleppey Beach &amp; Lighthouse:</strong> Approx. 5.5 km (15–18 minutes).</li>
-                <li><strong>Distance from Marari Beach:</strong> Approx. 18 km (30–35 minutes via NH66).</li>
+                <li><strong>Distance from <Link href="/blog/alleppey-beach-vs-marari-beach-guide" className="text-emerald-700 font-semibold underline">Alleppey Beach &amp; Lighthouse</Link>:</strong> Approx. 5.5 km (15–18 minutes).</li>
+                <li><strong>Distance from <Link href="/blog/alleppey-beach-vs-marari-beach-guide" className="text-emerald-700 font-semibold underline">Marari Beach</Link>:</strong> Approx. 13–18 km (25–35 minutes via NH66 / coastal road).</li>
               </ul>
             </div>
 

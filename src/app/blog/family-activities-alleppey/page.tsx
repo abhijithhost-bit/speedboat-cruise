@@ -97,9 +97,15 @@ export default function FamilyActivitiesAlleppey() {
                 title: "3. Visit the Alleppey Beach and Lighthouse",
                 content: (
                   <div className="space-y-3 text-sm text-gray-600">
-                    <p>After your backwater tour, head to the Alleppey Beach (Alappuzha Beach). It&apos;s incredibly family-friendly with a long sandy shore.</p>
+                    <p>
+                      After your backwater tour, head to the Alleppey Beach (Alappuzha Beach) or take a quieter trip north to{" "}
+                      <Link href="/blog/alleppey-beach-vs-marari-beach-guide" className="text-emerald-700 font-semibold underline">
+                        Marari Beach
+                      </Link>
+                      . Both are family-friendly with wide sandy shores.
+                    </p>
                     <ul className="space-y-2 text-gray-700 list-disc pl-5">
-                      <li>Climb the historic Alleppey Lighthouse (open in the afternoons) for a panoramic view of the coast and the backwaters.</li>
+                      <li>Climb the historic Alleppey Lighthouse (Tue–Sun, mornings and 2:00–5:30 PM) for a panoramic view of the coast and the backwaters.</li>
                       <li>Enjoy a safe sunset walk by the old pier.</li>
                     </ul>
                   </div>

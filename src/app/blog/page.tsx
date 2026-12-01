@@ -20,6 +20,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-beach-vs-marari-beach-guide",
+    title: "Alleppey Beach vs Marari Beach: Lighthouse, Sunset & Backwater Guide",
+    excerpt:
+      "Choosing between Alleppey Beach and Marari Beach? Compare atmospheres, 1862 Lighthouse timings (closed Mondays) & fees, Marari resort transfers, and half-day backwater speed boat combos.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Coastal & Beaches",
+    image: "/blog/alleppey-beach-vs-marari-beach-guide.jpg",
+    imageAlt: "Golden-hour sunset over coconut-lined Alleppey and Marari coastline with a red-and-white lighthouse beside tranquil Kerala backwaters",
+  },
+  {
     slug: "munnar-to-alleppey-distance-route-guide",
     title: "Munnar to Alleppey: Distance, Best Route, Cab & Bus Guide (2026–2027)",
     excerpt:

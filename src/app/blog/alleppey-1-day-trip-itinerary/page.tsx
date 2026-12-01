@@ -414,7 +414,10 @@ export default function AlleppeyOneDayItineraryPage() {
                       </div>
                       <div className="p-3 bg-gray-50 rounded-lg border border-gray-200">
                         <strong className="text-gray-900 block mb-1">Option B: Alleppey Beach Walk</strong>
-                        Stroll along the historic 150-year-old dilapidated sea pier, savor hot roadside spiced bhajis, and watch the sun dip into the Arabian Sea.
+                        Stroll along the historic 150-year-old sea pier, savor hot roadside spiced bhajis, and watch the sun dip into the Arabian Sea. Compare{" "}
+                        <Link href="/blog/alleppey-beach-vs-marari-beach-guide" className="text-emerald-700 underline font-semibold">
+                          Alleppey Beach vs Marari Beach
+                        </Link>.
                       </div>
                     </div>
                   </div>
