@@ -66,7 +66,7 @@ export default function Home() {
             "aggregateRating": {
               "@type": "AggregateRating",
               "ratingValue": "5.0",
-              "reviewCount": "221"
+              "reviewCount": "232"
             }
           })
         }}
@@ -91,7 +91,7 @@ export default function Home() {
                   </svg>
                 ))}
               </span>
-              <span className="text-white text-xs font-semibold">5.0 · 221+ Google Reviews</span>
+              <span className="text-white text-xs font-semibold">5.0 · 232+ Google Reviews</span>
               <span className="w-1 h-1 rounded-full bg-white/40" />
               <span className="flex items-center gap-1 text-emerald-300 text-xs font-semibold">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -376,7 +376,7 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm text-gray-500 font-medium">
-                  <span className="text-gray-700 font-semibold">221+ reviews</span> on Google
+                  <span className="text-gray-700 font-semibold">232+ reviews</span> on Google
                 </p>
               </div>
 

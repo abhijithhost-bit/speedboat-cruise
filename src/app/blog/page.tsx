@@ -20,6 +20,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "pathiramanal-island-alleppey-boat-guide",
+    title: "Pathiramanal Island Alleppey: Boat Guide, Timings & Birdwatching",
+    excerpt:
+      "Visiting Pathiramanal Island on Vembanad Lake? Compare Finishing Point vs Muhamma jetty, private speed boat vs ferry times, migratory bird species, and island visitor tips.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Island & Wildlife",
+    image: "/blog/pathiramanal-island-alleppey-boat-guide.jpg",
+    imageAlt: "Private white speed boat cruising across calm morning waters of Vembanad Lake toward lush green Pathiramanal Island with migratory birds flying overhead",
+  },
+  {
     slug: "alleppey-beach-vs-marari-beach-guide",
     title: "Alleppey Beach vs Marari Beach: Lighthouse, Sunset & Backwater Guide",
     excerpt:

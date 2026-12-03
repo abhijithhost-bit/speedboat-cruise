@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Speed Boat in Alleppey | #1 Private Backwater Speed Boat Cruise",
     description:
-      "Experience the thrill of a private speed boat in Alleppey's stunning backwaters. 10-min, 30-min & 1-hour packages available. 5★ on Google with 221+ reviews.",
+      "Experience the thrill of a private speed boat in Alleppey's stunning backwaters. 10-min, 30-min & 1-hour packages available. 5★ on Google with 232+ reviews.",
     url: siteUrl,
     siteName: "Speed Boat Cruise Alleppey",
     locale: "en_IN",
@@ -135,7 +135,7 @@ export default function RootLayout({
               "aggregateRating": {
                 "@type": "AggregateRating",
                 "ratingValue": "5.0",
-                "reviewCount": "221",
+                "reviewCount": "232",
                 "bestRating": "5",
                 "worstRating": "1"
               },

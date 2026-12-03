@@ -20,7 +20,7 @@ const BookingCTA = () => (
   <div className="my-10 bg-emerald-50 border border-emerald-200 rounded-2xl p-6 sm:p-8 text-center">
     <p className="text-sm text-emerald-700 font-semibold uppercase tracking-widest mb-2">Book the Speed Boat Experience</p>
     <h3 className="text-xl font-bold text-gray-900 mb-3">Private Speed Boat Rides in Alleppey</h3>
-    <p className="text-gray-600 text-sm mb-5">10 min · 30 min · 1 hour · Rated 5.0 ★ · 221+ reviews</p>
+    <p className="text-gray-600 text-sm mb-5">10 min · 30 min · 1 hour · Rated 5.0 ★ · 232+ reviews</p>
     <a
       href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey."
       target="_blank"
