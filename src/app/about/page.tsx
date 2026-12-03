@@ -152,7 +152,7 @@ export default function AboutPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
-                  href="https://wa.me/917012761588?text=Hi!%20I%20read%20about%20you%20and%20would%20love%20to%20book%20a%20speed%20boat%20ride%20in%20Alleppey!"
+                  href="https://wa.me/919947753154?text=Hi!%20I%20read%20about%20you%20and%20would%20love%20to%20book%20a%20speed%20boat%20ride%20in%20Alleppey!"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105"
@@ -162,11 +162,11 @@ export default function AboutPage() {
                   </svg>
                   Book on WhatsApp
                 </a>
-                <a href="tel:+917012761588" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl border-2 border-gray-300 hover:border-emerald-500 text-gray-700 font-bold text-sm transition-all">
+                <a href="tel:+919947753154" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl border-2 border-gray-300 hover:border-emerald-500 text-gray-700 font-bold text-sm transition-all">
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
-                  Call +91 70127 61588
+                  Call +91 99477 53154
                 </a>
               </div>
             </div>

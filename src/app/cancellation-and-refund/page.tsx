@@ -210,12 +210,12 @@ export default function CancellationAndRefundPage() {
                 <div className="space-y-1.5 text-sm text-gray-700">
                   <p>
                     <strong>WhatsApp / Call:</strong>{" "}
-                    <a href="tel:+917012761588" className="text-emerald-600 hover:underline font-medium">
-                      +91 70127 61588
-                    </a>{" "}
-                    /{" "}
                     <a href="tel:+919947753154" className="text-emerald-600 hover:underline font-medium">
                       +91 99477 53154
+                    </a>{" "}
+                    /{" "}
+                    <a href="tel:+917012761588" className="text-emerald-600 hover:underline font-medium">
+                      +91 70127 61588
                     </a>
                   </p>
                   <p>
@@ -235,7 +235,7 @@ export default function CancellationAndRefundPage() {
                 <p className="text-gray-700 font-medium mb-2">Need to modify or cancel a booking?</p>
                 <p className="text-sm text-gray-600 mb-5">Message us on WhatsApp for the fastest response.</p>
                 <a
-                  href="https://wa.me/917012761588?text=Hi!%20I%20have%20a%20question%20about%20cancellation%20or%20rescheduling%20my%20booking."
+                  href="https://wa.me/919947753154?text=Hi!%20I%20have%20a%20question%20about%20cancellation%20or%20rescheduling%20my%20booking."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105"

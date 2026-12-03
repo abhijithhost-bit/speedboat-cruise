@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Speed Boat Cruise Alleppey",
     description:
-      "Book your private speed boat ride in Alleppey. Call +91 70127 61588 or WhatsApp us. Located at Finishing Point, Alappuzha, Kerala.",
+      "Book your private speed boat ride in Alleppey. Call +91 99477 53154 or WhatsApp us. Located at Finishing Point, Alappuzha, Kerala.",
     url: "https://speedboatalleppey.com/contact",
     images: [{ url: "https://speedboatalleppey.com/og-image.jpg", width: 1200, height: 630 }],
   },
@@ -59,7 +59,7 @@ export default function ContactPage() {
           <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16">
             {/* WhatsApp */}
             <a
-              href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Could%20you%20share%20availability%20and%20pricing%3F"
+              href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Could%20you%20share%20availability%20and%20pricing%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex flex-col items-center text-center gap-4 p-8 rounded-2xl border border-gray-200 hover:border-emerald-400/60 hover:shadow-lg hover:shadow-emerald-500/10 transition-all duration-300 hover:-translate-y-1 bg-white"
@@ -71,7 +71,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <p className="text-xs text-gray-500 uppercase tracking-widest font-bold mb-1">WhatsApp</p>
-                <p className="text-xl font-bold text-gray-900">+91 70127 61588</p>
+                <p className="text-xl font-bold text-gray-900">+91 99477 53154</p>
                 <p className="text-sm text-emerald-600 font-medium mt-1">Instant reply · Book here</p>
               </div>
             </a>
@@ -88,8 +88,8 @@ export default function ContactPage() {
               <div className="flex flex-col items-center">
                 <p className="text-xs text-gray-500 uppercase tracking-widest font-bold mb-1">Call Us</p>
                 <div className="flex flex-col gap-1 my-1">
-                  <a href="tel:+917012761588" className="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">+91 70127 61588</a>
                   <a href="tel:+919947753154" className="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">+91 99477 53154</a>
+                  <a href="tel:+917012761588" className="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">+91 70127 61588</a>
                 </div>
                 <p className="text-sm text-gray-500 font-medium mt-1">Open 6:00 AM – 6:30 PM</p>
               </div>
@@ -178,7 +178,7 @@ export default function ContactPage() {
               </div>
 
               <a
-                href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Could%20you%20share%20availability%20and%20pricing%3F"
+                href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Could%20you%20share%20availability%20and%20pricing%3F"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-3 w-full py-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm uppercase tracking-wider transition-all hover:scale-[1.02] shadow-lg shadow-green-500/20"

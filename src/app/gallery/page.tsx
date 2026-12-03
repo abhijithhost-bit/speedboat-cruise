@@ -118,7 +118,7 @@ export default function GalleryPage() {
             <h2 className="text-xl font-bold text-gray-900 mb-2">Rode with us? Share your photos!</h2>
             <p className="text-gray-600 text-sm mb-6">Send us your best shots on WhatsApp — we love featuring our guests&apos; moments.</p>
             <a
-              href="https://wa.me/917012761588?text=Hi!%20I%20rode%20with%20you%20and%20wanted%20to%20share%20some%20photos%20from%20the%20trip!"
+              href="https://wa.me/919947753154?text=Hi!%20I%20rode%20with%20you%20and%20wanted%20to%20share%20some%20photos%20from%20the%20trip!"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105"
@@ -134,7 +134,7 @@ export default function GalleryPage() {
           <div className="max-w-2xl mx-auto text-center mt-10">
             <p className="text-gray-500 text-sm mb-4">Ready to create your own memories?</p>
             <a
-              href="https://wa.me/917012761588?text=Hi!%20I%20saw%20your%20gallery%20and%20would%20love%20to%20book%20a%20speed%20boat%20in%20Alleppey!"
+              href="https://wa.me/919947753154?text=Hi!%20I%20saw%20your%20gallery%20and%20would%20love%20to%20book%20a%20speed%20boat%20in%20Alleppey!"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm uppercase tracking-wider transition-all hover:scale-105 shadow-lg shadow-emerald-500/20"

@@ -77,7 +77,7 @@ const QuickDispatchSpotlight = () => (
 
       <div className="pt-2 flex flex-col sm:flex-row gap-3">
         <a
-          href="https://wa.me/917012761588?text=Hi!%20I'm%20planning%20a%20speed%20boat%20ride%20in%20Alleppey%20and%20want%20to%20reserve%20a%20morning/sunset%20slot."
+          href="https://wa.me/919947753154?text=Hi!%20I'm%20planning%20a%20speed%20boat%20ride%20in%20Alleppey%20and%20want%20to%20reserve%20a%20morning/sunset%20slot."
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 text-center py-3 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:scale-[1.02] flex items-center justify-center gap-2"
@@ -691,7 +691,7 @@ export default function BestTimeOfDaySpeedBoatAlleppeyPage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20reserve%20a%20private%20speed%20boat%20slot%20in%20Alleppey."
+                    href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20reserve%20a%20private%20speed%20boat%20slot%20in%20Alleppey."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

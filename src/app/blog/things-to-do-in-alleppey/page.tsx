@@ -22,7 +22,7 @@ const BookingCTA = () => (
     <h3 className="text-xl font-bold text-gray-900 mb-3">Book a Private Speed Boat in Alleppey</h3>
     <p className="text-gray-600 text-sm mb-5">Rated 5.0 ★ on Google · 221+ reviews · Free 24h cancellation</p>
     <a
-      href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Can%20you%20share%20availability%3F"
+      href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Can%20you%20share%20availability%3F"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105"

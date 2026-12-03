@@ -79,7 +79,7 @@ const BeachBackwaterSpotlight = () => (
 
       <div className="pt-2 flex flex-col sm:flex-row gap-3">
         <a
-          href="https://wa.me/917012761588?text=Hi!%20I%20am%20visiting%20Alleppey%20Beach%20%2F%20Marari%20Beach%20and%20would%20like%20to%20book%20a%20private%20speed%20boat%20ride."
+          href="https://wa.me/919947753154?text=Hi!%20I%20am%20visiting%20Alleppey%20Beach%20%2F%20Marari%20Beach%20and%20would%20like%20to%20book%20a%20private%20speed%20boat%20ride."
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 text-center py-3 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:scale-[1.02] flex items-center justify-center gap-2"
@@ -685,7 +685,7 @@ export default function AlleppeyBeachVsMarariBeachPage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20private%20speed%20boat%20ride%20in%20Alleppey."
+                    href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20private%20speed%20boat%20ride%20in%20Alleppey."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

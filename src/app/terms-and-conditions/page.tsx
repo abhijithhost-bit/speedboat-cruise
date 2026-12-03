@@ -206,7 +206,7 @@ export default function TermsAndConditionsPage() {
                 <p className="text-gray-700 font-medium mb-2">Questions about these terms?</p>
                 <p className="text-sm text-gray-600 mb-5">We&apos;re happy to clarify anything before you book.</p>
                 <a
-                  href="https://wa.me/917012761588?text=Hi!%20I%20have%20a%20question%20about%20your%20terms%20and%20conditions."
+                  href="https://wa.me/919947753154?text=Hi!%20I%20have%20a%20question%20about%20your%20terms%20and%20conditions."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105"

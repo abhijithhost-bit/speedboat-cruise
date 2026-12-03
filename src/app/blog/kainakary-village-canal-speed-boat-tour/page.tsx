@@ -71,7 +71,7 @@ const DualPackageCTA = () => (
           </ul>
         </div>
         <a
-          href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20inquire%20about%20the%2030-Minute%20Lake%20Explorer%20Speed%20Boat%20Cruise."
+          href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20inquire%20about%20the%2030-Minute%20Lake%20Explorer%20Speed%20Boat%20Cruise."
           target="_blank"
           rel="noopener noreferrer"
           className="w-full text-center py-2.5 px-4 rounded-xl border border-gray-300 hover:border-gray-400 text-gray-800 text-xs font-bold transition-colors"
@@ -104,7 +104,7 @@ const DualPackageCTA = () => (
           </ul>
         </div>
         <a
-          href="https://wa.me/917012761588?text=Hi!%20I%20read%20your%20Kainakary%20guide%20and%20would%20like%20to%20book%20the%201-Hour%20Village%20Discovery%20Speed%20Boat%20Tour."
+          href="https://wa.me/919947753154?text=Hi!%20I%20read%20your%20Kainakary%20guide%20and%20would%20like%20to%20book%20the%201-Hour%20Village%20Discovery%20Speed%20Boat%20Tour."
           target="_blank"
           rel="noopener noreferrer"
           className="w-full text-center py-2.5 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-bold transition-all shadow hover:scale-105"
@@ -681,7 +681,7 @@ export default function KainakaryVillageSpeedBoatGuidePage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20private%20speed%20boat%20to%20explore%20Kainakary%20village%20canals."
+                    href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20private%20speed%20boat%20to%20explore%20Kainakary%20village%20canals."
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

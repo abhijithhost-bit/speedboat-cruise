@@ -55,7 +55,7 @@ export default function Home() {
             "name": "Speed Boat Cruise Alleppey",
             "image": "https://speedboatalleppey.com/hero-poster.jpg",
             "description": "Private backwater speed boat cruise in Alleppey, Kerala. Experience thrilling rides and scenic beauty.",
-            "telephone": "+917012761588",
+            "telephone": "+919947753154",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Finishing Point",
@@ -299,7 +299,7 @@ export default function Home() {
               <Link href="/gallery" className="text-emerald-600 font-bold hover:text-emerald-700 text-sm hidden sm:block mr-2 transition-colors">
                 View Full Gallery →
               </Link>
-              <a href="https://wa.me/917012761588" className="secondary-button px-4 py-2 sm:px-6 sm:py-3 flex items-center gap-2 text-xs sm:text-sm">
+              <a href="https://wa.me/919947753154" className="secondary-button px-4 py-2 sm:px-6 sm:py-3 flex items-center gap-2 text-xs sm:text-sm">
                 <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -503,7 +503,7 @@ export default function Home() {
           </div>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a
-              href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Can%20you%20share%20availability%3F"
+              href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speed%20boat%20in%20Alleppey.%20Can%20you%20share%20availability%3F"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold rounded-xl px-8 py-4 transition-all duration-300 hover:scale-105 shadow-lg shadow-green-500/20 text-sm uppercase tracking-wider w-full sm:w-auto"
@@ -513,11 +513,11 @@ export default function Home() {
               </svg>
               Book on WhatsApp
             </a>
-            <a href="tel:+917012761588" className="flex items-center justify-center gap-2 border-2 border-gray-300 hover:border-gray-400 text-gray-700 hover:text-gray-900 font-bold rounded-xl px-8 py-4 transition-all duration-300 text-sm uppercase tracking-wider w-full sm:w-auto">
+            <a href="tel:+919947753154" className="flex items-center justify-center gap-2 border-2 border-gray-300 hover:border-gray-400 text-gray-700 hover:text-gray-900 font-bold rounded-xl px-8 py-4 transition-all duration-300 text-sm uppercase tracking-wider w-full sm:w-auto">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              Call +91 70127 61588
+              Call +91 99477 53154
             </a>
           </div>
         </div>
@@ -590,7 +590,7 @@ export default function Home() {
                 </li>
                 <li className="flex items-center gap-2 sm:gap-3">
                   <span className="text-emerald-500 text-sm sm:text-base">📞</span>
-                  <a href="tel:+917012761588" className="text-sm sm:text-base hover:text-gray-900 transition-colors">+91 70127 61588</a>
+                  <a href="tel:+919947753154" className="text-sm sm:text-base hover:text-gray-900 transition-colors">+91 99477 53154</a>
                 </li>
                 <li className="flex items-center gap-2 sm:gap-3">
                   <span className="text-emerald-500 text-sm sm:text-base">✉️</span>

@@ -47,7 +47,7 @@ const BookingCTA = () => (
     </p>
     <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
       <a
-        href="https://wa.me/917012761588?text=Hi!%20I%20just%20reached%20Alleppey%20from%20Kochi%20and%20would%20like%20to%20book%20a%20private%20speed%20boat%20cruise."
+        href="https://wa.me/919947753154?text=Hi!%20I%20just%20reached%20Alleppey%20from%20Kochi%20and%20would%20like%20to%20book%20a%20private%20speed%20boat%20cruise."
         target="_blank"
         rel="noopener noreferrer"
         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"
@@ -558,7 +558,7 @@ export default function HowToReachAlleppeyFromKochiPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="https://wa.me/917012761588?text=Hi!%20I%20just%20arrived%20in%20Alleppey%20from%20Kochi%20and%20want%20to%20book%20a%20speed%20boat%20cruise."
+              href="https://wa.me/919947753154?text=Hi!%20I%20just%20arrived%20in%20Alleppey%20from%20Kochi%20and%20want%20to%20book%20a%20speed%20boat%20cruise."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-lg shadow-emerald-500/20"

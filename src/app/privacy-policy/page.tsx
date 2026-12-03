@@ -179,7 +179,7 @@ export default function PrivacyPolicyPage() {
                   <p><strong>{businessName}</strong></p>
                   <p>Finishing Point, Alappuzha, Kerala 688012, India</p>
                   <p>Email: <a href={`mailto:${email}`}>{email}</a></p>
-                  <p>Phone: <a href="tel:+917012761588">+91 70127 61588</a></p>
+                  <p>Phone: <a href="tel:+919947753154">+91 99477 53154</a></p>
                   <p>Website: <a href={siteUrl}>{siteUrl}</a></p>
                 </div>
               </div>

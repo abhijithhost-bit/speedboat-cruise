@@ -274,7 +274,7 @@ export default function BookingWidget() {
     return d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
   }
 
-  const whatsappUrl = `https://wa.me/917012761588?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/919947753154?text=${encodeURIComponent(
     `Hi! I'd like to book the *${pkg.title} (${pkg.duration})* speed boat cruise in Alleppey.\n\n` +
     `Date: ${selectedDate ? (formatDate(selectedDate) ?? 'flexible') : 'flexible'}\n` +
     `Preferred Time: ${selectedTime ?? 'flexible'}\n` +

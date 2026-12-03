@@ -109,7 +109,7 @@ export default function RootLayout({
               "name": "Speed Boat Cruise Alleppey",
               "description": "The best speed boat in Alleppey offering private backwater tours through Vembanad Lake and Kerala village canals. 10-min, 30-min and 1-hour packages available.",
               "url": "https://speedboatalleppey.com",
-              "telephone": "+917012761588",
+              "telephone": "+919947753154",
               "email": "abhijithabcd74@gmail.com",
               "image": [
                 "https://speedboatalleppey.com/og-image.jpg",
@@ -210,7 +210,7 @@ export default function RootLayout({
           
           {/* WhatsApp Button */}
           <a
-            href="https://wa.me/917012761588?text=Hi!%20I'd%20like%20to%20book%20a%20speedboat%20cruise.%20Could%20you%20please%20share%20availability%20and%20pricing%3F"
+            href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speedboat%20cruise.%20Could%20you%20please%20share%20availability%20and%20pricing%3F"
             target="_blank"
             rel="noopener noreferrer"
             className="flex bg-[#25D366] text-white p-3.5 md:p-4 rounded-full shadow-lg shadow-[#25D366]/40 hover:scale-110 hover:-translate-y-1 transition-all duration-300 items-center justify-center group relative"
