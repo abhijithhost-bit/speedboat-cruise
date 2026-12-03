@@ -20,6 +20,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-2-day-itinerary",
+    title: "Alleppey 2-Day Itinerary: Backwaters, Beaches & Local Stops",
+    excerpt:
+      "Planning a weekend in Alleppey? Follow a relaxed two-day itinerary covering Punnamada Lake, village canals, local food, Alappuzha Lighthouse and a beach sunset.",
+    date: "December 2026",
+    readTime: "9 min read",
+    category: "Itinerary Guide",
+    image: "/blog/alleppey-2-day-itinerary.png",
+    imageAlt: "Couple wearing life jackets on a private speed boat in Alleppey backwaters at sunset",
+  },
+  {
     slug: "pathiramanal-island-alleppey-boat-guide",
     title: "Pathiramanal Island Alleppey: Boat Guide, Timings & Birdwatching",
     excerpt:
