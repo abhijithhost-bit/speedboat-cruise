@@ -60,6 +60,7 @@ export default function Navbar() {
               src="/logo.webp"
               alt="Speed Boat Cruise Alleppey Logo"
               fill
+              unoptimized={true}
               className="object-cover group-hover:scale-110 transition-transform duration-300"
               sizes="40px"
               priority

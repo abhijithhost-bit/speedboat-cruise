@@ -59,6 +59,7 @@ export default function AboutPage() {
                   src="/hero-poster.webp"
                   alt="Happy guests on Speed Boat Cruise Alleppey — private backwater tour"
                   fill
+                  unoptimized={true}
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"
                 />

@@ -292,6 +292,7 @@ export default function BlogIndexPage() {
                     src={post.image}
                     alt={post.imageAlt}
                     fill
+                    unoptimized={true}
                     sizes="(max-width: 768px) 100vw, 50vw"
                     loading={i < 2 ? "eager" : "lazy"}
                     className="object-cover transition-transform duration-500 group-hover:scale-105"

@@ -265,18 +265,18 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-3 sm:gap-4">
                 <div className="space-y-3 sm:space-y-4 translate-y-6 sm:translate-y-8">
                   <div className="aspect-[3/4] rounded-xl sm:rounded-2xl bg-gray-200 overflow-hidden relative">
-                    <Image src={fourCardImages[0] || '/placeholder'} alt="Speed boat in Alleppey backwaters" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
+                    <Image src={fourCardImages[0] || '/placeholder'} alt="Speed boat in Alleppey backwaters" fill unoptimized={true} sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                   <div className="aspect-[4/3] rounded-xl sm:rounded-2xl bg-gray-200 overflow-hidden relative">
-                    <Image src={fourCardImages[1] || '/placeholder'} alt="Private speedboat on Vembanad Lake, Alleppey" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
+                    <Image src={fourCardImages[1] || '/placeholder'} alt="Private speedboat on Vembanad Lake, Alleppey" fill unoptimized={true} sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                 </div>
                 <div className="space-y-3 sm:space-y-4">
                   <div className="aspect-[4/3] rounded-xl sm:rounded-2xl bg-gray-200 overflow-hidden relative">
-                    <Image src={fourCardImages[2] || '/placeholder'} alt="Alleppey village canal speed boat cruise" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
+                    <Image src={fourCardImages[2] || '/placeholder'} alt="Alleppey village canal speed boat cruise" fill unoptimized={true} sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                   <div className="aspect-[3/4] rounded-xl sm:rounded-2xl bg-gray-200 overflow-hidden relative">
-                    <Image src={fourCardImages[3] || '/placeholder'} alt="Kerala backwater speed boat tour, Alappuzha" fill sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
+                    <Image src={fourCardImages[3] || '/placeholder'} alt="Kerala backwater speed boat tour, Alappuzha" fill unoptimized={true} sizes="(max-width: 768px) 50vw, 25vw" className="object-cover hover:scale-110 transition-transform duration-700" />
                   </div>
                 </div>
               </div>
@@ -321,6 +321,7 @@ export default function Home() {
                   src={src}
                   alt={`Speed boat in Alleppey backwaters — Kerala private backwater cruise photo ${index + 1}`}
                   fill
+                  unoptimized={true}
                   loading={index < 2 ? 'eager' : 'lazy'}
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"

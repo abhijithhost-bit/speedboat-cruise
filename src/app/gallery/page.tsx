@@ -95,6 +95,7 @@ export default function GalleryPage() {
                   src={src}
                   alt={imageAlts[i % imageAlts.length]}
                   fill
+                  unoptimized={true}
                   loading={i < 3 ? "eager" : "lazy"}
                   sizes={i === 0 ? "(max-width: 640px) 100vw, 66vw" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
