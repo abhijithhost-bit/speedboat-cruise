@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     publishedTime: "2026-11-30T10:00:00+05:30",
     images: [
       {
-        url: "https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide.jpg",
+        url: "https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide.webp",
         width: 1376,
         height: 768,
         alt: "Private white speed boat gliding across palm-fringed Alleppey backwater canals with misty green hills on the horizon",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Munnar to Alleppey: Distance, Route, Cab & Backwater Guide",
     description:
       "Compare Munnar to Alleppey routes, taxi and bus fares, why there is no direct train, and how to catch a golden-hour backwater speed boat the moment you arrive.",
-    images: ["https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide.jpg"],
+    images: ["https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide.webp"],
   },
 };
 
@@ -105,7 +105,7 @@ export default function MunnarToAlleppeyGuidePage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Munnar to Alleppey: Distance, Route, Cab & Backwater Guide",
-    image: "https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide.jpg",
+    image: "https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide.webp",
     datePublished: "2026-11-30T10:00:00+05:30",
     dateModified: "2026-11-30T10:00:00+05:30",
     author: {
@@ -118,7 +118,7 @@ export default function MunnarToAlleppeyGuidePage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -265,7 +265,7 @@ export default function MunnarToAlleppeyGuidePage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/blog/munnar-to-alleppey-distance-route-guide.jpg"
+                src="/blog/munnar-to-alleppey-distance-route-guide.webp"
                 alt="Private white speed boat gliding across palm-fringed Alleppey backwater canals with misty green hills on the horizon"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

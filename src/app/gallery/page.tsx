@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Speed Boat Photos in Alleppey — Gallery",
     description: "Real photos from private speed boat rides through Alleppey's Kerala backwaters. See why we're rated #1.",
     url: "https://speedboatalleppey.com/gallery",
-    images: [{ url: "https://speedboatalleppey.com/og-image.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
   },
 };
 
@@ -32,7 +32,7 @@ const imageAlts = [
 export default function GalleryPage() {
   const publicDir = path.join(process.cwd(), "public");
   const allowedExt = new Set([".jpg", ".jpeg", ".png", ".webp"]);
-  const excludedFiles = new Set(["logo.png", "favicon.png", "og-image.jpg"]);
+  const excludedFiles = new Set(["logo.webp", "favicon.webp", "og-image.webp"]);
 
   let images: string[] = [];
   try {

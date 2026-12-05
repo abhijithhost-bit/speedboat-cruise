@@ -15,7 +15,7 @@ export default function Home() {
   // Discover all images from public/ at render time (server component)
   const publicDir = path.join(process.cwd(), "public");
   const allowedExt = new Set([".jpg", ".jpeg", ".png", ".webp"]);
-  const excludedFiles = new Set(["logo.png", "favicon.png"]);
+  const excludedFiles = new Set(["logo.webp", "favicon.webp"]);
   let allImages: string[] = [];
   try {
     const files = fs.readdirSync(publicDir);
@@ -53,7 +53,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
             "name": "Speed Boat Cruise Alleppey",
-            "image": "https://speedboatalleppey.com/hero-poster.jpg",
+            "image": "https://speedboatalleppey.com/hero-poster.webp",
             "description": "Private backwater speed boat cruise in Alleppey, Kerala. Experience thrilling rides and scenic beauty.",
             "telephone": "+919947753154",
             "address": {
@@ -75,7 +75,7 @@ export default function Home() {
       <section className="relative min-h-[95vh] sm:min-h-screen flex items-center justify-center overflow-hidden">
         <Navbar />
         <div className="absolute inset-0 z-0">
-          <BackgroundCarousel videos={videoData} posterSrc="/hero-poster.jpg" />
+          <BackgroundCarousel videos={videoData} posterSrc="/hero-poster.webp" />
           <div className="absolute inset-0 hero-gradient pointer-events-none" />
         </div>
 
@@ -420,7 +420,7 @@ export default function Home() {
               >
                 <div itemProp="itemReviewed" itemScope itemType="https://schema.org/LocalBusiness">
                   <meta itemProp="name" content="Speed Boat Cruise Alleppey" />
-                  <meta itemProp="image" content="https://speedboatalleppey.com/hero-poster.jpg" />
+                  <meta itemProp="image" content="https://speedboatalleppey.com/hero-poster.webp" />
                 </div>
                 <div itemProp="reviewRating" itemScope itemType="https://schema.org/Rating">
                   <meta itemProp="ratingValue" content="5" />

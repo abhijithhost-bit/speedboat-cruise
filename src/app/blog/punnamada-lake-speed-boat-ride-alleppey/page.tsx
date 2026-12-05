@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/punnamada-lake-speed-boat-ride-alleppey",
     images: [
       {
-        url: "https://speedboatalleppey.com/punnamada_lake_speed_boat.jpg",
+        url: "https://speedboatalleppey.com/punnamada_lake_speed_boat.webp",
         width: 1200,
         height: 630,
         alt: "Private speed boat gliding along the Nehru Trophy race track on Punnamada Lake in Alleppey, Kerala",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
     description:
       "Discover Punnamada Lake by private speed boat. Race down the official Nehru Trophy course, take the 10-min Quick Thrill sprint from Finishing Point, and check 2026 timings.",
-    images: ["https://speedboatalleppey.com/punnamada_lake_speed_boat.jpg"],
+    images: ["https://speedboatalleppey.com/punnamada_lake_speed_boat.webp"],
   },
 };
 
@@ -104,7 +104,7 @@ export default function PunnamadaLakeSpeedBoatGuidePage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
-    image: "https://speedboatalleppey.com/punnamada_lake_speed_boat.jpg",
+    image: "https://speedboatalleppey.com/punnamada_lake_speed_boat.webp",
     datePublished: "2026-11-03T09:30:00+05:30",
     dateModified: "2026-11-03T09:30:00+05:30",
     author: {
@@ -117,7 +117,7 @@ export default function PunnamadaLakeSpeedBoatGuidePage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -264,7 +264,7 @@ export default function PunnamadaLakeSpeedBoatGuidePage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/punnamada_lake_speed_boat.jpg"
+                src="/punnamada_lake_speed_boat.webp"
                 alt="Private speed boat cutting a foaming white wake on Punnamada Lake along the Nehru Trophy race track in Alleppey, Kerala"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

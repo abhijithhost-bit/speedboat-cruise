@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/kainakary-village-canal-speed-boat-tour",
     images: [
       {
-        url: "https://speedboatalleppey.com/kainakary_village_speedboat_tour.jpg",
+        url: "https://speedboatalleppey.com/kainakary_village_speedboat_tour.webp",
         width: 1200,
         height: 630,
         alt: "Private speed boat gliding along a narrow palm-fringed canal in Kainakary village, Alleppey",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Kainakary Village Backwater Guide: Canals, Paddy Fields & Speed Boat Tour (2026)",
     description:
       "Plan your Kainakary village backwater tour in Alleppey. Why speed boats access narrow canals where houseboats cannot, plus timings and package comparisons.",
-    images: ["https://speedboatalleppey.com/kainakary_village_speedboat_tour.jpg"],
+    images: ["https://speedboatalleppey.com/kainakary_village_speedboat_tour.webp"],
   },
 };
 
@@ -130,7 +130,7 @@ export default function KainakaryVillageSpeedBoatGuidePage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Kainakary Village Backwater Guide: Canals, Paddy Fields & Speed Boat Tour (2026)",
-    image: "https://speedboatalleppey.com/kainakary_village_speedboat_tour.jpg",
+    image: "https://speedboatalleppey.com/kainakary_village_speedboat_tour.webp",
     datePublished: "2026-10-29T10:30:00+05:30",
     dateModified: "2026-10-29T10:30:00+05:30",
     author: {
@@ -143,7 +143,7 @@ export default function KainakaryVillageSpeedBoatGuidePage() {
       "name": "Speed Boat Cruise Alleppey",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://speedboatalleppey.com/logo.png",
+        "url": "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -271,7 +271,7 @@ export default function KainakaryVillageSpeedBoatGuidePage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-lg border border-gray-100">
               <Image
-                src="/kainakary_village_speedboat_tour.jpg"
+                src="/kainakary_village_speedboat_tour.webp"
                 alt="Private speed boat cruising along a tranquil narrow canal lined with coconut palms in Kainakary village, Alleppey"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/alleppey-1-day-trip-itinerary",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_1day_itinerary.jpg",
+        url: "https://speedboatalleppey.com/alleppey_1day_itinerary.webp",
         width: 1200,
         height: 630,
         alt: "Private speed boat gliding along Alleppey backwaters on a 1-day Kerala itinerary",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Alleppey 1-Day Trip Itinerary (2026 Guide)",
     description:
       "Maximize your day in Alleppey: hour-by-hour schedule, backwater speed boating, local lunch spots, and logistics.",
-    images: ["https://speedboatalleppey.com/alleppey_1day_itinerary.jpg"],
+    images: ["https://speedboatalleppey.com/alleppey_1day_itinerary.webp"],
   },
 };
 
@@ -71,7 +71,7 @@ export default function AlleppeyOneDayItineraryPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Alleppey 1-Day Trip Itinerary: Best Way to See Backwaters in 24 Hours",
-    "image": "https://speedboatalleppey.com/alleppey_1day_itinerary.jpg",
+    "image": "https://speedboatalleppey.com/alleppey_1day_itinerary.webp",
     "datePublished": "2026-10-15T00:00:00+05:30",
     "dateModified": "2026-10-15T00:00:00+05:30",
     "author": {
@@ -84,7 +84,7 @@ export default function AlleppeyOneDayItineraryPage() {
       "name": "Speed Boat Cruise Alleppey",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://speedboatalleppey.com/logo.png",
+        "url": "https://speedboatalleppey.com/logo.webp",
       },
     },
     "description":
@@ -197,7 +197,7 @@ export default function AlleppeyOneDayItineraryPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_1day_itinerary.jpg"
+                src="/alleppey_1day_itinerary.webp"
                 alt="Private speed boat gliding along Alleppey backwaters on a 1-day Kerala itinerary"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

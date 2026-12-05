@@ -57,7 +57,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-2.5 group shrink-0">
           <div className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-emerald-400/40 group-hover:ring-emerald-400/80 transition-all duration-300 shadow-md">
             <Image
-              src="/logo.png"
+              src="/logo.webp"
               alt="Speed Boat Cruise Alleppey Logo"
               fill
               className="object-cover group-hover:scale-110 transition-transform duration-300"

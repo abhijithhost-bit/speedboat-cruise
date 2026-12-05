@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     publishedTime: "2026-12-01T10:00:00+05:30",
     images: [
       {
-        url: "https://speedboatalleppey.com/blog/alleppey-beach-vs-marari-beach-guide.jpg",
+        url: "https://speedboatalleppey.com/blog/alleppey-beach-vs-marari-beach-guide.webp",
         width: 1376,
         height: 768,
         alt: "Golden-hour sunset over coconut-lined Alleppey and Marari coastline with a red-and-white lighthouse beside tranquil Kerala backwaters",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Alleppey Beach vs Marari Beach: Lighthouse & Sunset Guide",
     description:
       "Should you visit Alleppey Beach or Marari Beach? Compare vibes, 1862 Lighthouse timings, entry fees, transit from Finishing Point Jetty, and beach + backwater itineraries.",
-    images: ["https://speedboatalleppey.com/blog/alleppey-beach-vs-marari-beach-guide.jpg"],
+    images: ["https://speedboatalleppey.com/blog/alleppey-beach-vs-marari-beach-guide.webp"],
   },
 };
 
@@ -105,7 +105,7 @@ export default function AlleppeyBeachVsMarariBeachPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Alleppey Beach vs Marari Beach: Lighthouse & Sunset Guide",
-    image: "https://speedboatalleppey.com/blog/alleppey-beach-vs-marari-beach-guide.jpg",
+    image: "https://speedboatalleppey.com/blog/alleppey-beach-vs-marari-beach-guide.webp",
     datePublished: "2026-12-01T10:00:00+05:30",
     dateModified: "2026-12-01T10:00:00+05:30",
     author: {
@@ -118,7 +118,7 @@ export default function AlleppeyBeachVsMarariBeachPage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -265,7 +265,7 @@ export default function AlleppeyBeachVsMarariBeachPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/blog/alleppey-beach-vs-marari-beach-guide.jpg"
+                src="/blog/alleppey-beach-vs-marari-beach-guide.webp"
                 alt="Golden-hour sunset over coconut-lined Alleppey and Marari coastline with a red-and-white lighthouse beside tranquil Kerala backwaters"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

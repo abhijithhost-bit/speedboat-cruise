@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/how-to-reach-alleppey-from-kochi",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_kochi_route.jpg",
+        url: "https://speedboatalleppey.com/alleppey_kochi_route.webp",
         width: 1200,
         height: 630,
         alt: "Scenic Kerala road through coconut palms — Kochi to Alleppey route",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "How to Reach Alleppey from Kochi (2026 Guide)",
     description:
       "Distance, cab cost, travel time, and the best route from Kochi / Cochin Airport to Alleppey backwaters — all in one local guide.",
-    images: ["https://speedboatalleppey.com/alleppey_kochi_route.jpg"],
+    images: ["https://speedboatalleppey.com/alleppey_kochi_route.webp"],
   },
 };
 
@@ -72,7 +72,7 @@ export default function HowToReachAlleppeyFromKochiPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "How to Reach Alleppey from Kochi — Distance, Cab Fare & Best Route (2026)",
-    image: "https://speedboatalleppey.com/alleppey_kochi_route.jpg",
+    image: "https://speedboatalleppey.com/alleppey_kochi_route.webp",
     datePublished: "2026-10-16T00:00:00+05:30",
     dateModified: "2026-10-16T00:00:00+05:30",
     author: {
@@ -85,7 +85,7 @@ export default function HowToReachAlleppeyFromKochiPage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -208,7 +208,7 @@ export default function HowToReachAlleppeyFromKochiPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_kochi_route.jpg"
+                src="/alleppey_kochi_route.webp"
                 alt="Scenic Kerala road through coconut palms — driving from Kochi to Alleppey backwaters"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

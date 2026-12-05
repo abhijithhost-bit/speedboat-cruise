@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/alleppey-speed-boat-safety-guide",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_speedboat_safety.jpg",
+        url: "https://speedboatalleppey.com/alleppey_speedboat_safety.webp",
         width: 1200,
         height: 630,
         alt: "Safe private speed boat cruise with certified life jackets on Alleppey backwaters",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Is Speed Boating Safe in Alleppey? Safety Rules & Guidelines (2026)",
     description:
       "Planning a speed boat ride in Alleppey? Complete safety rules, non-swimmer guidance, life jacket standards, and weather safety protocols.",
-    images: ["https://speedboatalleppey.com/alleppey_speedboat_safety.jpg"],
+    images: ["https://speedboatalleppey.com/alleppey_speedboat_safety.webp"],
   },
 };
 
@@ -69,7 +69,7 @@ export default function AlleppeySpeedBoatSafetyPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Is Speed Boating Safe in Alleppey? Safety Rules, Life Jackets & Guidelines (2026)",
-    image: "https://speedboatalleppey.com/alleppey_speedboat_safety.jpg",
+    image: "https://speedboatalleppey.com/alleppey_speedboat_safety.webp",
     datePublished: "2026-10-24T00:00:00+05:30",
     dateModified: "2026-10-24T00:00:00+05:30",
     author: {
@@ -82,7 +82,7 @@ export default function AlleppeySpeedBoatSafetyPage() {
       "name": "Speed Boat Cruise Alleppey",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://speedboatalleppey.com/logo.png",
+        "url": "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -202,7 +202,7 @@ export default function AlleppeySpeedBoatSafetyPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_speedboat_safety.jpg"
+                src="/alleppey_speedboat_safety.webp"
                 alt="Safe private speed boat cruise with certified life jackets on Alleppey backwaters"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

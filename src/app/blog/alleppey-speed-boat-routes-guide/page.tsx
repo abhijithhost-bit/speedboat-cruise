@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/alleppey-speed-boat-routes-guide",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_speedboat_routes.jpeg",
+        url: "https://speedboatalleppey.com/alleppey_speedboat_routes.webp",
         width: 1200,
         height: 630,
         alt: "Speed boat cruising through Alleppey backwater routes",
@@ -60,7 +60,7 @@ export default function AlleppeySpeedBoatRoutesPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Alleppey Speed Boat Routes Explained — Punnamada, Kainakary & Vembanad Lake",
-    "image": "https://speedboatalleppey.com/alleppey_speedboat_routes.jpeg",
+    "image": "https://speedboatalleppey.com/alleppey_speedboat_routes.webp",
     "datePublished": "2026-10-11T00:00:00+05:30",
     "dateModified": "2026-10-11T00:00:00+05:30",
     "author": {
@@ -73,7 +73,7 @@ export default function AlleppeySpeedBoatRoutesPage() {
       "name": "Speed Boat Cruise Alleppey",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://speedboatalleppey.com/logo.png",
+        "url": "https://speedboatalleppey.com/logo.webp",
       },
     },
     "description":
@@ -134,7 +134,7 @@ export default function AlleppeySpeedBoatRoutesPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_speedboat_routes.jpeg"
+                src="/alleppey_speedboat_routes.webp"
                 alt="Alleppey speed boat cutting across Punnamada Lake and Kainakary backwater routes"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

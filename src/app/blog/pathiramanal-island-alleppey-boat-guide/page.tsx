@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     publishedTime: "2026-12-03T10:00:00+05:30",
     images: [
       {
-        url: "https://speedboatalleppey.com/blog/pathiramanal-island-alleppey-boat-guide.jpg",
+        url: "https://speedboatalleppey.com/blog/pathiramanal-island-alleppey-boat-guide.webp",
         width: 1376,
         height: 768,
         alt: "Private white speed boat cruising across calm morning waters of Vembanad Lake toward lush green Pathiramanal Island with migratory birds flying overhead",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Pathiramanal Island Alleppey: Boat Guide, Timings & Birds",
     description:
       "How to reach Pathiramanal Island in Alleppey, best birdwatching season, Muhamma vs Finishing Point jetty, and private speed boat vs ferry comparison.",
-    images: ["https://speedboatalleppey.com/blog/pathiramanal-island-alleppey-boat-guide.jpg"],
+    images: ["https://speedboatalleppey.com/blog/pathiramanal-island-alleppey-boat-guide.webp"],
   },
 };
 
@@ -105,7 +105,7 @@ export default function PathiramanalIslandBoatGuidePage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Pathiramanal Island Alleppey: Boat Guide, Timings & Birds",
-    image: "https://speedboatalleppey.com/blog/pathiramanal-island-alleppey-boat-guide.jpg",
+    image: "https://speedboatalleppey.com/blog/pathiramanal-island-alleppey-boat-guide.webp",
     datePublished: "2026-12-03T10:00:00+05:30",
     dateModified: "2026-12-03T10:00:00+05:30",
     author: {
@@ -118,7 +118,7 @@ export default function PathiramanalIslandBoatGuidePage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -265,7 +265,7 @@ export default function PathiramanalIslandBoatGuidePage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/blog/pathiramanal-island-alleppey-boat-guide.jpg"
+                src="/blog/pathiramanal-island-alleppey-boat-guide.webp"
                 alt="Private white speed boat cruising across calm morning waters of Vembanad Lake toward lush green Pathiramanal Island with migratory birds flying overhead"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

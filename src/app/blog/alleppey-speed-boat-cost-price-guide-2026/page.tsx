@@ -19,7 +19,7 @@ export default function BlogPost() {
       <header className="bg-gray-900 text-white pt-24 pb-16 sm:pt-32 sm:pb-24 px-4 sm:px-6 relative">
         <div className="absolute inset-0 overflow-hidden">
           <Image
-            src="/alleppey_cost_guide.jpg"
+            src="/alleppey_cost_guide.webp"
             alt="Speed boat on Alleppey backwaters"
             fill
             className="object-cover opacity-30"

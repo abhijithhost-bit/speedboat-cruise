@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Shikara Boat vs Speed Boat in Alleppey",
     description: "The definitive comparison between Shikara and Speed Boat in Alleppey.",
     url: "https://speedboatalleppey.com/blog/shikara-boat-vs-speed-boat-alleppey",
-    images: [{ url: "https://speedboatalleppey.com/shikara_vs_speedboat.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/shikara_vs_speedboat.webp", width: 1200, height: 630 }],
   },
 };
 
@@ -59,7 +59,7 @@ export default function ShikaraVsSpeedBoatAlleppey() {
         <div className="container mx-auto px-4 sm:px-6">
           <div className="max-w-3xl mx-auto">
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-md">
-              <Image src="/shikara_vs_speedboat.jpg" alt="Speed boat vs Shikara in Alleppey" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" priority />
+              <Image src="/shikara_vs_speedboat.webp" alt="Speed boat vs Shikara in Alleppey" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" priority />
             </div>
 
             <p className="text-xl text-gray-600 leading-relaxed font-medium border-l-4 border-emerald-500 pl-5 mb-10">

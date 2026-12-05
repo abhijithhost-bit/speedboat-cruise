@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "About Speed Boat Cruise Alleppey — Our Story",
     description: "Meet the local experts behind Alleppey's #1 rated private speed boat experience. Certified pilots, eco-friendly engines, 232+ five-star reviews.",
     url: "https://speedboatalleppey.com/about",
-    images: [{ url: "https://speedboatalleppey.com/og-image.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
   },
 };
 
@@ -35,7 +35,7 @@ export default function AboutPage() {
             Back to Home
           </Link>
           <div className="relative w-20 h-20 rounded-full overflow-hidden ring-4 ring-emerald-400/40 mx-auto mb-6 shadow-xl">
-            <Image src="/hero-poster.jpg" alt="Speed Boat Cruise Alleppey — Our team on the water" fill className="object-cover" sizes="80px" />
+            <Image src="/hero-poster.webp" alt="Speed Boat Cruise Alleppey — Our team on the water" fill className="object-cover" sizes="80px" />
           </div>
           <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest block mb-3">Our Story</span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 leading-tight">
@@ -56,7 +56,7 @@ export default function AboutPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-lg">
                 <Image
-                  src="/hero-poster.jpg"
+                  src="/hero-poster.webp"
                   alt="Happy guests on Speed Boat Cruise Alleppey — private backwater tour"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"

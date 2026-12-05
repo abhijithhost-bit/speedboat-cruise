@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "Alleppey Travel Blog — Tips & Guides",
     description: "Expert travel guides for Alleppey, Kerala — written by locals who live and work on the backwaters every day.",
     url: "https://speedboatalleppey.com/blog",
-    images: [{ url: "https://speedboatalleppey.com/og-image.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
   },
 };
 
@@ -27,7 +27,7 @@ export const posts = [
     date: "December 2026",
     readTime: "9 min read",
     category: "Itinerary Guide",
-    image: "/blog/alleppey-2-day-itinerary.png",
+    image: "/blog/alleppey-2-day-itinerary.webp",
     imageAlt: "Couple wearing life jackets on a private speed boat in Alleppey backwaters at sunset",
   },
   {
@@ -38,7 +38,7 @@ export const posts = [
     date: "December 2026",
     readTime: "8 min read",
     category: "Island & Wildlife",
-    image: "/blog/pathiramanal-island-alleppey-boat-guide.jpg",
+    image: "/blog/pathiramanal-island-alleppey-boat-guide.webp",
     imageAlt: "Private white speed boat cruising across calm morning waters of Vembanad Lake toward lush green Pathiramanal Island with migratory birds flying overhead",
   },
   {
@@ -49,7 +49,7 @@ export const posts = [
     date: "December 2026",
     readTime: "8 min read",
     category: "Coastal & Beaches",
-    image: "/blog/alleppey-beach-vs-marari-beach-guide.jpg",
+    image: "/blog/alleppey-beach-vs-marari-beach-guide.webp",
     imageAlt: "Golden-hour sunset over coconut-lined Alleppey and Marari coastline with a red-and-white lighthouse beside tranquil Kerala backwaters",
   },
   {
@@ -60,7 +60,7 @@ export const posts = [
     date: "November 2026",
     readTime: "8 min read",
     category: "Route Guide",
-    image: "/blog/munnar-to-alleppey-distance-route-guide.jpg",
+    image: "/blog/munnar-to-alleppey-distance-route-guide.webp",
     imageAlt: "Private white speed boat gliding across palm-fringed Alleppey backwater canals with misty green hills on the horizon",
   },
   {
@@ -71,7 +71,7 @@ export const posts = [
     date: "November 2026",
     readTime: "9 min read",
     category: "Destination Comparison",
-    image: "/blog/alleppey-vs-kumarakom.jpg",
+    image: "/blog/alleppey-vs-kumarakom.webp",
     imageAlt: "Private speed boat gliding from palm-lined Alleppey canals onto open Vembanad Lake toward Kumarakom",
   },
   {
@@ -82,7 +82,7 @@ export const posts = [
     date: "November 2026",
     readTime: "7 min read",
     category: "Timings & Planning Guide",
-    image: "/alleppey_best_time_of_day_speedboat.jpg",
+    image: "/alleppey_best_time_of_day_speedboat.webp",
     imageAlt: "Speed boat cruising across Alleppey backwaters during golden hour sunset",
   },
   {
@@ -93,7 +93,7 @@ export const posts = [
     date: "November 2026",
     readTime: "7 min read",
     category: "Booking Guide",
-    image: "/alleppey_speedboat_booking_guide.jpg",
+    image: "/alleppey_speedboat_booking_guide.webp",
     imageAlt: "Private speed boat docked cleanly at Finishing Point jetty in Alleppey, Kerala — arrival and direct booking guide",
   },
   {
@@ -104,7 +104,7 @@ export const posts = [
     date: "November 2026",
     readTime: "7 min read",
     category: "Lake & Heritage",
-    image: "/punnamada_lake_speed_boat.jpg",
+    image: "/punnamada_lake_speed_boat.webp",
     imageAlt: "Speed boat gliding across Punnamada Lake along the Nehru Trophy race track in Alleppey",
   },
   {
@@ -115,7 +115,7 @@ export const posts = [
     date: "October 2026",
     readTime: "8 min read",
     category: "Village & Canal Guide",
-    image: "/kainakary_village_speedboat_tour.jpg",
+    image: "/kainakary_village_speedboat_tour.webp",
     imageAlt: "Private speed boat gliding along a narrow palm-fringed canal in Kainakary village, Alleppey",
   },
   {
@@ -126,7 +126,7 @@ export const posts = [
     date: "October 2026",
     readTime: "8 min read",
     category: "Safety Guide",
-    image: "/alleppey_speedboat_safety.jpg",
+    image: "/alleppey_speedboat_safety.webp",
     imageAlt: "Safe private speed boat cruise with certified life jackets on Alleppey backwaters",
   },
   {
@@ -137,7 +137,7 @@ export const posts = [
     date: "October 2026",
     readTime: "7 min read",
     category: "Route Guide",
-    image: "/alleppey_kochi_route.jpg",
+    image: "/alleppey_kochi_route.webp",
     imageAlt: "Scenic Kerala road through coconut palms — driving from Kochi to Alleppey",
   },
   {
@@ -148,7 +148,7 @@ export const posts = [
     date: "October 2026",
     readTime: "8 min read",
     category: "Itinerary Guide",
-    image: "/alleppey_1day_itinerary.jpg",
+    image: "/alleppey_1day_itinerary.webp",
     imageAlt: "Private speed boat gliding along Alleppey backwaters on a 1-day itinerary",
   },
   {
@@ -159,7 +159,7 @@ export const posts = [
     date: "October 2026",
     readTime: "7 min read",
     category: "Sunset & Evening",
-    image: "/alleppey_sunset_boat_ride.jpg",
+    image: "/alleppey_sunset_boat_ride.webp",
     imageAlt: "Evening speed boat ride on Vembanad Lake during sunset in Alleppey",
   },
   {
@@ -170,7 +170,7 @@ export const posts = [
     date: "October 2026",
     readTime: "8 min read",
     category: "Route Guide",
-    image: "/alleppey_speedboat_routes.jpeg",
+    image: "/alleppey_speedboat_routes.webp",
     imageAlt: "Speed boat cruising through Alleppey backwater routes",
   },
   {
@@ -181,7 +181,7 @@ export const posts = [
     date: "October 2026",
     readTime: "7 min read",
     category: "Comparison",
-    image: "/shikara_vs_speedboat.jpg",
+    image: "/shikara_vs_speedboat.webp",
     imageAlt: "Speed boat vs Shikara in Alleppey",
   },
   {
@@ -192,7 +192,7 @@ export const posts = [
     date: "October 2026",
     readTime: "6 min read",
     category: "Family Guide",
-    image: "/hero-poster.jpg",
+    image: "/hero-poster.webp",
     imageAlt: "Family friendly activities in Alleppey",
   },
   {
@@ -203,7 +203,7 @@ export const posts = [
     date: "October 2026",
     readTime: "6 min read",
     category: "Pricing Guide",
-    image: "/alleppey_cost_guide.jpg",
+    image: "/alleppey_cost_guide.webp",
     imageAlt: "Speed boat on Alleppey backwaters — cost and price guide",
   },
   {
@@ -214,7 +214,7 @@ export const posts = [
     date: "September 2026",
     readTime: "7 min read",
     category: "Travel Guide",
-    image: "/hero-poster.jpg",
+    image: "/hero-poster.webp",
     imageAlt: "Speed boat on Alleppey backwaters — things to do in Alleppey",
   },
   {
@@ -225,7 +225,7 @@ export const posts = [
     date: "September 2026",
     readTime: "5 min read",
     category: "Comparison",
-    image: "/speedboat_vs_houseboat.jpg",
+    image: "/speedboat_vs_houseboat.webp",
     imageAlt: "Speed boat racing across Vembanad Lake in Alleppey, Kerala",
   },
   {
@@ -236,7 +236,7 @@ export const posts = [
     date: "September 2026",
     readTime: "6 min read",
     category: "Planning",
-    image: "/alleppey_best_time.jpg",
+    image: "/alleppey_best_time.webp",
     imageAlt: "Alleppey backwaters during golden hour — best time to visit",
   },
   {
@@ -247,7 +247,7 @@ export const posts = [
     date: "September 2026",
     readTime: "9 min read",
     category: "Complete Guide",
-    image: "/alleppey_tour_guide.jpg",
+    image: "/alleppey_tour_guide.webp",
     imageAlt: "Alleppey backwater tour guide — speed boat on Kerala canals",
   },
 ];

@@ -4,7 +4,7 @@ import Link from "next/link";
 import SubpageFooter from "@/components/SubpageFooter";
 
 const pageUrl = "https://speedboatalleppey.com/blog/alleppey-2-day-itinerary";
-const imageUrl = "https://speedboatalleppey.com/blog/alleppey-2-day-itinerary.png";
+const imageUrl = "https://speedboatalleppey.com/blog/alleppey-2-day-itinerary.webp";
 
 export const metadata: Metadata = {
   title: "Alleppey 2-Day Itinerary: Backwaters, Beaches & Local Stops",
@@ -72,7 +72,7 @@ export default function AlleppeyTwoDayItineraryPage() {
         publisher: {
           "@type": "Organization",
           name: "Speed Boat Cruise Alleppey",
-          logo: { "@type": "ImageObject", url: "https://speedboatalleppey.com/logo.png" },
+          logo: { "@type": "ImageObject", url: "https://speedboatalleppey.com/logo.webp" },
         },
         mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
       },
@@ -116,7 +116,7 @@ export default function AlleppeyTwoDayItineraryPage() {
       <article className="py-12 sm:py-16">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6">
           <figure className="mb-12 overflow-hidden rounded-3xl bg-gray-100 shadow-xl">
-            <Image src="/blog/alleppey-2-day-itinerary.png" alt="Couple wearing life jackets on a private speed boat in Alleppey backwaters at sunset" width={1536} height={1024} priority className="h-auto w-full" />
+            <Image src="/blog/alleppey-2-day-itinerary.webp" alt="Couple wearing life jackets on a private speed boat in Alleppey backwaters at sunset" width={1536} height={1024} priority className="h-auto w-full" />
             <figcaption className="px-5 py-3 text-sm text-gray-500">A private backwater ride is easy to fit into a relaxed two-day Alleppey plan.</figcaption>
           </figure>
 

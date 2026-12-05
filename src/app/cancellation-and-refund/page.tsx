@@ -40,7 +40,7 @@ export default function CancellationAndRefundPage() {
           </Link>
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-emerald-400/50">
-              <Image src="/logo.png" alt="Speed Boat Cruise Alleppey" fill className="object-cover" sizes="40px" />
+              <Image src="/logo.webp" alt="Speed Boat Cruise Alleppey" fill className="object-cover" sizes="40px" />
             </div>
             <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">{businessName}</span>
           </div>

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/best-time-of-day-speed-boat-alleppey",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_best_time_of_day_speedboat.jpg",
+        url: "https://speedboatalleppey.com/alleppey_best_time_of_day_speedboat.webp",
         width: 1200,
         height: 675,
         alt: "Speed boat cruising across Alleppey backwaters during golden hour sunset",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Best Time of Day for a Speed Boat Ride in Alleppey: Morning vs Sunset (2026 Guide)",
     description:
       "Sunrise mist or sunset golden hour? Complete hourly guide to speed boat timings in Alleppey, comparing water conditions, photography lighting, temperature, and maritime curfews.",
-    images: ["https://speedboatalleppey.com/alleppey_best_time_of_day_speedboat.jpg"],
+    images: ["https://speedboatalleppey.com/alleppey_best_time_of_day_speedboat.webp"],
   },
 };
 
@@ -103,7 +103,7 @@ export default function BestTimeOfDaySpeedBoatAlleppeyPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Best Time of Day for a Speed Boat Ride in Alleppey: Morning vs Sunset (2026 Guide)",
-    image: "https://speedboatalleppey.com/alleppey_best_time_of_day_speedboat.jpg",
+    image: "https://speedboatalleppey.com/alleppey_best_time_of_day_speedboat.webp",
     datePublished: "2026-11-22T10:00:00+05:30",
     dateModified: "2026-11-22T10:00:00+05:30",
     author: {
@@ -116,7 +116,7 @@ export default function BestTimeOfDaySpeedBoatAlleppeyPage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -255,7 +255,7 @@ export default function BestTimeOfDaySpeedBoatAlleppeyPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_best_time_of_day_speedboat.jpg"
+                src="/alleppey_best_time_of_day_speedboat.webp"
                 alt="Speed boat cruising across Alleppey backwaters during golden hour sunset"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     publishedTime: "2026-11-26T19:00:00+05:30",
     images: [
       {
-        url: "https://speedboatalleppey.com/blog/alleppey-vs-kumarakom.jpg",
+        url: "https://speedboatalleppey.com/blog/alleppey-vs-kumarakom.webp",
         width: 1376,
         height: 768,
         alt: "Private speed boat gliding from palm-lined Alleppey canals onto open Vembanad Lake toward Kumarakom",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Alleppey vs Kumarakom: Which Backwater Destination Is Better?",
     description:
       "Comparing Alleppey vs Kumarakom for Kerala backwater trips: why Alleppey wins for canals, day-trippers, and private speed boats, plus when Kumarakom fits.",
-    images: ["https://speedboatalleppey.com/blog/alleppey-vs-kumarakom.jpg"],
+    images: ["https://speedboatalleppey.com/blog/alleppey-vs-kumarakom.webp"],
   },
 };
 
@@ -105,7 +105,7 @@ export default function AlleppeyVsKumarakomPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "Alleppey vs Kumarakom: Which Backwater Destination Is Better?",
-    image: "https://speedboatalleppey.com/blog/alleppey-vs-kumarakom.jpg",
+    image: "https://speedboatalleppey.com/blog/alleppey-vs-kumarakom.webp",
     datePublished: "2026-11-26T19:00:00+05:30",
     dateModified: "2026-11-26T19:00:00+05:30",
     author: {
@@ -118,7 +118,7 @@ export default function AlleppeyVsKumarakomPage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -265,7 +265,7 @@ export default function AlleppeyVsKumarakomPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/blog/alleppey-vs-kumarakom.jpg"
+                src="/blog/alleppey-vs-kumarakom.webp"
                 alt="Private speed boat gliding from palm-lined Alleppey canals onto open Vembanad Lake toward Kumarakom"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

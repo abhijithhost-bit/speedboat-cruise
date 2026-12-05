@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/evening-boat-ride-alleppey-backwaters",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_sunset_boat_ride.jpg",
+        url: "https://speedboatalleppey.com/alleppey_sunset_boat_ride.webp",
         width: 1200,
         height: 630,
         alt: "Private speed boat cruising during sunset on Vembanad Lake in Alleppey Kerala",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Evening Boat Ride in Alleppey Backwaters: Sunset Experience, Timings & Tips",
     description:
       "Golden hour in Alleppey! Discover timings, sunset views over Vembanad Lake, and why speed boats offer the ultimate dusk experience.",
-    images: ["https://speedboatalleppey.com/alleppey_sunset_boat_ride.jpg"],
+    images: ["https://speedboatalleppey.com/alleppey_sunset_boat_ride.webp"],
   },
 };
 
@@ -69,7 +69,7 @@ export default function EveningBoatRideAlleppeyPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Evening Boat Ride in Alleppey Backwaters: Sunset Experience, Timings & Tips",
-    "image": "https://speedboatalleppey.com/alleppey_sunset_boat_ride.jpg",
+    "image": "https://speedboatalleppey.com/alleppey_sunset_boat_ride.webp",
     "datePublished": "2026-10-13T00:00:00+05:30",
     "dateModified": "2026-10-13T00:00:00+05:30",
     "author": {
@@ -82,7 +82,7 @@ export default function EveningBoatRideAlleppeyPage() {
       "name": "Speed Boat Cruise Alleppey",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://speedboatalleppey.com/logo.png",
+        "url": "https://speedboatalleppey.com/logo.webp",
       },
     },
     "description":
@@ -195,7 +195,7 @@ export default function EveningBoatRideAlleppeyPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_sunset_boat_ride.jpg"
+                src="/alleppey_sunset_boat_ride.webp"
                 alt="Evening speed boat cruise gliding across Vembanad Lake during golden hour sunset in Alleppey Kerala"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"

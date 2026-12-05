@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: "Family Friendly Activities in Alleppey Backwaters",
     description: "The definitive guide to family-friendly activities in Alleppey.",
     url: "https://speedboatalleppey.com/blog/family-activities-alleppey",
-    images: [{ url: "https://speedboatalleppey.com/hero-poster.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
 };
 
@@ -59,7 +59,7 @@ export default function FamilyActivitiesAlleppey() {
         <div className="container mx-auto px-4 sm:px-6">
           <div className="max-w-3xl mx-auto">
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-md">
-              <Image src="/hero-poster.jpg" alt="Family enjoying Alleppey backwaters" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" priority />
+              <Image src="/hero-poster.webp" alt="Family enjoying Alleppey backwaters" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" priority />
             </div>
 
             <p className="text-xl text-gray-600 leading-relaxed font-medium border-l-4 border-emerald-500 pl-5 mb-10">

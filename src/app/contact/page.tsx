@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "Book your private speed boat ride in Alleppey. Call +91 99477 53154 or WhatsApp us. Located at Finishing Point, Alappuzha, Kerala.",
     url: "https://speedboatalleppey.com/contact",
-    images: [{ url: "https://speedboatalleppey.com/og-image.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
   },
 };
 
@@ -40,7 +40,7 @@ export default function ContactPage() {
           </Link>
           <div className="flex items-center justify-center gap-3 mb-4">
             <div className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-emerald-400/50">
-              <Image src="/logo.png" alt="Speed Boat Cruise Alleppey" fill className="object-cover" sizes="40px" />
+              <Image src="/logo.webp" alt="Speed Boat Cruise Alleppey" fill className="object-cover" sizes="40px" />
             </div>
             <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">Speed Boat Cruise Alleppey</span>
           </div>

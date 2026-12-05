@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog/how-to-book-speed-boat-alleppey",
     images: [
       {
-        url: "https://speedboatalleppey.com/alleppey_speedboat_booking_guide.jpg",
+        url: "https://speedboatalleppey.com/alleppey_speedboat_booking_guide.webp",
         width: 1200,
         height: 675,
         alt: "Private speed boat docked at Finishing Point jetty in Alleppey, Kerala — arrival and direct booking guide",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "How to Book a Speed Boat in Alleppey: Jetty Arrival, Parking & Direct Operator Tips (2026)",
     description:
       "Avoid tourist traps and broker markups when booking a speed boat in Alleppey. Complete local guide covering Finishing Point arrival, car parking, UPI payments, and spot booking.",
-    images: ["https://speedboatalleppey.com/alleppey_speedboat_booking_guide.jpg"],
+    images: ["https://speedboatalleppey.com/alleppey_speedboat_booking_guide.webp"],
   },
 };
 
@@ -103,7 +103,7 @@ export default function HowToBookSpeedBoatAlleppeyPage() {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: "How to Book a Speed Boat in Alleppey: Jetty Arrival, Parking & Direct Operator Tips (2026)",
-    image: "https://speedboatalleppey.com/alleppey_speedboat_booking_guide.jpg",
+    image: "https://speedboatalleppey.com/alleppey_speedboat_booking_guide.webp",
     datePublished: "2026-11-15T10:00:00+05:30",
     dateModified: "2026-11-15T10:00:00+05:30",
     author: {
@@ -116,7 +116,7 @@ export default function HowToBookSpeedBoatAlleppeyPage() {
       name: "Speed Boat Cruise Alleppey",
       logo: {
         "@type": "ImageObject",
-        url: "https://speedboatalleppey.com/logo.png",
+        url: "https://speedboatalleppey.com/logo.webp",
       },
     },
     description:
@@ -263,7 +263,7 @@ export default function HowToBookSpeedBoatAlleppeyPage() {
             {/* Hero Image */}
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-8 shadow-lg border border-gray-100">
               <Image
-                src="/alleppey_speedboat_booking_guide.jpg"
+                src="/alleppey_speedboat_booking_guide.webp"
                 alt="Private speed boat docked cleanly at Finishing Point jetty in Alleppey, Kerala — arrival and direct booking guide"
                 fill
                 sizes="(max-width: 768px) 100vw, 800px"
