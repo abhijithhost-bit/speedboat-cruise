@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import fs from "fs";
-import path from "path";
 import SubpageFooter from "@/components/SubpageFooter";
 
 export const metadata: Metadata = {
@@ -29,30 +27,23 @@ const imageAlts = [
   "Aerial view of speed boat on Kerala backwaters near Alappuzha",
 ];
 
+const galleryImages = [
+  "/WhatsApp Image 2026-01-19 at 12.29.42 PM.webp",
+  "/WhatsApp Image 2026-01-19 at 12.31.09 PM.webp",
+  "/WhatsApp Image 2026-01-19 at 12.34.18 PM.webp",
+  "/WhatsApp Image 2026-01-19 at 12.39.45 PM.webp",
+  "/WhatsApp Image 2026-01-19 at 12.45.00 PM.webp",
+  "/WhatsApp Image 2026-01-19 at 12.50.00 PM.webp",
+  "/alleppey_speedboat_routes.webp",
+  "/hero-poster.webp",
+  "/4card/1-WhatsApp Image 2026-01-19 at 12.23.04 PM.webp",
+  "/4card/2-WhatsApp Image 2026-01-19 at 12.09.16 PM.webp",
+  "/4card/3--WhatsApp Image 2026-01-19 at 12.09.17 PM.webp",
+  "/4card/WhatsApp Image 2026-01-19 at 12.23.05 PM.webp",
+];
+
 export default function GalleryPage() {
-  const publicDir = path.join(process.cwd(), "public");
-  const allowedExt = new Set([".jpg", ".jpeg", ".png", ".webp"]);
-  const excludedFiles = new Set(["logo.webp", "favicon.webp", "og-image.webp"]);
-
-  let images: string[] = [];
-  try {
-    const rootFiles = fs
-      .readdirSync(publicDir)
-      .filter((f) => allowedExt.has(path.extname(f).toLowerCase()) && !excludedFiles.has(f))
-      .map((f) => ({ src: `/${f}`, dir: "root" }));
-
-    const fourCardDir = path.join(publicDir, "4card");
-    const cardFiles = fs.existsSync(fourCardDir)
-      ? fs
-          .readdirSync(fourCardDir)
-          .filter((f) => allowedExt.has(path.extname(f).toLowerCase()))
-          .map((f) => ({ src: `/4card/${f}`, dir: "4card" }))
-      : [];
-
-    images = [...rootFiles, ...cardFiles].map((f) => f.src);
-  } catch {
-    images = [];
-  }
+  const images = galleryImages;
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
