@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "Book your private speed boat ride in Alleppey. Call +91 99477 53154 or WhatsApp us. Located at Finishing Point, Alappuzha, Kerala.",
     url: "https://speedboatalleppey.com/contact",
-    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
 };
 

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "About Speed Boat Cruise Alleppey — Our Story",
     description: "Meet the local experts behind Alleppey's #1 rated private speed boat experience. Certified pilots, eco-friendly engines, 232+ five-star reviews.",
     url: "https://speedboatalleppey.com/about",
-    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
 };
 

@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: `${siteUrl}/og-image.webp`,
+        url: `${siteUrl}/hero-poster.webp`,
         width: 1200,
         height: 630,
         alt: "Speed Boat Cruise Alleppey — #1 Private Kerala Backwater Tour",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     title: "Speed Boat in Alleppey | #1 Private Backwater Speed Boat Cruise",
     description:
       "Experience the thrill of a private speed boat in Alleppey's stunning backwaters. 10-min, 30-min & 1-hour packages. Rated 5★ on Google.",
-    images: [`${siteUrl}/og-image.webp`],
+    images: [`${siteUrl}/hero-poster.webp`],
   },
   robots: {
     index: true,
@@ -112,7 +112,7 @@ export default function RootLayout({
               "telephone": "+919947753154",
               "email": "abhijithabcd74@gmail.com",
               "image": [
-                "https://speedboatalleppey.com/og-image.webp",
+                "https://speedboatalleppey.com/hero-poster.webp",
                 "https://speedboatalleppey.com/WhatsApp%20Image%202026-01-19%20at%2012.39.45%20PM.webp",
                 "https://speedboatalleppey.com/WhatsApp%20Image%202026-01-19%20at%2012.29.42%20PM.webp"
               ],

@@ -14,11 +14,22 @@ export const metadata: Metadata = {
     title: "Alleppey Travel Blog — Tips & Guides",
     description: "Expert travel guides for Alleppey, Kerala — written by locals who live and work on the backwaters every day.",
     url: "https://speedboatalleppey.com/blog",
-    images: [{ url: "https://speedboatalleppey.com/og-image.webp", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
 };
 
 export const posts = [
+  {
+    slug: "alleppey-food-and-toddy-shop-guide",
+    title: "Alleppey Food & Toddy Shop Guide: Karimeen, Backwater Dining & Boat Stops (2026–2027)",
+    excerpt:
+      "What to eat in Alleppey? Discover must-try dishes like Karimeen Pollichathu & Kuttanad duck roast, toddy shop etiquette, 2026–2027 meal prices, and boat-stop lunch plans.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Food & Local Guide",
+    image: "/blog/alleppey-food-and-toddy-shop-guide.webp",
+    imageAlt: "Kerala banana-leaf seafood spread with Karimeen Pollichathu at a palm-shaded Alleppey backwater table with a white speed boat passing on the canal",
+  },
   {
     slug: "kayaking-in-alleppey-backwaters-guide",
     title: "Kayaking in Alleppey Backwaters: Sunrise Routes, Prices & Speed Boat Combo (2026–2027)",
