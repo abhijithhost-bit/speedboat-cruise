@@ -20,6 +20,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "kayaking-in-alleppey-backwaters-guide",
+    title: "Kayaking in Alleppey Backwaters: Sunrise Routes, Prices & Speed Boat Combo (2026–2027)",
+    excerpt:
+      "Planning kayaking in Alleppey? Compare sunrise vs sunset routes, 2026–2027 prices (₹600–₹1,500), Kainakary micro-canals, safety tips, and how to pair kayaking with a speed boat.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Activity Guide",
+    image: "/blog/kayaking-in-alleppey-backwaters-guide.webp",
+    imageAlt: "Sunrise kayaking along a palm-lined Alleppey backwater canal with a white speed boat cruising in the wider lake channel ahead",
+  },
+  {
     slug: "alleppey-to-varkala-distance-route-guide",
     title: "Alleppey to Varkala: Distance, Train, Cab & Best Route (2026–2027)",
     excerpt:
