@@ -20,6 +20,17 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "nehru-trophy-boat-race-alleppey-guide",
+    title: "Nehru Trophy Boat Race Alleppey: Dates, Tickets & Local Guide (2026–2027)",
+    excerpt:
+      "Planning for the Nehru Trophy Boat Race in Alleppey? Get Punnamada Lake race dates, ticket pavilion prices, snake boat (Chundan Vallam) categories, and race-day tips.",
+    date: "December 2026",
+    readTime: "9 min read",
+    category: "Festivals & Heritage",
+    image: "/blog/nehru-trophy-boat-race-alleppey-guide.webp",
+    imageAlt: "Two traditional wooden Chundan Vallam snake boats racing side by side with synchronized rowers on Punnamada Lake during the Nehru Trophy Boat Race in Alleppey",
+  },
+  {
     slug: "alleppey-food-and-toddy-shop-guide",
     title: "Alleppey Food & Toddy Shop Guide: Karimeen, Backwater Dining & Boat Stops (2026–2027)",
     excerpt:
