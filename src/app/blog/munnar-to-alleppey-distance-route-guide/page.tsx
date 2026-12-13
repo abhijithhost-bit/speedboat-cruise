@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Munnar to Alleppey: Distance, Route, Cab & Backwater Guide",
@@ -79,7 +80,7 @@ const QuickDispatchSpotlight = () => (
 
       <div className="pt-2 flex flex-col sm:flex-row gap-3">
         <a
-          href="https://wa.me/919947753154?text=Hi!%20I%20am%20traveling%20from%20Munnar%20to%20Alleppey%20and%20would%20like%20to%20book%20a%20private%20speed%20boat%20slot."
+          href={getWhatsAppUrl("Hi! I am traveling from Munnar to Alleppey and would like to book a private speed boat slot.")}
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 text-center py-3 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:scale-[1.02] flex items-center justify-center gap-2"
@@ -747,7 +748,7 @@ export default function MunnarToAlleppeyGuidePage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href="https://wa.me/919947753154?text=Hi!%20I'm%20coming%20to%20Alleppey%20from%20Munnar%20and%20want%20to%20book%20a%20private%20speed%20boat%20ride."
+                    href={getWhatsAppUrl("Hi! I'm coming to Alleppey from Munnar and want to book a private speed boat ride.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

@@ -3,6 +3,7 @@ import { Poppins } from "next/font/google";
 import type { Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
+import { PRIMARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -109,7 +110,7 @@ export default function RootLayout({
               "name": "Speed Boat Cruise Alleppey",
               "description": "The best speed boat in Alleppey offering private backwater tours through Vembanad Lake and Kerala village canals. 10-min, 30-min and 1-hour packages available.",
               "url": "https://speedboatalleppey.com",
-              "telephone": "+919947753154",
+              "telephone": PRIMARY_PHONE.e164,
               "email": "abhijithabcd74@gmail.com",
               "image": [
                 "https://speedboatalleppey.com/hero-poster.webp",
@@ -210,7 +211,7 @@ export default function RootLayout({
           
           {/* WhatsApp Button */}
           <a
-            href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20speedboat%20cruise.%20Could%20you%20please%20share%20availability%20and%20pricing%3F"
+            href={getWhatsAppUrl("Hi! I'd like to book a speedboat cruise. Could you please share availability and pricing?")}
             target="_blank"
             rel="noopener noreferrer"
             className="flex bg-[#25D366] text-white p-3.5 md:p-4 rounded-full shadow-lg shadow-[#25D366]/40 hover:scale-110 hover:-translate-y-1 transition-all duration-300 items-center justify-center group relative"

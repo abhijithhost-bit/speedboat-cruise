@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Pathiramanal Island Alleppey: Boat Guide, Timings & Birds",
@@ -79,7 +80,7 @@ const PathiramanalSpotlight = () => (
 
       <div className="pt-2 flex flex-col sm:flex-row gap-3">
         <a
-          href="https://wa.me/919947753154?text=Hi!%20I%20would%20like%20to%20book%20a%20private%20speed%20boat%20trip%20to%20Pathiramanal%20Island%20from%20Finishing%20Point."
+          href={getWhatsAppUrl("Hi! I would like to book a private speed boat trip to Pathiramanal Island from Finishing Point.")}
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 text-center py-3 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:scale-[1.02] flex items-center justify-center gap-2"
@@ -552,7 +553,7 @@ export default function PathiramanalIslandBoatGuidePage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20private%20speed%20boat%20trip%20to%20Pathiramanal%20Island."
+                    href={getWhatsAppUrl("Hi! I'd like to book a private speed boat trip to Pathiramanal Island.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

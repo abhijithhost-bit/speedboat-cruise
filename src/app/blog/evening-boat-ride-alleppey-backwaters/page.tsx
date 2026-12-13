@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Evening Boat Ride in Alleppey Backwaters: Sunset Experience, Timings & Tips",
@@ -44,7 +45,7 @@ const BookingCTA = () => (
     </p>
     <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
       <a
-        href="https://wa.me/919947753154?text=Hi!%20I%20read%20your%20evening%20boat%20ride%20guide%20and%20would%20like%20to%20reserve%20a%20sunset%20speed%20boat%20slot."
+        href={getWhatsAppUrl("Hi! I read your evening boat ride guide and would like to reserve a sunset speed boat slot.")}
         target="_blank"
         rel="noopener noreferrer"
         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

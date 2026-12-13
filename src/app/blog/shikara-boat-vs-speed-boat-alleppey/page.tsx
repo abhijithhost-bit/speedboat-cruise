@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Shikara Boat vs Speed Boat in Alleppey | Which is Better?",
@@ -21,7 +22,7 @@ const BookingCTA = () => (
     <p className="text-sm text-emerald-700 font-semibold uppercase tracking-widest mb-2">Ready for an Adventure?</p>
     <h3 className="text-xl font-bold text-gray-900 mb-2">Book a Speed Boat Cruise Now</h3>
     <p className="text-gray-600 text-sm mb-5">Cover more distance · Private & Exclusive · Safe & Thrilling</p>
-    <a href="https://wa.me/919947753154?text=Hi!%20I%20read%20your%20comparison%20guide%20and%20would%20like%20to%20book%20a%20speed%20boat%20tour%20in%20Alleppey." target="_blank" rel="noopener noreferrer"
+    <a href={getWhatsAppUrl("Hi! I read your comparison guide and would like to book a speed boat tour in Alleppey.")} target="_blank" rel="noopener noreferrer"
       className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105">
       Book on WhatsApp →
     </a>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 const pageUrl = "https://speedboatalleppey.com/blog/alleppey-to-varkala-distance-route-guide";
 const imageUrl = "https://speedboatalleppey.com/blog/alleppey-to-varkala-distance-route-guide.webp";
@@ -352,7 +353,7 @@ export default function AlleppeyToVarkalaGuidePage() {
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
-                href="https://wa.me/919947753154?text=Hi!%20I%27m%20travelling%20from%20Alleppey%20to%20Varkala%20and%20want%20to%20book%20a%20morning%20speed%20boat%20ride."
+                href={getWhatsAppUrl("Hi! I'm travelling from Alleppey to Varkala and want to book a morning speed boat ride.")}
                 className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
               >
                 Check morning slots on WhatsApp

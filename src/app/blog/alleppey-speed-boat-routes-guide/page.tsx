@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Alleppey Speed Boat Routes Explained — Punnamada, Kainakary & Vembanad Lake",
@@ -35,7 +36,7 @@ const BookingCTA = () => (
     </p>
     <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
       <a
-        href="https://wa.me/919947753154?text=Hi!%20I%20read%20your%20speed%20boat%20routes%20guide%20and%20would%20like%20to%20book%20a%20ride."
+        href={getWhatsAppUrl("Hi! I read your speed boat routes guide and would like to book a ride.")}
         target="_blank"
         rel="noopener noreferrer"
         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"
@@ -207,7 +208,7 @@ export default function AlleppeySpeedBoatRoutesPage() {
                 <div className="pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
                   <span className="text-xs text-gray-500"><strong>Best for:</strong> Families, photographers, first-time visitors</span>
                   <a
-                    href="https://wa.me/919947753154?text=Hi!%20I%20want%20to%20book%20the%201-Hour%20Village%20Safari%20route%20(30km)%20in%20Alleppey."
+                    href={getWhatsAppUrl("Hi! I want to book the 1-Hour Village Safari route (30km) in Alleppey.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 hover:text-emerald-700 underline"
@@ -250,7 +251,7 @@ export default function AlleppeySpeedBoatRoutesPage() {
                 <div className="pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
                   <span className="text-xs text-gray-500"><strong>Best for:</strong> Couples, transit travelers, quick thrill seekers</span>
                   <a
-                    href="https://wa.me/919947753154?text=Hi!%20I%20want%20to%20book%20the%2030-Minute%20Lake%20Explorer%20route%20(15km)%20in%20Alleppey."
+                    href={getWhatsAppUrl("Hi! I want to book the 30-Minute Lake Explorer route (15km) in Alleppey.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700 underline"
@@ -293,7 +294,7 @@ export default function AlleppeySpeedBoatRoutesPage() {
                 <div className="pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
                   <span className="text-xs text-gray-500"><strong>Best for:</strong> Adrenaline junkies, budget speed runs, groups</span>
                   <a
-                    href="https://wa.me/919947753154?text=Hi!%20I%20want%20to%20book%20the%2010-Minute%20Quick%20Thrill%20route%20in%20Alleppey."
+                    href={getWhatsAppUrl("Hi! I want to book the 10-Minute Quick Thrill route in Alleppey.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-600 hover:text-orange-700 underline"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
@@ -78,7 +79,7 @@ const QuickThrillSpotlight = () => (
 
       <div className="pt-2 flex flex-col sm:flex-row gap-3">
         <a
-          href="https://wa.me/919947753154?text=Hi!%20I'm%20interested%20in%20booking%20the%2010-Minute%20Quick%20Thrill%20Speed%20Boat%20Sprint%20on%20Punnamada%20Lake."
+          href={getWhatsAppUrl("Hi! I'm interested in booking the 10-Minute Quick Thrill Speed Boat Sprint on Punnamada Lake.")}
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 text-center py-3 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs sm:text-sm font-bold transition-all shadow-md hover:scale-[1.02] flex items-center justify-center gap-2"
@@ -670,7 +671,7 @@ export default function PunnamadaLakeSpeedBoatGuidePage() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                   <a
-                    href="https://wa.me/919947753154?text=Hi!%20I'd%20like%20to%20book%20a%20private%20speed%20boat%20sprint%20on%20Punnamada%20Lake."
+                    href={getWhatsAppUrl("Hi! I'd like to book a private speed boat sprint on Punnamada Lake.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105 shadow-md shadow-emerald-500/20"

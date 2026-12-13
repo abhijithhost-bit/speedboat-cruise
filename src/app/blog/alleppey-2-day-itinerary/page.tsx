@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 const pageUrl = "https://speedboatalleppey.com/blog/alleppey-2-day-itinerary";
 const imageUrl = "https://speedboatalleppey.com/blog/alleppey-2-day-itinerary.webp";
@@ -195,7 +196,7 @@ export default function AlleppeyTwoDayItineraryPage() {
             <h2 className="mt-3 text-3xl font-bold">Ask about a private Alleppey speed boat route</h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-emerald-50">Share your arrival time and group size. We’ll help you choose a practical duration without duplicating the rest of your two-day itinerary.</p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <a href="https://wa.me/919947753154?text=Hi!%20I%27m%20planning%20a%202-day%20Alleppey%20trip.%20Please%20share%20private%20speed%20boat%20options." className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300">Check availability on WhatsApp</a>
+              <a href={getWhatsAppUrl("Hi! I'm planning a 2-day Alleppey trip. Please share private speed boat options.")} className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300">Check availability on WhatsApp</a>
               <Link href="/blog/alleppey-speed-boat-cost-price-guide-2026" className="rounded-full border border-emerald-400 px-6 py-3 font-bold text-white transition hover:bg-white/10">View the price guide</Link>
             </div>
           </aside>

@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import './BookingWidget.css';
+import { getWhatsAppUrl } from '@/lib/contact';
 
 // ─── Packages ────────────────────────────────────────────────────────────────
 const PACKAGES = [
@@ -274,14 +275,14 @@ export default function BookingWidget() {
     return d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
   }
 
-  const whatsappUrl = `https://wa.me/919947753154?text=${encodeURIComponent(
+  const whatsappUrl = getWhatsAppUrl(
     `Hi! I'd like to book the *${pkg.title} (${pkg.duration})* speed boat cruise in Alleppey.\n\n` +
     `Date: ${selectedDate ? (formatDate(selectedDate) ?? 'flexible') : 'flexible'}\n` +
     `Preferred Time: ${selectedTime ?? 'flexible'}\n` +
     `Guests: ${guests}\n` +
     `Total: ${formatINR(total)}\n\n` +
     `Could you please confirm availability and proceed with the booking?`
-  )}`;
+  );
 
   const triggerCls = (active: boolean) => [
     'booking-trigger-btn',

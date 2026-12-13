@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SubpageFooter from "@/components/SubpageFooter";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 const pageUrl = "https://speedboatalleppey.com/blog/nehru-trophy-boat-race-alleppey-guide";
 const imageUrl = "https://speedboatalleppey.com/blog/nehru-trophy-boat-race-alleppey-guide.webp";
@@ -391,7 +392,7 @@ export default function NehruTrophyBoatRaceGuidePage() {
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
-                href="https://wa.me/919947753154?text=Hi!%20I%27m%20visiting%20Alleppey%20and%20want%20to%20book%20a%20private%20speed%20boat%20ride%20on%20Punnamada%20Lake."
+                href={getWhatsAppUrl("Hi! I'm visiting Alleppey and want to book a private speed boat ride on Punnamada Lake.")}
                 className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
               >
                 Book on WhatsApp
