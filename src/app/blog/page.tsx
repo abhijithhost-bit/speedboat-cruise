@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "where-to-stay-in-alleppey-guide",
+    title: "Where to Stay in Alleppey: Best Areas, Backwater Resorts & Homestays (2026–2027)",
+    excerpt:
+      "Wondering where to stay in Alleppey? Compare Punnamada, Finishing Point, Kainakary canals, Alappuzha Beach, and Marari Beach—plus homestays vs backwater resorts and 2026–2027 rates.",
+    date: "December 2026",
+    readTime: "9 min read",
+    category: "Accommodation & Planning",
+    image: "/blog/where-to-stay-in-alleppey-guide.webp",
+    imageAlt:
+      "Golden-hour Kerala backwater cottage and homestay veranda among coconut palms beside Punnamada Lake in Alleppey with a white speed boat cruising in the distance",
+  },
+  {
     slug: "nehru-trophy-boat-race-alleppey-guide",
     title: "Nehru Trophy Boat Race Alleppey: Dates, Tickets & Local Guide (2026–2027)",
     excerpt:
