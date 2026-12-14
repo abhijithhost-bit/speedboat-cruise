@@ -178,7 +178,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <div className="mt-3 space-y-1 text-sm text-gray-700">
                   <p><strong>{businessName}</strong></p>
-                  <p>Finishing Point, Alappuzha, Kerala 688012, India</p>
+                  <p>Finishing Point, Alappuzha, Kerala 688013, India</p>
                   <p>Email: <a href={`mailto:${email}`}>{email}</a></p>
                   <p>Phone: <a href={PRIMARY_PHONE.telHref}>{PRIMARY_PHONE.display}</a></p>
                   <p>Website: <a href={siteUrl}>{siteUrl}</a></p>

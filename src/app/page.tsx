@@ -62,6 +62,7 @@ export default function Home() {
               "streetAddress": "Finishing Point",
               "addressLocality": "Alleppey",
               "addressRegion": "Kerala",
+              "postalCode": "688013",
               "addressCountry": "IN"
             },
             "aggregateRating": {

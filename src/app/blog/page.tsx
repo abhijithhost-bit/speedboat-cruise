@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "thekkady-to-alleppey-distance-route-guide",
+    title: "Thekkady to Alleppey: Distance, Best Route, Cab & Bus Guide (2026–2027)",
+    excerpt:
+      "Travelling from Thekkady (Kumily) to Alleppey? Compare distance (140–150 km), NH 183 KK Road & AC Road routes, cab fares, KSRTC buses, and afternoon speed boat slots.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/thekkady-to-alleppey-distance-route-guide.jpg",
+    imageAlt:
+      "Private white speed boat gliding across calm emerald-green Alleppey backwater canals lined with coconut palms in warm afternoon light with misty Western Ghats hills on the horizon",
+  },
+  {
     slug: "where-to-stay-in-alleppey-guide",
     title: "Where to Stay in Alleppey: Best Areas, Backwater Resorts & Homestays (2026–2027)",
     excerpt:

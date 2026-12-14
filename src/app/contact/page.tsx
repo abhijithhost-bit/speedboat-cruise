@@ -107,7 +107,7 @@ export default function ContactPage() {
               <div>
                 <p className="text-xs text-gray-500 uppercase tracking-widest font-bold mb-1">Departure Point</p>
                 <p className="text-lg font-bold text-gray-900">Finishing Point</p>
-                <p className="text-sm text-gray-600 mt-1">Alappuzha (Alleppey)<br />Kerala 688012</p>
+                <p className="text-sm text-gray-600 mt-1">Alappuzha (Alleppey)<br />Kerala 688013</p>
               </div>
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function ContactPage() {
                     <span className="text-emerald-500 mt-0.5 flex-shrink-0">📍</span>
                     <div>
                       <p className="font-semibold text-gray-900">Finishing Point (Alleppey Boat Jetty)</p>
-                      <p className="text-sm">Alappuzha, Kerala 688012 — the main backwater hub in town</p>
+                      <p className="text-sm">Alappuzha, Kerala 688013 — the main backwater hub in town</p>
                     </div>
                   </div>
                   <div className="flex gap-3">

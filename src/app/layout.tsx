@@ -125,7 +125,7 @@ export default function RootLayout({
                 "streetAddress": "Finishing Point",
                 "addressLocality": "Alappuzha",
                 "addressRegion": "Kerala",
-                "postalCode": "688012",
+                "postalCode": "688013",
                 "addressCountry": "IN"
               },
               "geo": {

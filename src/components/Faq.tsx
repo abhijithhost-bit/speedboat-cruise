@@ -98,7 +98,7 @@ const faqData = [
                 <ul className="space-y-2 text-gray-600">
                     <li className="flex items-start gap-2">
                         <span className="text-emerald-500 mt-0.5">📍</span>
-                        <span><strong>Location:</strong> Finishing Point, Alappuzha, Kerala 688012</span>
+                        <span><strong>Location:</strong> Finishing Point, Alappuzha, Kerala 688013</span>
                     </li>
                     <li className="flex items-start gap-2">
                         <span className="text-emerald-500 mt-0.5">🛺</span>
