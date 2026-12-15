@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -188,7 +189,9 @@ export default function Home() {
           <PackageCards />
 
           {/* Booking Widget */}
-          <BookingWidget />
+          <Suspense fallback={<div id="booking-widget" className="scroll-mt-24 mt-10 sm:mt-16 mx-auto max-w-2xl w-full min-h-[420px]" />}>
+            <BookingWidget />
+          </Suspense>
         </div>
       </section>
 

@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { createPortal } from 'react-dom';
+import { useSearchParams } from 'next/navigation';
 import './BookingWidget.css';
 import { getWhatsAppUrl } from '@/lib/contact';
 
@@ -213,6 +214,7 @@ function TimeChipGrid({ selectedTime, onSelect }: {
 
 // ─── Main Widget ──────────────────────────────────────────────────────────────
 export default function BookingWidget() {
+  const searchParams = useSearchParams();
   const today = new Date(); today.setHours(0, 0, 0, 0);
 
   const [selectedPkgId, setSelectedPkgId] = useState(PACKAGES[0].id);
@@ -257,6 +259,17 @@ export default function BookingWidget() {
     return () => document.removeEventListener('mousedown', handleOutsideClick);
   }, [handleOutsideClick]);
 
+  // Package pre-selection from URL ?ride=<id>
+  useEffect(() => {
+    const ride = searchParams.get('ride');
+    if (ride && PACKAGES.some(p => p.id === ride)) {
+      setSelectedPkgId(ride);
+      requestAnimationFrame(() => {
+        document.getElementById('booking-widget')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  }, [searchParams]);
+
   // Package pre-selection from PackageCards section
   useEffect(() => {
     const h = (e: Event) => {
@@ -299,7 +312,7 @@ export default function BookingWidget() {
   );
 
   return (
-    <div id="booking-widget" className="mt-10 sm:mt-16 mx-auto max-w-2xl w-full px-0">
+    <div id="booking-widget" className="scroll-mt-24 mt-10 sm:mt-16 mx-auto max-w-2xl w-full px-0">
       <div className="booking-widget-container">
         <div className="absolute -top-[1px] -left-[1px] -right-[1px] h-1.5 bg-gradient-to-r from-emerald-400 via-teal-500 to-emerald-400 rounded-t-3xl" />
         <div className="p-4 sm:p-7 pt-6 sm:pt-8 flex flex-col gap-5 sm:gap-6">

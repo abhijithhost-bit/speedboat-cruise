@@ -1,5 +1,7 @@
 'use client';
 
+import Link from 'next/link';
+
 const PACKAGES = [
   {
     id: "village-discovery",
@@ -84,13 +86,15 @@ export default function PackageCards() {
               </div>
 
               <div className="mt-auto space-y-3">
-                <button
+                <Link
+                  href={`/?ride=${pkg.id}#booking-widget`}
+                  scroll={false}
                   onClick={() => handleSelect(pkg.id)}
                   className={`flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-bold transition-all duration-300 bg-gradient-to-r ${pkg.color} text-white shadow-lg hover:shadow-xl hover:scale-[1.02]`}
                 >
                   Select Package
                   <span className="inline-block group-hover:translate-x-1 transition-transform">→</span>
-                </button>
+                </Link>
                 <div className="pt-3 border-t border-gray-200 flex items-center justify-between">
                   <span className="text-[10px] sm:text-xs text-gray-500 flex items-center gap-1">
                     <svg className="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
