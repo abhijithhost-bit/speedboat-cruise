@@ -189,7 +189,7 @@ export default function Home() {
           <PackageCards />
 
           {/* Booking Widget */}
-          <Suspense fallback={<div id="booking-widget" className="scroll-mt-24 mt-10 sm:mt-16 mx-auto max-w-2xl w-full min-h-[420px]" />}>
+          <Suspense fallback={<div className="scroll-mt-24 mt-10 sm:mt-16 mx-auto max-w-2xl w-full min-h-[420px]" />}>
             <BookingWidget />
           </Suspense>
         </div>

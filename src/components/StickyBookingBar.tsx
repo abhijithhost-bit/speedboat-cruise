@@ -14,28 +14,49 @@ export default function StickyBookingBar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Track if booking widget is on screen
+  // Track if booking widget is on screen (re-binds if Suspense swaps the element)
   useEffect(() => {
-    const widget = document.getElementById('booking-widget');
-    if (!widget) return;
+    let observedEl: Element | null = null;
 
-    const observer = new IntersectionObserver(
+    const intersectionObserver = new IntersectionObserver(
       ([entry]) => {
         setIsWidgetVisible(entry.isIntersecting);
       },
-      { root: null, rootMargin: '0px', threshold: 0 }
+      { root: null, rootMargin: '0px 0px -100px 0px', threshold: 0 }
     );
 
-    observer.observe(widget);
-    return () => observer.disconnect();
+    const syncObservedWidget = () => {
+      const widget = document.getElementById('booking-widget');
+      if (widget === observedEl) return;
+
+      if (observedEl) intersectionObserver.unobserve(observedEl);
+      observedEl = widget;
+
+      if (widget) {
+        intersectionObserver.observe(widget);
+      } else {
+        setIsWidgetVisible(false);
+      }
+    };
+
+    syncObservedWidget();
+
+    const mutationObserver = new MutationObserver(syncObservedWidget);
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      mutationObserver.disconnect();
+      intersectionObserver.disconnect();
+    };
   }, []);
 
   const visible = isScrolled && !isWidgetVisible;
 
   return (
     <div
+      aria-hidden={!visible}
       className={`fixed z-50 md:hidden transition-transform duration-500 ease-out left-4 right-4 ${
-        visible ? 'translate-y-0' : 'translate-y-[150%]'
+        visible ? 'translate-y-0 pointer-events-auto' : 'translate-y-[150%] pointer-events-none'
       }`}
       style={{ bottom: 'calc(16px + env(safe-area-inset-bottom))' }}
     >
