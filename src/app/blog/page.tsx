@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-to-kollam-backwater-boat-guide",
+    title: "Alleppey to Kollam Backwater Boat & Ferry Guide: Timings, Price & Route (2026–2027)",
+    excerpt:
+      "Planning the Alleppey to Kollam backwater boat? Check 2026–2027 KSWTD & DTPC ferry timings (10:30 AM), ticket prices, 8-hour route stops, and faster speed boat + train options.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/alleppey-to-kollam-backwater-boat-guide.jpg",
+    imageAlt:
+      "Private white speed boat gliding across calm emerald-green Alleppey backwater canals with a traditional passenger ferry cruising ahead in golden morning light",
+  },
+  {
     slug: "thekkady-to-alleppey-distance-route-guide",
     title: "Thekkady to Alleppey: Distance, Best Route, Cab & Bus Guide (2026–2027)",
     excerpt:
