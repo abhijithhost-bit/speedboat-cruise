@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-honeymoon-couples-guide",
+    title: "Alleppey for Couples & Honeymooners: Romantic Cruises & Guide (2026–2027)",
+    excerpt:
+      "Planning an Alleppey honeymoon or romantic getaway? Discover private sunset speed boat rides, boutique backwater resorts, quiet canals, and couple-friendly tips for 2026–2027.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Couples & Honeymoon",
+    image: "/blog/alleppey-honeymoon-couples-guide.webp",
+    imageAlt:
+      "Couple wearing certified life jackets enjoying a private white speed boat cruise across golden-hour Alleppey backwaters lined with coconut palms",
+  },
+  {
     slug: "alleppey-to-kollam-backwater-boat-guide",
     title: "Alleppey to Kollam Backwater Boat & Ferry Guide: Timings, Price & Route (2026–2027)",
     excerpt:
