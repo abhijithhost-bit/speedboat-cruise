@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-houseboat-price-guide",
+    title: "Alleppey Houseboat Price Guide (2026–2027): Rates & AC Rules",
+    excerpt:
+      "Check 2026–2027 Alleppey houseboat prices for 1BR, 2BR & day cruises (Deluxe, Premium & Luxury), AC timings, peak surcharges, hidden fees & KIV licensing.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Pricing & Planning",
+    image: "/blog/alleppey-houseboat-price-guide.webp",
+    imageAlt:
+      "Traditional Kerala thatched kettuvallam houseboat gliding across calm emerald Alleppey backwaters lined with coconut palms in golden morning light",
+  },
+  {
     slug: "alleppey-honeymoon-couples-guide",
     title: "Alleppey for Couples & Honeymooners: Romantic Cruises & Guide (2026–2027)",
     excerpt:
