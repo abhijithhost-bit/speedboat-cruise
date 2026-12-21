@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "how-to-reach-alleppey-from-bangalore",
+    title: "How to Reach Alleppey from Bangalore (2026–2027): Best Routes",
+    excerpt:
+      "Plan Bangalore to Alleppey (560–590 km): daily train 16315 timings (SBC to ALLP), KSRTC AC buses, BLR–COK flights, NH44/NH544 road trip & jetty transfer.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/how-to-reach-alleppey-from-bangalore.webp",
+    imageAlt:
+      "Morning sunlight over misty emerald Alleppey backwaters lined with coconut palms and a scenic Kerala bridge with a white speed boat gliding below",
+  },
+  {
     slug: "alleppey-houseboat-price-guide",
     title: "Alleppey Houseboat Price Guide (2026–2027): Rates & AC Rules",
     excerpt:
