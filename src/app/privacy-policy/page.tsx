@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
-import { PRIMARY_PHONE } from "@/lib/contact";
+import { PRIMARY_PHONE, SECONDARY_PHONE } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Speed Boat Cruise Alleppey",
@@ -180,7 +180,12 @@ export default function PrivacyPolicyPage() {
                   <p><strong>{businessName}</strong></p>
                   <p>Finishing Point, Alappuzha, Kerala 688013, India</p>
                   <p>Email: <a href={`mailto:${email}`}>{email}</a></p>
-                  <p>Phone: <a href={PRIMARY_PHONE.telHref}>{PRIMARY_PHONE.display}</a></p>
+                  <p>
+                    Phone:{" "}
+                    <a href={PRIMARY_PHONE.telHref}>{PRIMARY_PHONE.display}</a>
+                    {" / "}
+                    <a href={SECONDARY_PHONE.telHref}>{SECONDARY_PHONE.display}</a>
+                  </p>
                   <p>Website: <a href={siteUrl}>{siteUrl}</a></p>
                 </div>
               </div>

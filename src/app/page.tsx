@@ -11,7 +11,7 @@ import { videoData } from "@/components/video";
 import fs from "fs";
 import path from "path";
 import "./home.css";
-import { PRIMARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
+import { PRIMARY_PHONE, SECONDARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
 
 export default function Home() {
   // Discover all images from public/ at render time (server component)
@@ -594,9 +594,12 @@ export default function Home() {
                   <span className="text-emerald-500 mt-1 text-sm sm:text-base">📍</span>
                   <span className="text-sm sm:text-base">Finishing Point,<br />Alleppey, Kerala</span>
                 </li>
-                <li className="flex items-center gap-2 sm:gap-3">
-                  <span className="text-emerald-500 text-sm sm:text-base">📞</span>
-                  <a href={PRIMARY_PHONE.telHref} className="text-sm sm:text-base hover:text-gray-900 transition-colors">{PRIMARY_PHONE.display}</a>
+                <li className="flex items-start gap-2 sm:gap-3">
+                  <span className="text-emerald-500 mt-0.5 text-sm sm:text-base">📞</span>
+                  <div className="flex flex-col gap-1">
+                    <a href={PRIMARY_PHONE.telHref} className="text-sm sm:text-base hover:text-gray-900 transition-colors">{PRIMARY_PHONE.display}</a>
+                    <a href={SECONDARY_PHONE.telHref} className="text-sm sm:text-base hover:text-gray-900 transition-colors">{SECONDARY_PHONE.display}</a>
+                  </div>
                 </li>
                 <li className="flex items-center gap-2 sm:gap-3">
                   <span className="text-emerald-500 text-sm sm:text-base">✉️</span>
