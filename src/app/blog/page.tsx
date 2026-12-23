@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-before-houseboat-check-in-after-checkout",
+    title: "Things to Do in Alleppey Before Houseboat Check-in & After Checkout",
+    excerpt:
+      "Have spare hours before 12 PM houseboat boarding or after 9 AM checkout in Alleppey? Plan sunrise speed boat rides, luggage tips, breakfast, museums & beach stops.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Houseboat Tips",
+    image: "/blog/alleppey-before-houseboat-check-in-after-checkout.webp",
+    imageAlt:
+      "Morning sunlight over Alleppey backwaters with moored Kerala houseboats along coconut palms and a white private speed boat gliding across calm emerald water",
+  },
+  {
     slug: "how-to-reach-alleppey-from-bangalore",
     title: "How to Reach Alleppey from Bangalore (2026–2027): Best Routes",
     excerpt:
