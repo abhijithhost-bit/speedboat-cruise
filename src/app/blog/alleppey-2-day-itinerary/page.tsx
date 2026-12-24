@@ -203,7 +203,8 @@ export default function AlleppeyTwoDayItineraryPage() {
 
           <div className="mt-12 border-t border-gray-200 pt-8">
             <p className="mb-4 text-sm font-bold uppercase tracking-widest text-gray-500">Continue planning</p>
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2">
+              <Link href="/blog/alleppey-trip-cost-budget-guide" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Alleppey trip cost & budget →</Link>
               <Link href="/blog/how-to-reach-alleppey-from-kochi" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Kochi to Alleppey guide →</Link>
               <Link href="/blog/alleppey-beach-vs-marari-beach-guide" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Alleppey vs Marari Beach →</Link>
               <Link href="/blog/alleppey-1-day-trip-itinerary" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Only have one day? →</Link>

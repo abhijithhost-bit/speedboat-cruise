@@ -455,7 +455,13 @@ export default function AlleppeyHouseboatPriceGuidePage() {
 
           <div className="mt-12 border-t border-gray-200 pt-8">
             <p className="mb-4 text-sm font-bold uppercase tracking-widest text-gray-500">Continue planning</p>
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2">
+              <Link
+                href="/blog/alleppey-trip-cost-budget-guide"
+                className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"
+              >
+                Full Alleppey trip budget →
+              </Link>
               <Link
                 href="/blog/speed-boat-vs-houseboat-alleppey"
                 className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"

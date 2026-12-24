@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-trip-cost-budget-guide",
+    title: "Alleppey Trip Cost & Budget Guide (2026–2027): Real Breakdown",
+    excerpt:
+      "Planning an Alleppey trip budget for 2026–2027? Compare real 1-day, 2-day & 3-day costs for solo, couples & families—stays, boats, food & local transport.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Pricing & Planning",
+    image: "/blog/alleppey-trip-cost-budget-guide.webp",
+    imageAlt:
+      "Morning sunlight over Alleppey backwaters with a Kerala lakeside homestay, a moored traditional houseboat, and a white private speed boat on calm emerald water",
+  },
+  {
     slug: "alleppey-before-houseboat-check-in-after-checkout",
     title: "Things to Do in Alleppey Before Houseboat Check-in & After Checkout",
     excerpt:
