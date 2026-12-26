@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "alleppey-public-ferry-guide",
+    title: "Alleppey Public Ferry Guide (2026–2027): SWTD Timings & Fares",
+    excerpt:
+      "Alleppey SWTD government public ferry guide: Alappuzha to Kottayam, Nedumudy, Kainakary & Changanassery timings, fares, jetty tips & boat comparison.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Ferry & Local Guide",
+    image: "/blog/alleppey-public-ferry-guide.webp",
+    imageAlt:
+      "Classic Kerala SWTD public passenger ferry gliding across calm emerald-green Alleppey Kuttanad backwaters lined with coconut palms in golden morning light",
+  },
+  {
     slug: "alleppey-trip-cost-budget-guide",
     title: "Alleppey Trip Cost & Budget Guide (2026–2027): Real Breakdown",
     excerpt:

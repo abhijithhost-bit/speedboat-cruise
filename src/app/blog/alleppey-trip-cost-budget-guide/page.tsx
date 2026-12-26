@@ -500,8 +500,11 @@ export default function AlleppeyTripCostBudgetGuidePage() {
                 physically cannot enter.
               </li>
               <li>
-                <strong>Travel by Kerala’s coastal trains:</strong> Direct trains connecting Ernakulam, Alappuzha (ALLP),
-                Kollam, and Varkala cost a fraction of private highway taxis while dodging NH66 congestion.
+                <strong>Travel by Kerala’s coastal trains &amp; local ferries:</strong> Direct trains connecting
+                Ernakulam, Alappuzha (ALLP), Kollam, and Varkala cost a fraction of private highway taxis while dodging
+                NH66 congestion—and solo budget travellers can also browse routes in our{" "}
+                <Link href="/blog/alleppey-public-ferry-guide">Alleppey public ferry (SWTD) guide</Link> for ₹10–₹40
+                local backwater crossings.
               </li>
               <li>
                 <strong>Watch for Monday museum & lighthouse closures:</strong> Planning your free beach evening and

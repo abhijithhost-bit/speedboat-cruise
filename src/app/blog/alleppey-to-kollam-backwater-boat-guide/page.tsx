@@ -317,7 +317,9 @@ export default function AlleppeyToKollamBackwaterBoatGuidePage() {
               <li>
                 <strong>Don&apos;t confuse the two jetties:</strong> The Kollam ferry leaves from{" "}
                 <strong>Alappuzha Municipal Boat Jetty</strong> (near KSRTC Bus Stand), whereas private speed boats and
-                houseboats operate out of <strong>Finishing Point</strong> about 1.5 km east.
+                houseboats operate out of <strong>Finishing Point</strong> about 1.5 km east. For shorter everyday
+                Kottayam, Nedumudy, or Kainakary commuter boats from the same jetty, check our{" "}
+                <Link href="/blog/alleppey-public-ferry-guide">Alleppey public ferry (SWTD) guide</Link>.
               </li>
               <li>
                 <strong>Keep luggage manageable:</strong> Space near seats is limited; large hard-shell suitcases can be
