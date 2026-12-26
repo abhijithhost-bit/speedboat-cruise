@@ -1,12 +1,71 @@
 "use client";
 
-import dynamic from "next/dynamic";
-import { CSSProperties, useMemo } from "react";
-import type { MuxPlayerCSSProperties } from "@mux/mux-player-react";
+import { CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type MuxPlayerDefault from "@mux/mux-player-react";
+import type { MuxPlayerCSSProperties, MuxPlayerRefAttributes } from "@mux/mux-player-react";
 
-const MuxPlayer = dynamic(() => import("@mux/mux-player-react"), {
-    ssr: false,
-});
+type MuxPlayerComponent = typeof MuxPlayerDefault;
+
+/** Safely finds the underlying native <video> element inside MuxPlayer's shadow DOM. */
+function getInnerVideoElement(el: MuxPlayerRefAttributes | null): HTMLVideoElement | null {
+    if (!el) return null;
+    const muxVideo = el.shadowRoot?.querySelector("mux-video") as (HTMLElement & { shadowRoot?: ShadowRoot | null }) | null;
+    const nativeVideo =
+        (muxVideo?.shadowRoot?.querySelector("video") as HTMLVideoElement | null) ??
+        (el.shadowRoot?.querySelector("video") as HTMLVideoElement | null);
+    return nativeVideo ?? null;
+}
+
+/** Ensures muted/playsinline/loop attributes are set directly on the DOM (fixes React 19 custom element property mismatch). */
+function syncMediaAttributes(
+    el: MuxPlayerRefAttributes,
+    {
+        muted,
+        autoplay,
+        loop,
+    }: {
+        muted: boolean;
+        autoplay: boolean;
+        loop: boolean;
+    }
+) {
+    // Plays inline across iOS Safari and older in-app WebViews (WhatsApp/Instagram/Facebook)
+    el.setAttribute("playsinline", "");
+    el.setAttribute("webkit-playsinline", "");
+
+    if (loop) {
+        el.setAttribute("loop", "");
+    } else {
+        el.removeAttribute("loop");
+    }
+
+    if (autoplay) {
+        el.setAttribute("autoplay", muted ? "muted" : "");
+    } else {
+        el.removeAttribute("autoplay");
+    }
+
+    if (muted) {
+        el.setAttribute("muted", "");
+    } else {
+        el.removeAttribute("muted");
+    }
+
+    el.muted = muted;
+    el.defaultMuted = muted;
+
+    const innerVideo = getInnerVideoElement(el);
+    if (innerVideo) {
+        innerVideo.playsInline = true;
+        innerVideo.setAttribute("playsinline", "");
+        innerVideo.setAttribute("webkit-playsinline", "");
+        innerVideo.defaultMuted = muted;
+        innerVideo.muted = muted;
+        if (!muted) {
+            innerVideo.volume = 1;
+        }
+    }
+}
 
 export interface VideoItem {
     playbackId: string;
@@ -99,6 +158,114 @@ export default function Video({
     onEnded,
     onError,
 }: VideoProps) {
+    const [MuxPlayerComp, setMuxPlayerComp] = useState<MuxPlayerComponent | null>(null);
+    const [playerEl, setPlayerEl] = useState<MuxPlayerRefAttributes | null>(null);
+    const retriedErrorRef = useRef(false);
+    const retryTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+    // Lazy-load MuxPlayer client-side so SSR/LCP stays fast and ref points directly to <mux-player>
+    useEffect(() => {
+        let active = true;
+        import("@mux/mux-player-react")
+            .then((mod) => {
+                if (active) setMuxPlayerComp(() => mod.default);
+            })
+            .catch(() => {
+                // Keep poster visible if chunk fails to load on unstable networks
+            });
+        return () => {
+            active = false;
+        };
+    }, []);
+
+    // Reset retry flag whenever playbackId changes
+    useEffect(() => {
+        retriedErrorRef.current = false;
+    }, [playbackId]);
+
+    const tryPlay = useCallback(
+        (el: MuxPlayerRefAttributes | null, forceMuted?: boolean) => {
+            if (!el) return;
+            syncMediaAttributes(el, {
+                muted: forceMuted ?? muted,
+                autoplay,
+                loop,
+            });
+            const playPromise = el.play();
+            if (playPromise && typeof playPromise.catch === "function") {
+                playPromise.catch(() => {
+                    // Autoplay can be rejected (e.g. iOS Low Power Mode); gesture listener will retry
+                });
+            }
+        },
+        [muted, autoplay, loop]
+    );
+
+    // Sync HTML attributes & inner <video> properties whenever element or props change
+    useEffect(() => {
+        if (!playerEl) return;
+        syncMediaAttributes(playerEl, { muted, autoplay, loop });
+
+        // Ensure shadow DOM <video> also receives muted/playsinline even if attached slightly later
+        const rafId = requestAnimationFrame(() => {
+            syncMediaAttributes(playerEl, { muted, autoplay, loop });
+            if (autoplay && playerEl.paused) {
+                tryPlay(playerEl);
+            }
+        });
+
+        return () => cancelAnimationFrame(rafId);
+    }, [playerEl, muted, autoplay, loop, playbackId, tryPlay]);
+
+    // Autoplay retry on ready events, tab resume, and first user gesture (iOS Low Power Mode / strict WebViews)
+    useEffect(() => {
+        if (!playerEl || !autoplay) return;
+
+        const attemptAutoplay = () => {
+            if (playerEl.paused) {
+                tryPlay(playerEl);
+            }
+        };
+
+        const handlePlaying = () => {
+            cleanupGestureListeners();
+        };
+
+        const handleVisibilityChange = () => {
+            if (document.visibilityState === "visible") {
+                attemptAutoplay();
+            }
+        };
+
+        const gestureEvents: (keyof WindowEventMap)[] = ["touchstart", "pointerdown", "click", "scroll"];
+        const cleanupGestureListeners = () => {
+            gestureEvents.forEach((evtName) => {
+                window.removeEventListener(evtName, attemptAutoplay);
+            });
+        };
+
+        gestureEvents.forEach((evtName) => {
+            window.addEventListener(evtName, attemptAutoplay, { passive: true });
+        });
+
+        playerEl.addEventListener("loadedmetadata", attemptAutoplay);
+        playerEl.addEventListener("canplay", attemptAutoplay);
+        playerEl.addEventListener("playing", handlePlaying);
+        document.addEventListener("visibilitychange", handleVisibilityChange);
+
+        return () => {
+            cleanupGestureListeners();
+            playerEl.removeEventListener("loadedmetadata", attemptAutoplay);
+            playerEl.removeEventListener("canplay", attemptAutoplay);
+            playerEl.removeEventListener("playing", handlePlaying);
+            document.removeEventListener("visibilitychange", handleVisibilityChange);
+            if (retryTimerRef.current) {
+                clearTimeout(retryTimerRef.current);
+                retryTimerRef.current = null;
+            }
+        };
+    }, [playerEl, autoplay, tryPlay]);
+
     // Determine aspect ratio based on orientation
     const getAspectRatio = () => {
         if (aspectRatio) return aspectRatio;
@@ -147,44 +314,52 @@ export default function Video({
 
     return (
         <div style={containerStyle} className={className}>
-            <MuxPlayer
-                playbackId={playbackId}
-                streamType="on-demand"
-                metadata={metadata}
-                title={metadata?.video_title}
-                autoPlay={autoplay}
-                muted={muted}
-                loop={loop}
-                playsInline
-                preload={preload}
-                poster={poster ?? (controls ? undefined : "")}
-                startTime={startTime}
-                nohotkeys={!controls}
-                noVolumePref={!controls}
-                noMutedPref={!controls}
-                disablePictureInPicture={!controls}
-                style={playerStyle}
-                onPlay={onPlay ? () => onPlay() : undefined}
-                onPlaying={onPlaying ? () => onPlaying() : undefined}
-                onTimeUpdate={
-                    onTimeUpdate
-                        ? (evt) => {
-                              const target = evt.currentTarget as { currentTime?: number } | null;
-                              onTimeUpdate(target?.currentTime ?? 0);
-                          }
-                        : undefined
-                }
-                onPause={onPause ? () => onPause() : undefined}
-                onEnded={onEnded ? () => onEnded() : undefined}
-                onError={
-                    onError
-                        ? (evt) => {
-                              const detail = evt.detail?.detail;
-                              onError(new Error(detail?.message || "Video playback error"));
-                          }
-                        : undefined
-                }
-            />
+            {MuxPlayerComp && (
+                <MuxPlayerComp
+                    ref={setPlayerEl}
+                    playbackId={playbackId}
+                    streamType="on-demand"
+                    metadata={metadata}
+                    title={metadata?.video_title}
+                    autoPlay={autoplay ? (controls ? autoplay : "muted") : false}
+                    muted={muted}
+                    loop={loop}
+                    playsInline
+                    preload={preload}
+                    poster={poster ?? (controls ? undefined : "")}
+                    startTime={startTime}
+                    nohotkeys={!controls}
+                    noVolumePref={!controls}
+                    noMutedPref={!controls}
+                    disablePictureInPicture={!controls}
+                    style={playerStyle}
+                    onPlay={onPlay ? () => onPlay() : undefined}
+                    onPlaying={onPlaying ? () => onPlaying() : undefined}
+                    onTimeUpdate={
+                        onTimeUpdate
+                            ? (evt) => {
+                                  const target = evt.currentTarget as { currentTime?: number } | null;
+                                  onTimeUpdate(target?.currentTime ?? 0);
+                              }
+                            : undefined
+                    }
+                    onPause={onPause ? () => onPause() : undefined}
+                    onEnded={onEnded ? () => onEnded() : undefined}
+                    onError={(evt) => {
+                        if (autoplay && !retriedErrorRef.current && playerEl) {
+                            retriedErrorRef.current = true;
+                            retryTimerRef.current = setTimeout(() => {
+                                playerEl.load();
+                                tryPlay(playerEl);
+                            }, 1500);
+                        }
+                        if (onError) {
+                            const detail = evt.detail?.detail;
+                            onError(new Error(detail?.message || "Video playback error"));
+                        }
+                    }}
+                />
+            )}
         </div>
     );
 }

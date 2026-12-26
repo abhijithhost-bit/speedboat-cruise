@@ -37,8 +37,12 @@ export default function BackgroundCarousel({
       setVideoReady(false);
     };
     update(mq);
-    mq.addEventListener("change", update);
-    return () => mq.removeEventListener("change", update);
+    if (typeof mq.addEventListener === "function") {
+      mq.addEventListener("change", update);
+      return () => mq.removeEventListener("change", update);
+    }
+    mq.addListener(update);
+    return () => mq.removeListener(update);
   }, []);
 
   // Filter videos to match the current device
@@ -113,7 +117,7 @@ export default function BackgroundCarousel({
                 poster=""
                 preload={i === index || i === (index + 1) % itemsLength ? "auto" : "metadata"}
                 onTimeUpdate={(currentTime) => {
-                  if (i === index && currentTime > 0.1) {
+                  if (i === index && currentTime > 0.05) {
                     setVideoReady(true);
                   }
                 }}
