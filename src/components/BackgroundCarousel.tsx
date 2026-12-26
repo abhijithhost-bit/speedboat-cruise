@@ -76,10 +76,10 @@ export default function BackgroundCarousel({
   return (
     <div className="absolute inset-0 bg-black">
 
-      {/* LCP Poster Image — renders instantly, fades smoothly once video starts playing */}
+      {/* LCP Poster Image — stays ON TOP until video is actively playing moving frames */}
       {posterSrc && mode === "video" && (
         <div
-          className={`absolute inset-0 z-[5] transition-opacity duration-700 ${videoReady ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
+          className={`absolute inset-0 z-10 transition-opacity duration-700 ${videoReady ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
         >
           <Image
             src={posterSrc}
@@ -99,7 +99,7 @@ export default function BackgroundCarousel({
           {activeVideos.map((video, i) => (
             <div
               key={video.playbackId + i}
-              className={`absolute inset-0 transition-opacity duration-700 pointer-events-none ${i === index ? "opacity-100 z-10" : "opacity-0 z-0"}`}
+              className={`absolute inset-0 pointer-events-none ${itemsLength > 1 ? "transition-opacity duration-700" : ""} ${i === index ? "opacity-100 z-[1]" : "opacity-0 z-0"}`}
             >
               <Video
                 playbackId={video.playbackId}
@@ -110,9 +110,12 @@ export default function BackgroundCarousel({
                 loop={true}
                 controls={false}
                 showLoadingSpinner={false}
+                poster=""
                 preload={i === index || i === (index + 1) % itemsLength ? "auto" : "metadata"}
-                onPlaying={() => {
-                  if (i === index) setVideoReady(true);
+                onTimeUpdate={(currentTime) => {
+                  if (i === index && currentTime > 0.1) {
+                    setVideoReady(true);
+                  }
                 }}
                 style={{
                   width: "100%",

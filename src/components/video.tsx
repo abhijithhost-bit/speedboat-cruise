@@ -70,6 +70,7 @@ export interface VideoProps {
     // Callbacks
     onPlay?: () => void;
     onPlaying?: () => void;
+    onTimeUpdate?: (currentTime: number) => void;
     onPause?: () => void;
     onEnded?: () => void;
     onError?: (error: Error) => void;
@@ -93,6 +94,7 @@ export default function Video({
     startTime,
     onPlay,
     onPlaying,
+    onTimeUpdate,
     onPause,
     onEnded,
     onError,
@@ -155,7 +157,7 @@ export default function Video({
                 loop={loop}
                 playsInline
                 preload={preload}
-                poster={poster}
+                poster={poster ?? (controls ? undefined : "")}
                 startTime={startTime}
                 nohotkeys={!controls}
                 noVolumePref={!controls}
@@ -164,6 +166,14 @@ export default function Video({
                 style={playerStyle}
                 onPlay={onPlay ? () => onPlay() : undefined}
                 onPlaying={onPlaying ? () => onPlaying() : undefined}
+                onTimeUpdate={
+                    onTimeUpdate
+                        ? (evt) => {
+                              const target = evt.currentTarget as { currentTime?: number } | null;
+                              onTimeUpdate(target?.currentTime ?? 0);
+                          }
+                        : undefined
+                }
                 onPause={onPause ? () => onPause() : undefined}
                 onEnded={onEnded ? () => onEnded() : undefined}
                 onError={
