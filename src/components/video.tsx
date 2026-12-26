@@ -6,6 +6,15 @@ import type { MuxPlayerCSSProperties, MuxPlayerRefAttributes } from "@mux/mux-pl
 
 type MuxPlayerComponent = typeof MuxPlayerDefault;
 
+/** Detects iOS/iPadOS devices (Safari, Chrome, Firefox, Edge, and in-app WebViews all use WebKit). */
+function isIOSDevice(): boolean {
+    if (typeof navigator === "undefined") return false;
+    return (
+        /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)
+    );
+}
+
 /** Safely finds the underlying native <video> element inside MuxPlayer's shadow DOM. */
 function getInnerVideoElement(el: MuxPlayerRefAttributes | null): HTMLVideoElement | null {
     if (!el) return null;
@@ -14,6 +23,60 @@ function getInnerVideoElement(el: MuxPlayerRefAttributes | null): HTMLVideoEleme
         (muxVideo?.shadowRoot?.querySelector("video") as HTMLVideoElement | null) ??
         (el.shadowRoot?.querySelector("video") as HTMLVideoElement | null);
     return nativeVideo ?? null;
+}
+
+/** Ensures muted/playsinline/loop attributes are set directly on a native <video> element. */
+function syncNativeVideoAttributes(
+    video: HTMLVideoElement,
+    {
+        muted,
+        autoplay,
+        loop,
+        disableExtraUI,
+    }: {
+        muted: boolean;
+        autoplay: boolean;
+        loop: boolean;
+        disableExtraUI: boolean;
+    }
+) {
+    video.playsInline = true;
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "");
+    video.setAttribute("x-webkit-airplay", "deny");
+
+    if (disableExtraUI) {
+        video.setAttribute("disableremoteplayback", "");
+        video.disablePictureInPicture = true;
+    }
+
+    if (loop) {
+        video.loop = true;
+        video.setAttribute("loop", "");
+    } else {
+        video.loop = false;
+        video.removeAttribute("loop");
+    }
+
+    if (autoplay) {
+        video.autoplay = true;
+        video.setAttribute("autoplay", "");
+    } else {
+        video.autoplay = false;
+        video.removeAttribute("autoplay");
+    }
+
+    if (muted) {
+        video.setAttribute("muted", "");
+    } else {
+        video.removeAttribute("muted");
+    }
+
+    video.defaultMuted = muted;
+    video.muted = muted;
+    if (!muted) {
+        video.volume = 1;
+    }
 }
 
 /** Ensures muted/playsinline/loop attributes are set directly on the DOM (fixes React 19 custom element property mismatch). */
@@ -56,14 +119,7 @@ function syncMediaAttributes(
 
     const innerVideo = getInnerVideoElement(el);
     if (innerVideo) {
-        innerVideo.playsInline = true;
-        innerVideo.setAttribute("playsinline", "");
-        innerVideo.setAttribute("webkit-playsinline", "");
-        innerVideo.defaultMuted = muted;
-        innerVideo.muted = muted;
-        if (!muted) {
-            innerVideo.volume = 1;
-        }
+        syncNativeVideoAttributes(innerVideo, { muted, autoplay, loop, disableExtraUI: true });
     }
 }
 
@@ -158,13 +214,20 @@ export default function Video({
     onEnded,
     onError,
 }: VideoProps) {
+    const [useNativeIOS, setUseNativeIOS] = useState<boolean | null>(null);
     const [MuxPlayerComp, setMuxPlayerComp] = useState<MuxPlayerComponent | null>(null);
     const [playerEl, setPlayerEl] = useState<MuxPlayerRefAttributes | null>(null);
+    const [nativeVideoEl, setNativeVideoEl] = useState<HTMLVideoElement | null>(null);
     const retriedErrorRef = useRef(false);
     const retryTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-    // Lazy-load MuxPlayer client-side so SSR/LCP stays fast and ref points directly to <mux-player>
+    // On iOS/iPadOS (including Chrome on iOS, which uses WKWebView), use native <video> HLS directly
+    // to avoid Shadow DOM / ManagedMediaSource autoplay bugs. Non-iOS uses lazy-loaded MuxPlayer.
     useEffect(() => {
+        const useNative = !controls && isIOSDevice();
+        setUseNativeIOS(useNative);
+        if (useNative) return;
+
         let active = true;
         import("@mux/mux-player-react")
             .then((mod) => {
@@ -176,12 +239,31 @@ export default function Video({
         return () => {
             active = false;
         };
-    }, []);
+    }, [controls]);
 
     // Reset retry flag whenever playbackId changes
     useEffect(() => {
         retriedErrorRef.current = false;
     }, [playbackId]);
+
+    const tryPlayNative = useCallback(
+        (video: HTMLVideoElement | null) => {
+            if (!video) return;
+            syncNativeVideoAttributes(video, {
+                muted,
+                autoplay,
+                loop,
+                disableExtraUI: !controls,
+            });
+            const playPromise = video.play();
+            if (playPromise && typeof playPromise.catch === "function") {
+                playPromise.catch(() => {
+                    // Autoplay can be rejected (e.g. iOS Low Power Mode); gesture listener will retry
+                });
+            }
+        },
+        [muted, autoplay, loop, controls]
+    );
 
     const tryPlay = useCallback(
         (el: MuxPlayerRefAttributes | null, forceMuted?: boolean) => {
@@ -201,7 +283,68 @@ export default function Video({
         [muted, autoplay, loop]
     );
 
-    // Sync HTML attributes & inner <video> properties whenever element or props change
+    // Native iOS <video> attribute sync + autoplay retry on ready, tab resume, and valid user gestures
+    useEffect(() => {
+        if (!nativeVideoEl) return;
+        syncNativeVideoAttributes(nativeVideoEl, {
+            muted,
+            autoplay,
+            loop,
+            disableExtraUI: !controls,
+        });
+
+        if (!autoplay) return;
+
+        const attemptAutoplay = () => {
+            if (nativeVideoEl.paused) {
+                tryPlayNative(nativeVideoEl);
+            }
+        };
+
+        const handleVisibilityChange = () => {
+            if (document.visibilityState === "visible") {
+                attemptAutoplay();
+            }
+        };
+
+        // touchend and click are recognized as valid user-activation gestures on iOS WKWebView
+        const gestureEvents: (keyof WindowEventMap)[] = ["touchend", "pointerup", "click", "touchstart"];
+        const cleanupGestureListeners = () => {
+            gestureEvents.forEach((evtName) => {
+                window.removeEventListener(evtName, attemptAutoplay);
+            });
+        };
+
+        const handlePlaying = () => {
+            cleanupGestureListeners();
+        };
+
+        gestureEvents.forEach((evtName) => {
+            window.addEventListener(evtName, attemptAutoplay, { passive: true });
+        });
+
+        nativeVideoEl.addEventListener("loadedmetadata", attemptAutoplay);
+        nativeVideoEl.addEventListener("canplay", attemptAutoplay);
+        nativeVideoEl.addEventListener("playing", handlePlaying);
+        document.addEventListener("visibilitychange", handleVisibilityChange);
+
+        const rafId = requestAnimationFrame(attemptAutoplay);
+
+        return () => {
+            cancelAnimationFrame(rafId);
+            cleanupGestureListeners();
+            nativeVideoEl.removeEventListener("loadedmetadata", attemptAutoplay);
+            nativeVideoEl.removeEventListener("canplay", attemptAutoplay);
+            nativeVideoEl.removeEventListener("playing", handlePlaying);
+            document.removeEventListener("visibilitychange", handleVisibilityChange);
+            if (retryTimerRef.current) {
+                clearTimeout(retryTimerRef.current);
+                retryTimerRef.current = null;
+            }
+        };
+    }, [nativeVideoEl, muted, autoplay, loop, controls, playbackId, tryPlayNative]);
+
+    // Sync HTML attributes & inner <video> properties whenever MuxPlayer element or props change
     useEffect(() => {
         if (!playerEl) return;
         syncMediaAttributes(playerEl, { muted, autoplay, loop });
@@ -217,7 +360,7 @@ export default function Video({
         return () => cancelAnimationFrame(rafId);
     }, [playerEl, muted, autoplay, loop, playbackId, tryPlay]);
 
-    // Autoplay retry on ready events, tab resume, and first user gesture (iOS Low Power Mode / strict WebViews)
+    // MuxPlayer autoplay retry on ready events, tab resume, and first user gesture
     useEffect(() => {
         if (!playerEl || !autoplay) return;
 
@@ -237,7 +380,7 @@ export default function Video({
             }
         };
 
-        const gestureEvents: (keyof WindowEventMap)[] = ["touchstart", "pointerdown", "click", "scroll"];
+        const gestureEvents: (keyof WindowEventMap)[] = ["touchend", "pointerup", "click", "touchstart"];
         const cleanupGestureListeners = () => {
             gestureEvents.forEach((evtName) => {
                 window.removeEventListener(evtName, attemptAutoplay);
@@ -312,9 +455,56 @@ export default function Video({
         [controls, showLoadingSpinner]
     );
 
+    const hlsSrc = `https://stream.mux.com/${playbackId}.m3u8`;
+
     return (
         <div style={containerStyle} className={className}>
-            {MuxPlayerComp && (
+            {useNativeIOS === true && (
+                <video
+                    ref={setNativeVideoEl}
+                    src={hlsSrc}
+                    autoPlay={autoplay}
+                    muted={muted}
+                    loop={loop}
+                    playsInline
+                    preload={preload}
+                    controls={controls}
+                    poster={poster || undefined}
+                    title={metadata?.video_title}
+                    style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                        objectPosition: "center",
+                        display: "block",
+                        pointerEvents: controls ? "auto" : "none",
+                    }}
+                    onPlay={onPlay ? () => onPlay() : undefined}
+                    onPlaying={onPlaying ? () => onPlaying() : undefined}
+                    onTimeUpdate={
+                        onTimeUpdate
+                            ? (evt) => {
+                                  onTimeUpdate(evt.currentTarget.currentTime ?? 0);
+                              }
+                            : undefined
+                    }
+                    onPause={onPause ? () => onPause() : undefined}
+                    onEnded={onEnded ? () => onEnded() : undefined}
+                    onError={() => {
+                        if (autoplay && !retriedErrorRef.current && nativeVideoEl) {
+                            retriedErrorRef.current = true;
+                            retryTimerRef.current = setTimeout(() => {
+                                nativeVideoEl.load();
+                                tryPlayNative(nativeVideoEl);
+                            }, 1500);
+                        }
+                        if (onError) {
+                            onError(new Error("Video playback error"));
+                        }
+                    }}
+                />
+            )}
+            {useNativeIOS === false && MuxPlayerComp && (
                 <MuxPlayerComp
                     ref={setPlayerEl}
                     playbackId={playbackId}
