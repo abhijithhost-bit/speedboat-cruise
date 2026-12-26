@@ -1,24 +1,40 @@
 "use client";
 
-import { CSSProperties, useEffect, useRef, useMemo } from "react";
+import dynamic from "next/dynamic";
+import { CSSProperties, useMemo } from "react";
+import type { MuxPlayerCSSProperties } from "@mux/mux-player-react";
 
-export const videoData = [
+const MuxPlayer = dynamic(() => import("@mux/mux-player-react"), {
+    ssr: false,
+});
+
+export interface VideoItem {
+    playbackId: string;
+    device?: "desktop" | "mobile" | "all";
+    metadata?: {
+        video_id?: string;
+        video_title?: string;
+        viewer_user_id?: string;
+    };
+}
+
+export const videoData: VideoItem[] = [
     {
-        playbackId: "QMtKKstNfYU",
+        playbackId: "4giJ02E4Ze22aIczHj00BQ01mb63RyXMtB4ywfYFuV7MmA",
+        device: "desktop",
         metadata: {
-            video_id: "video-id-youtube-1",
-            video_title: "YouTube Short",
-            viewer_user_id: "user-id-007",
+            video_id: "alleppey-desktop-v2",
+            video_title: "Alleppey Speed Boat Cruise - Desktop",
         },
     },
     {
-        playbackId: "__7UCsbyZWE",
+        playbackId: "999s4dGVxsA3200iYmMCG400LmruqRzrXru00bOzxgOaeA",
+        device: "mobile",
         metadata: {
-            video_id: "video-id-youtube-2",
-            video_title: "YouTube Short 2",
-            viewer_user_id: "user-id-007",
+            video_id: "alleppey-mobile-v2",
+            video_title: "Alleppey Speed Boat Cruise - Mobile",
         },
-    }
+    },
 ];
 
 export interface VideoProps {
@@ -53,6 +69,7 @@ export interface VideoProps {
 
     // Callbacks
     onPlay?: () => void;
+    onPlaying?: () => void;
     onPause?: () => void;
     onEnded?: () => void;
     onError?: (error: Error) => void;
@@ -64,7 +81,7 @@ export default function Video({
     orientation = "landscape",
     aspectRatio,
     autoplay = false,
-    muted = false, // Default to muted for autoplay compatibility
+    muted = true, // Default to muted for autoplay compatibility
     loop = true,
     controls = true,
     showLoadingSpinner = true,
@@ -75,12 +92,11 @@ export default function Video({
     poster,
     startTime,
     onPlay,
+    onPlaying,
     onPause,
     onEnded,
     onError,
 }: VideoProps) {
-    const iframeRef = useRef<HTMLIFrameElement>(null);
-
     // Determine aspect ratio based on orientation
     const getAspectRatio = () => {
         if (aspectRatio) return aspectRatio;
@@ -97,38 +113,6 @@ export default function Video({
         }
     };
 
-    // Handle Mute/Unmute without reload
-    useEffect(() => {
-        const iframe = iframeRef.current;
-        if (!iframe?.contentWindow) return;
-
-        const action = muted ? "mute" : "unMute";
-        try {
-            iframe.contentWindow.postMessage(
-                JSON.stringify({ event: "command", func: action, args: [] }),
-                "*"
-            );
-        } catch (e) {
-            // Ignore cross-origin errors if any
-        }
-    }, [muted]);
-
-    // Handle Play/Pause without reload (if autoplay prop toggles)
-    useEffect(() => {
-        const iframe = iframeRef.current;
-        if (!iframe?.contentWindow) return;
-
-        const action = autoplay ? "playVideo" : "pauseVideo";
-        try {
-            iframe.contentWindow.postMessage(
-                JSON.stringify({ event: "command", func: action, args: [] }),
-                "*"
-            );
-        } catch (e) {
-            // Ignore
-        }
-    }, [autoplay]);
-
     // Container styles for responsive video
     const containerStyle: CSSProperties = {
         position: "relative",
@@ -139,45 +123,58 @@ export default function Video({
         ...style,
     };
 
-    // Construct YouTube Embed URL
-    const src = useMemo(() => {
-        const params = new URLSearchParams();
-        if (autoplay) params.append("autoplay", "1");
-        if (muted) params.append("mute", "1");
-        if (loop) {
-            params.append("loop", "1");
-            params.append("playlist", playbackId); // Required for loop to work
-        }
-        if (!controls) params.append("controls", "0");
-        params.append("rel", "0"); // Hide related videos
-        params.append("modestbranding", "1");
-        params.append("playsinline", "1");
-        if (startTime) params.append("start", startTime.toString());
-
-        // Enable JS API if you want to control it later
-        params.append("enablejsapi", "1");
-        // Add origin to fix some iOS embedded issues? 
-        // params.append("origin", typeof window !== 'undefined' ? window.location.origin : '');
-
-        return `https://www.youtube.com/embed/${playbackId}?${params.toString()}`;
-    }, [playbackId, loop, controls, startTime, autoplay, muted]);
+    const playerStyle: MuxPlayerCSSProperties = useMemo(
+        () => ({
+            width: "100%",
+            height: "100%",
+            display: "block",
+            "--media-object-fit": "cover",
+            "--media-object-position": "center",
+            ...(!controls && {
+                "--controls": "none",
+                "--controls-backdrop-color": "transparent",
+                "--dialog": "none",
+                pointerEvents: "none",
+            }),
+            ...(!showLoadingSpinner && {
+                "--loading-indicator": "none",
+            }),
+        }),
+        [controls, showLoadingSpinner]
+    );
 
     return (
         <div style={containerStyle} className={className}>
-            <iframe
-                ref={iframeRef}
-                src={src}
-                style={{
-                    width: "100%",
-                    height: "100%",
-                    border: 0,
-                    objectFit: "cover",
-                    pointerEvents: controls ? 'auto' : 'none', // Ensure clicks go through if no controls
-                }}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-                title={metadata?.video_title || "YouTube Video"}
-            ></iframe>
+            <MuxPlayer
+                playbackId={playbackId}
+                streamType="on-demand"
+                metadata={metadata}
+                title={metadata?.video_title}
+                autoPlay={autoplay}
+                muted={muted}
+                loop={loop}
+                playsInline
+                preload={preload}
+                poster={poster}
+                startTime={startTime}
+                nohotkeys={!controls}
+                noVolumePref={!controls}
+                noMutedPref={!controls}
+                disablePictureInPicture={!controls}
+                style={playerStyle}
+                onPlay={onPlay ? () => onPlay() : undefined}
+                onPlaying={onPlaying ? () => onPlaying() : undefined}
+                onPause={onPause ? () => onPause() : undefined}
+                onEnded={onEnded ? () => onEnded() : undefined}
+                onError={
+                    onError
+                        ? (evt) => {
+                              const detail = evt.detail?.detail;
+                              onError(new Error(detail?.message || "Video playback error"));
+                          }
+                        : undefined
+                }
+            />
         </div>
     );
 }
@@ -202,6 +199,7 @@ export function LandingPageHero({
             muted={true}
             loop={true}
             controls={false}
+            showLoadingSpinner={false}
             rounded={false}
             preload="auto"
             className={className}
@@ -258,9 +256,10 @@ export function BackgroundVideo({
                 metadata={metadata}
                 orientation="landscape"
                 autoplay={true}
-                muted={false} // Note: YouTube Backgrounds often need mute=true to autoplay reliably
+                muted={true}
                 loop={true}
                 controls={false}
+                showLoadingSpinner={false}
                 preload="auto"
                 style={{
                     position: "absolute",
@@ -268,9 +267,7 @@ export function BackgroundVideo({
                     left: 0,
                     width: "100%",
                     height: "100%",
-                    // objectFit: "cover" doesn't apply to iframes directly in the same way 
-                    // To truly cover, we might need a wrapper that scales the iframe. 
-                    // But for now, we stretch it.
+                    aspectRatio: "unset",
                     zIndex: 0,
                 }}
             />
@@ -284,7 +281,7 @@ export function BackgroundVideo({
                         height: "100%",
                         backgroundColor: `rgba(0, 0, 0, ${overlayOpacity})`,
                         zIndex: 1,
-                        pointerEvents: 'none', // Ensure clicks go through if needed
+                        pointerEvents: "none",
                     }}
                 />
             )}

@@ -1,12 +1,12 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
-import Video, { VideoProps } from "./video";
+import { useEffect, useMemo, useState } from "react";
+import Video, { VideoItem } from "./video";
 
 type BackgroundCarouselProps = {
   images?: string[];
-  videos?: { playbackId: string; metadata?: VideoProps['metadata'] }[];
+  videos?: VideoItem[];
   intervalMs?: number;
   overlay?: boolean;
   overlayOpacity?: number;
@@ -26,39 +26,60 @@ export default function BackgroundCarousel({
   const [isMuted, setIsMuted] = useState(true);
   const [videoReady, setVideoReady] = useState(false);
   const [loadVideos, setLoadVideos] = useState(false);
+  const [isMobile, setIsMobile] = useState<boolean | null>(null);
+
+  // Detect screen size on client so only the matching video (desktop vs mobile) is loaded
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)");
+    const update = (e: MediaQueryList | MediaQueryListEvent) => {
+      setIsMobile(e.matches);
+      setIndex(0);
+      setVideoReady(false);
+    };
+    update(mq);
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
+  // Filter videos to match the current device
+  const activeVideos = useMemo(() => {
+    if (!videos || videos.length === 0 || isMobile === null) return [];
+    const targetDevice = isMobile ? "mobile" : "desktop";
+    const matched = videos.filter((v) => !v.device || v.device === "all" || v.device === targetDevice);
+    return matched.length > 0 ? matched : videos;
+  }, [videos, isMobile]);
 
   // Determine which mode we are in
   const mode = videos && videos.length > 0 ? "video" : images && images.length > 0 ? "image" : "none";
-  const itemsLength = mode === "video" ? videos!.length : mode === "image" ? images!.length : 0;
+  const itemsLength = mode === "video" ? activeVideos.length : mode === "image" ? images!.length : 0;
 
   useEffect(() => {
     if (itemsLength <= 1) return;
 
-    // For videos, we might want longer intervals or rely on onEnded
     const id = setInterval(() => {
       setIndex((i) => (i + 1) % itemsLength);
     }, intervalMs);
     return () => clearInterval(id);
   }, [itemsLength, intervalMs]);
 
-  // Mark video as ready after a short delay so poster fades out gracefully
+  // Delay video mount so the LCP poster and hydration finish first (shorter on desktop, longer on mobile)
   useEffect(() => {
-    if (mode === "video") {
-      const t1 = setTimeout(() => setLoadVideos(true), 3500); // Wait 3.5s before loading iframes
-      const t2 = setTimeout(() => setVideoReady(true), 5500); // Fade out poster after videos load
-      return () => { clearTimeout(t1); clearTimeout(t2); };
+    if (mode === "video" && isMobile !== null) {
+      const delayMs = isMobile ? 1500 : 800;
+      const t = setTimeout(() => setLoadVideos(true), delayMs);
+      return () => clearTimeout(t);
     }
-  }, [mode]);
+  }, [mode, isMobile]);
 
   if (mode === "none") return null;
 
   return (
     <div className="absolute inset-0 bg-black">
 
-      {/* LCP Poster Image — renders instantly, fades as iframe loads */}
+      {/* LCP Poster Image — renders instantly, fades smoothly once video starts playing */}
       {posterSrc && mode === "video" && (
         <div
-          className={`absolute inset-0 z-[5] transition-opacity duration-1000 ${videoReady ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
+          className={`absolute inset-0 z-[5] transition-opacity duration-700 ${videoReady ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
         >
           <Image
             src={posterSrc}
@@ -73,27 +94,29 @@ export default function BackgroundCarousel({
       )}
 
       {/* Video Mode */}
-      {mode === "video" && videos && loadVideos && (
+      {mode === "video" && loadVideos && activeVideos.length > 0 && (
         <>
-          {videos.map((video, i) => (
+          {activeVideos.map((video, i) => (
             <div
               key={video.playbackId + i}
-              className={`absolute inset-0 transition-opacity duration-1000 pointer-events-none ${i === index ? "opacity-100 z-10" : "opacity-0 z-0"}`}
+              className={`absolute inset-0 transition-opacity duration-700 pointer-events-none ${i === index ? "opacity-100 z-10" : "opacity-0 z-0"}`}
             >
               <Video
                 playbackId={video.playbackId}
                 metadata={video.metadata}
-                orientation="landscape"
+                orientation={isMobile ? "portrait" : "landscape"}
                 autoplay={i === index}
                 muted={isMuted}
                 loop={true}
                 controls={false}
                 showLoadingSpinner={false}
                 preload={i === index || i === (index + 1) % itemsLength ? "auto" : "metadata"}
+                onPlaying={() => {
+                  if (i === index) setVideoReady(true);
+                }}
                 style={{
                   width: "100%",
                   height: "100%",
-                  objectFit: "cover",
                   position: "absolute",
                   inset: 0,
                   aspectRatio: "unset"
