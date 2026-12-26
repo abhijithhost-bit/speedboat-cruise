@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
+import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 export const metadata: Metadata = {
   title: "10 Best Things to Do in Alleppey (2026) | Speed Boat Cruise Alleppey",
@@ -21,7 +22,7 @@ const BookingCTA = () => (
   <div className="my-10 bg-emerald-50 border border-emerald-200 rounded-2xl p-6 sm:p-8 text-center">
     <p className="text-sm text-emerald-700 font-semibold uppercase tracking-widest mb-2">Ready to Experience It?</p>
     <h3 className="text-xl font-bold text-gray-900 mb-3">Book a Private Speed Boat in Alleppey</h3>
-    <p className="text-gray-600 text-sm mb-5">Rated 5.0 ★ on Google · 232+ reviews · Free 24h cancellation</p>
+    <p className="text-gray-600 text-sm mb-5">Rated {GOOGLE_REVIEWS.rating} ★ on Google · {GOOGLE_REVIEWS.countLabel} reviews · Free 24h cancellation</p>
     <a
       href={getWhatsAppUrl("Hi! I'd like to book a speed boat in Alleppey. Can you share availability?")}
       target="_blank"

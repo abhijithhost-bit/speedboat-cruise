@@ -12,6 +12,7 @@ import fs from "fs";
 import path from "path";
 import "./home.css";
 import { PRIMARY_PHONE, SECONDARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
+import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 export default function Home() {
   // Discover all images from public/ at render time (server component)
@@ -68,59 +69,53 @@ export default function Home() {
             },
             "aggregateRating": {
               "@type": "AggregateRating",
-              "ratingValue": "5.0",
-              "reviewCount": "232"
+              "ratingValue": GOOGLE_REVIEWS.rating,
+              "reviewCount": GOOGLE_REVIEWS.countString
             }
           })
         }}
       />
       {/* Hero Section */}
-      <section className="relative min-h-[95vh] sm:min-h-screen flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[92vh] sm:min-h-screen flex items-end justify-center overflow-hidden">
         <Navbar />
         <div className="absolute inset-0 z-0">
-          <BackgroundCarousel videos={videoData} posterSrc="/hero-poster.webp" />
+          <BackgroundCarousel videos={videoData} posterSrc="/hero-poster.webp" overlay={false} />
           <div className="absolute inset-0 hero-gradient pointer-events-none" />
         </div>
 
-        <div className="container mx-auto px-4 sm:px-6 relative z-10 py-28 sm:py-44 pointer-events-none">
-          <div className="max-w-4xl mx-auto text-center space-y-4 sm:space-y-7 animate-fade-in pointer-events-auto">
+        <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-28 pb-16 sm:pt-36 sm:pb-32 md:pb-36 pointer-events-none">
+          <div className="max-w-3xl mx-auto text-center space-y-3 sm:space-y-4 animate-fade-in pointer-events-auto">
 
             {/* Social proof pill */}
-            <div className="inline-flex items-center gap-2 hero-social-pill px-4 py-1.5 animate-slide-up" style={{ animationDelay: '0.1s' }}>
+            <div className="inline-flex items-center justify-center gap-1.5 sm:gap-2 hero-social-pill px-3 sm:px-4 py-1.5 animate-slide-up whitespace-nowrap" style={{ animationDelay: '0.1s' }}>
               <span className="flex gap-0.5">
                 {[1, 2, 3, 4, 5].map(s => (
-                  <svg key={s} className="w-3.5 h-3.5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                  <svg key={s} className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                   </svg>
                 ))}
               </span>
-              <span className="text-white text-xs font-semibold">5.0 · 232+ Google Reviews</span>
+              <span className="text-white text-[11px] sm:text-xs font-semibold">{GOOGLE_REVIEWS.rating} · {GOOGLE_REVIEWS.countLabel} Reviews</span>
               <span className="w-1 h-1 rounded-full bg-white/40" />
-              <span className="flex items-center gap-1 text-emerald-300 text-xs font-semibold">
+              <span className="flex items-center gap-1 text-emerald-300 text-[11px] sm:text-xs font-semibold">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                Open Now · Closes 6:30 PM
+                Open Now<span className="hidden sm:inline"> · Closes 6:30 PM</span>
               </span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold text-white leading-tight tracking-tight animate-slide-up px-4" style={{ animationDelay: '0.2s' }}>
-              #1 Speed Boat in <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200">Alleppey</span>, Kerala
-              <br className="hidden sm:block" />
-              Private Backwater Cruise
+            <h1 className="animate-slide-up px-2" style={{ animationDelay: '0.2s' }}>
+              <span className="block text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.12] tracking-tight">
+                <span className="hero-text-shadow">#1 </span>
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-emerald-400 drop-shadow-[0_2px_12px_rgba(16,185,129,0.45)]">
+                  Speed Boat
+                </span>
+                <span className="hero-text-shadow"> in Alleppey</span>
+              </span>
+              <span className="block mt-1.5 sm:mt-2.5 text-base sm:text-xl lg:text-2xl font-medium tracking-wide text-white/90 hero-text-shadow">
+                Private Backwater Cruise in Kerala
+              </span>
             </h1>
-
-
-
-
-
-
-
           </div>
-        </div>
-
-        <div className="hidden sm:block absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-          </svg>
         </div>
       </section>
 
@@ -382,7 +377,7 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm text-gray-500 font-medium">
-                  <span className="text-gray-700 font-semibold">232+ reviews</span> on Google
+                  <span className="text-gray-700 font-semibold">{GOOGLE_REVIEWS.countLabel} reviews</span> on Google
                 </p>
               </div>
 

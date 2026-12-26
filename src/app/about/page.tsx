@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import SubpageFooter from "@/components/SubpageFooter";
 import { PRIMARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
+import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 export const metadata: Metadata = {
   title: "About Us | Speed Boat Cruise Alleppey — Kerala's #1 Private Backwater Tour",
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "About Speed Boat Cruise Alleppey — Our Story",
-    description: "Meet the local experts behind Alleppey's #1 rated private speed boat experience. Certified pilots, eco-friendly engines, 232+ five-star reviews.",
+    description: `Meet the local experts behind Alleppey's #1 rated private speed boat experience. Certified pilots, eco-friendly engines, ${GOOGLE_REVIEWS.countLabel} five-star reviews.`,
     url: "https://speedboatalleppey.com/about",
     images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
@@ -78,7 +79,7 @@ export default function AboutPage() {
                     We started with one simple belief: tourists deserve a <strong>private, thrilling, authentic backwater experience</strong> — not a crowded ferry ride. So we built it. One speed boat. One promise. Show every guest the real Kerala.
                   </p>
                   <p>
-                    Today, we&apos;re proud to be rated <strong>5.0 on Google with 232+ reviews</strong> — every single one earned through genuine hospitality and unforgettable rides.
+                    Today, we&apos;re proud to be rated <strong>{GOOGLE_REVIEWS.rating} on Google with {GOOGLE_REVIEWS.countLabel} reviews</strong> — every single one earned through genuine hospitality and unforgettable rides.
                   </p>
                 </div>
               </div>
@@ -87,7 +88,7 @@ export default function AboutPage() {
             {/* Stats */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-20">
               {[
-                { number: "232+", label: "5★ Google Reviews" },
+                { number: GOOGLE_REVIEWS.countLabel, label: "5★ Google Reviews" },
                 { number: "7", label: "Passengers Max — Always Private" },
                 { number: "60", label: "km/h Top Speed" },
                 { number: "3", label: "Packages from 10 min to 1 hour" },

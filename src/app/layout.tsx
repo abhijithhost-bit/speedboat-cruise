@@ -4,6 +4,7 @@ import type { Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import { PRIMARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
+import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Speed Boat in Alleppey | #1 Private Backwater Speed Boat Cruise",
     description:
-      "Experience the thrill of a private speed boat in Alleppey's stunning backwaters. 10-min, 30-min & 1-hour packages available. 5★ on Google with 232+ reviews.",
+      `Experience the thrill of a private speed boat in Alleppey's stunning backwaters. 10-min, 30-min & 1-hour packages available. 5★ on Google with ${GOOGLE_REVIEWS.countLabel} reviews.`,
     url: siteUrl,
     siteName: "Speed Boat Cruise Alleppey",
     locale: "en_IN",
@@ -135,8 +136,8 @@ export default function RootLayout({
               },
               "aggregateRating": {
                 "@type": "AggregateRating",
-                "ratingValue": "5.0",
-                "reviewCount": "232",
+                "ratingValue": GOOGLE_REVIEWS.rating,
+                "reviewCount": GOOGLE_REVIEWS.countString,
                 "bestRating": "5",
                 "worstRating": "1"
               },

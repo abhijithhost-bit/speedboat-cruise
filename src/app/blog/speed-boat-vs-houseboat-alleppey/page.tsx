@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
+import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 export const metadata: Metadata = {
   title: "Speed Boat vs Houseboat in Alleppey — Which is Better? | Speed Boat Cruise Alleppey",
@@ -21,7 +22,7 @@ const BookingCTA = () => (
   <div className="my-10 bg-emerald-50 border border-emerald-200 rounded-2xl p-6 sm:p-8 text-center">
     <p className="text-sm text-emerald-700 font-semibold uppercase tracking-widest mb-2">Book the Speed Boat Experience</p>
     <h3 className="text-xl font-bold text-gray-900 mb-3">Private Speed Boat Rides in Alleppey</h3>
-    <p className="text-gray-600 text-sm mb-5">10 min · 30 min · 1 hour · Rated 5.0 ★ · 232+ reviews</p>
+    <p className="text-gray-600 text-sm mb-5">10 min · 30 min · 1 hour · Rated {GOOGLE_REVIEWS.rating} ★ · {GOOGLE_REVIEWS.countLabel} reviews</p>
     <a
       href={getWhatsAppUrl("Hi! I'd like to book a speed boat in Alleppey.")}
       target="_blank"
