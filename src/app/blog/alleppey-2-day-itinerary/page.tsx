@@ -208,6 +208,7 @@ export default function AlleppeyTwoDayItineraryPage() {
               <Link href="/blog/how-to-reach-alleppey-from-kochi" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Kochi to Alleppey guide →</Link>
               <Link href="/blog/alleppey-beach-vs-marari-beach-guide" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Alleppey vs Marari Beach →</Link>
               <Link href="/blog/alleppey-1-day-trip-itinerary" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700">Only have one day? →</Link>
+              <Link href="/blog/kerala-itinerary-5-6-7-days" className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700 sm:col-span-2">Extending beyond Alleppey? 5, 6 &amp; 7-day Kerala itinerary →</Link>
             </div>
           </div>
         </div>

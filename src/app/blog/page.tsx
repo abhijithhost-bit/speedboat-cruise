@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "kerala-itinerary-5-6-7-days",
+    title: "Kerala Itinerary (2026–2027): 5, 6 & 7-Day Route with Alleppey",
+    excerpt:
+      "Plan the classic Kerala itinerary (5, 6 or 7 days): Kochi, Munnar, Thekkady & Alleppey day-by-day schedule, distances, cab costs, houseboat & speed boat tips.",
+    date: "December 2026",
+    readTime: "10 min read",
+    category: "Itinerary Guide",
+    image: "/blog/kerala-itinerary-5-6-7-days.webp",
+    imageAlt:
+      "Panoramic golden-morning view uniting misty Munnar tea hills in the background with calm emerald Alleppey backwaters, a traditional thatched kettuvallam houseboat, and a sleek white private speed boat",
+  },
+  {
     slug: "alleppey-public-ferry-guide",
     title: "Alleppey Public Ferry Guide (2026–2027): SWTD Timings & Fares",
     excerpt:

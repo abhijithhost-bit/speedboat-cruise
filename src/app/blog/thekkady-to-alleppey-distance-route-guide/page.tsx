@@ -426,7 +426,13 @@ export default function ThekkadyToAlleppeyRouteGuidePage() {
 
           <div className="mt-12 border-t border-gray-200 pt-8">
             <p className="mb-4 text-sm font-bold uppercase tracking-widest text-gray-500">Continue planning</p>
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2">
+              <Link
+                href="/blog/kerala-itinerary-5-6-7-days"
+                className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"
+              >
+                Full 5–7 day Kerala itinerary →
+              </Link>
               <Link
                 href="/blog/munnar-to-alleppey-distance-route-guide"
                 className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"

@@ -700,7 +700,16 @@ export default function MunnarToAlleppeyGuidePage() {
             {/* Related Articles Grid */}
             <div className="border-t border-gray-200 pt-12 mb-14">
               <h3 className="text-xl font-bold text-gray-900 mb-6">Continue Planning Your Kerala Backwater Trip</h3>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <Link
+                  href="/blog/kerala-itinerary-5-6-7-days"
+                  className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all group"
+                >
+                  <span className="text-xs font-bold text-emerald-600 uppercase tracking-wider block mb-1">Full Route</span>
+                  <h4 className="font-bold text-sm text-gray-900 group-hover:text-emerald-700 transition-colors">
+                    Kerala Itinerary: 5, 6 &amp; 7 Days →
+                  </h4>
+                </Link>
                 <Link
                   href="/blog/alleppey-1-day-trip-itinerary"
                   className="p-4 rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-md transition-all group"
