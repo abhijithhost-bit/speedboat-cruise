@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "how-to-reach-alleppey-from-chennai",
+    title: "How to Reach Alleppey from Chennai (2026–2027): Best Routes",
+    excerpt:
+      "Plan Chennai to Alleppey (550–600 km road / 759 km rail): daily train 22639 timings (MAS to ALLP), overnight buses, MAA–COK flights & jetty transfer tips.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/how-to-reach-alleppey-from-chennai.webp",
+    imageAlt:
+      "Golden morning sunlight over calm emerald Alleppey backwaters lined with coconut palms, a white private speed boat gliding beneath a scenic Kerala bridge",
+  },
+  {
     slug: "kerala-itinerary-5-6-7-days",
     title: "Kerala Itinerary (2026–2027): 5, 6 & 7-Day Route with Alleppey",
     excerpt:
