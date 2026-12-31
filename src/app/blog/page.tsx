@@ -20,6 +20,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "how-to-reach-alleppey-from-mumbai",
+    title: "How to Reach Alleppey from Mumbai (2026–2027): Best Routes",
+    excerpt:
+      "Plan Mumbai to Alleppey (1,450–1,600 km road / ~1,500 km rail): daily Netravati Express 16345 timings, BOM–COK flights, NH66 road trip & jetty tips.",
+    date: "December 2026",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/how-to-reach-alleppey-from-mumbai.webp",
+    imageAlt:
+      "Warm golden afternoon sunlight over calm emerald Alleppey backwaters lined with coconut palms, a white private speed boat gliding toward a scenic Kerala bridge",
+  },
+  {
     slug: "how-to-reach-alleppey-from-chennai",
     title: "How to Reach Alleppey from Chennai (2026–2027): Best Routes",
     excerpt:
