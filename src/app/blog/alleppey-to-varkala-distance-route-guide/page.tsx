@@ -354,7 +354,7 @@ export default function AlleppeyToVarkalaGuidePage() {
             <div className="mt-7 flex flex-wrap gap-3">
               <a
                 href={getWhatsAppUrl("Hi! I'm travelling from Alleppey to Varkala and want to book a morning speed boat ride.")}
-                className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
+                className="rounded-full bg-amber-400 px-6 py-3 font-extrabold text-emerald-950 transition hover:bg-amber-300"
               >
                 Check morning slots on WhatsApp
               </a>

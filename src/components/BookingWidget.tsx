@@ -6,12 +6,13 @@ import { useSearchParams } from 'next/navigation';
 import './BookingWidget.css';
 import { getWhatsAppUrl } from '@/lib/contact';
 import { GOOGLE_REVIEWS } from '@/lib/reviews';
+import OpenStatusBadge from '@/components/OpenStatusBadge';
 
 // ─── Packages ────────────────────────────────────────────────────────────────
 const PACKAGES = [
-  { id: 'village-discovery', title: 'Village Discovery', duration: '1 Hour', basePrice: 5000, baseGuests: 3, extraPerPerson: 500, badge: 'Most Popular', emoji: '🛥️', activeBg: 'bg-gradient-to-br from-emerald-500 to-teal-600', activeShadow: 'shadow-emerald-500/25' },
-  { id: 'lake-explorer', title: 'Lake Explorer', duration: '30 Min', basePrice: 3000, baseGuests: 3, extraPerPerson: 400, badge: 'Popular', emoji: '🌊', activeBg: 'bg-gradient-to-br from-blue-500 to-indigo-600', activeShadow: 'shadow-blue-500/25' },
-  { id: 'quick-thrill', title: 'Quick Thrill', duration: '10 Min', basePrice: 1300, baseGuests: 3, extraPerPerson: 400, badge: 'Express', emoji: '⚡', activeBg: 'bg-gradient-to-br from-orange-400 to-amber-500', activeShadow: 'shadow-orange-400/25' },
+  { id: 'village-discovery', title: 'Village Discovery', duration: '1 Hour', basePrice: 5000, baseGuests: 3, extraPerPerson: 500, badge: 'Most Popular', emoji: '🛥️', activeBg: 'bg-gradient-to-br from-emerald-700 to-teal-700', activeShadow: 'shadow-emerald-700/25' },
+  { id: 'lake-explorer', title: 'Lake Explorer', duration: '30 Min', basePrice: 3000, baseGuests: 3, extraPerPerson: 400, badge: 'Popular', emoji: '🌊', activeBg: 'bg-gradient-to-br from-blue-600 to-indigo-700', activeShadow: 'shadow-blue-600/25' },
+  { id: 'quick-thrill', title: 'Quick Thrill', duration: '10 Min', basePrice: 1300, baseGuests: 3, extraPerPerson: 400, badge: 'Express', emoji: '⚡', activeBg: 'bg-gradient-to-br from-orange-600 to-amber-700', activeShadow: 'shadow-orange-600/25' },
 ];
 
 function calcTotal(pkg: typeof PACKAGES[number], guests: number): number {
@@ -24,13 +25,14 @@ const MIN_GUESTS = 1;
 
 function generateTimeSlots(): string[] {
   const slots: string[] = [];
-  for (let h = 6; h <= 18; h++) {
+  for (let h = 6; h <= 17; h++) {
     for (const m of [0, 30]) {
       const period = h < 12 ? 'AM' : 'PM';
       const dH = h === 0 ? 12 : h > 12 ? h - 12 : h;
       slots.push(`${dH}:${m === 0 ? '00' : '30'} ${period}`);
     }
   }
+  slots.push('6:00 PM');
   return slots;
 }
 const TIME_SLOTS = generateTimeSlots();
@@ -194,7 +196,7 @@ function TimeChipGrid({ selectedTime, onSelect }: {
       {TIME_SLOTS.map(slot => {
         const active = selectedTime === slot;
         const sunrise = slot === '6:00 AM' || slot === '6:30 AM';
-        const sunset = slot === '6:00 PM' || slot === '6:30 PM';
+        const sunset = slot === '4:30 PM' || slot === '5:00 PM' || slot === '5:30 PM';
         const label = sunrise ? '🌅 Sunrise' : sunset ? '🌇 Sunset' : '';
         return (
           <button key={slot} onClick={() => onSelect(active ? null : slot)} aria-pressed={active}
@@ -321,20 +323,17 @@ export default function BookingWidget() {
           {/* Header */}
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-[10px] text-emerald-600 uppercase tracking-widest font-bold mb-0.5">Instant Booking</p>
+              <p className="text-[10px] text-emerald-700 uppercase tracking-widest font-bold mb-0.5">Instant Booking</p>
               <h3 className="text-base sm:text-lg font-bold text-gray-900">Reserve Your Speed Boat</h3>
             </div>
-            <div className="flex items-center gap-1.5 text-[11px] font-semibold text-emerald-700 bg-emerald-50/90 border border-emerald-100 px-2.5 py-1.5 rounded-full shrink-0">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse flex-shrink-0" />
-              Open Now
-            </div>
+            <OpenStatusBadge variant="light" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
 
             {/* Cruise Selector */}
             <div className="flex flex-col gap-2">
-              <label className="text-[10px] font-bold text-gray-400 uppercase tracking-wider pl-1">Select Cruise</label>
+              <label className="text-[10px] font-bold text-gray-600 uppercase tracking-wider pl-1">Select Cruise</label>
               <div className="flex flex-col gap-2">
                 {PACKAGES.map(p => {
                   const isActive = p.id === selectedPkgId;
@@ -342,7 +341,7 @@ export default function BookingWidget() {
                     <button key={p.id} onClick={() => setSelectedPkgId(p.id)} aria-pressed={isActive}
                       className={[
                         'flex items-center gap-3 w-full rounded-2xl border px-4 py-3.5 transition-all duration-300 text-left min-h-[60px] sm:min-h-[unset]',
-                        isActive ? `${p.activeBg} border-transparent text-white shadow-xl ${p.activeShadow} scale-[1.01]` : 'border-white/80 bg-white/50 text-gray-700 hover:bg-white/80 hover:border-emerald-100 hover:shadow-sm',
+                        isActive ? `${p.activeBg} border-transparent text-white shadow-xl ${p.activeShadow} scale-[1.01]` : 'border-gray-200 bg-white text-gray-800 hover:bg-emerald-50/60 hover:border-emerald-300 hover:shadow-sm',
                       ].join(' ')}>
                       <span className="text-2xl leading-none flex-shrink-0">{p.emoji}</span>
                       <div className="flex-1 min-w-0">
@@ -367,13 +366,13 @@ export default function BookingWidget() {
 
               {/* ── Date Picker ─────────────────────────────── */}
               <div className="flex flex-col gap-2" ref={dateRef}>
-                <label className="text-[10px] font-bold text-gray-400 uppercase tracking-wider pl-1">Select Date</label>
+                <label className="text-[10px] font-bold text-gray-600 uppercase tracking-wider pl-1">Select Date</label>
                 <button onClick={() => setCalOpen(o => !o)} className={triggerCls(calOpen)} aria-label="Open date picker" aria-expanded={calOpen}>
                   <div className="flex items-center gap-3">
-                    <div className={`w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${selectedDate || calOpen ? 'bg-emerald-100 text-emerald-600' : 'bg-gray-100 text-gray-400'}`}>
+                    <div className={`w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${selectedDate || calOpen ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-500'}`}>
                       <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
                     </div>
-                    <span className={`text-sm font-semibold ${selectedDate ? 'text-gray-900' : 'text-gray-400'}`}>{selectedDate ? formatDate(selectedDate) : 'Any date'}</span>
+                    <span className={`text-sm font-semibold ${selectedDate ? 'text-gray-900' : 'text-gray-500'}`}>{selectedDate ? formatDate(selectedDate) : 'Any date'}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     {selectedDate && (
@@ -399,13 +398,13 @@ export default function BookingWidget() {
 
               {/* ── Time Picker ─────────────────────────────── */}
               <div className="flex flex-col gap-2">
-                <label className="text-[10px] font-bold text-gray-400 uppercase tracking-wider pl-1">Preferred Time</label>
+                <label className="text-[10px] font-bold text-gray-600 uppercase tracking-wider pl-1">Preferred Time</label>
                 <button onClick={() => setTimeOpen(o => !o)} className={triggerCls(timeOpen)} aria-label="Open time picker" aria-expanded={timeOpen}>
                   <div className="flex items-center gap-3">
-                    <div className={`w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${selectedTime || timeOpen ? 'bg-emerald-100 text-emerald-600' : 'bg-gray-100 text-gray-400'}`}>
+                    <div className={`w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${selectedTime || timeOpen ? 'bg-emerald-100 text-emerald-700' : 'bg-gray-100 text-gray-500'}`}>
                       <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
                     </div>
-                    <span className={`text-sm font-semibold ${selectedTime ? 'text-gray-900' : 'text-gray-400'}`}>{selectedTime ?? 'Any time'}</span>
+                    <span className={`text-sm font-semibold ${selectedTime ? 'text-gray-900' : 'text-gray-500'}`}>{selectedTime ?? 'Any time'}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     {selectedTime && (
@@ -439,8 +438,8 @@ export default function BookingWidget() {
 
               {/* ── Guests ──────────────────────────────────── */}
               <div className="flex flex-col gap-2">
-                <label className="text-[10px] font-bold text-gray-400 uppercase tracking-wider pl-1">Guests</label>
-                <div className="flex items-center justify-between border border-white/80 rounded-2xl px-4 py-3 min-h-[54px] bg-white/95 md:bg-white/70 md:backdrop-blur-sm transform-gpu">
+                <label className="text-[10px] font-bold text-gray-600 uppercase tracking-wider pl-1">Guests</label>
+                <div className="flex items-center justify-between border border-gray-300 rounded-2xl px-4 py-3 min-h-[54px] bg-white">
                   <div className="flex items-center gap-3">
                     <div className="w-7 h-7 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0">
                       <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
@@ -455,7 +454,7 @@ export default function BookingWidget() {
                       className="w-9 h-9 flex items-center justify-center rounded-lg bg-white text-gray-700 font-bold text-lg shadow-sm hover:bg-gray-50 active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed transition-all" aria-label="Increase guests">+</button>
                   </div>
                 </div>
-                <p className="text-[10px] text-gray-400 pl-1">Max {MAX_GUESTS} guests per boat</p>
+                <p className="text-[10px] text-gray-500 pl-1">Max {MAX_GUESTS} guests per boat</p>
               </div>
 
               {/* ── Price ───────────────────────────────────── */}
@@ -473,13 +472,16 @@ export default function BookingWidget() {
 
               {/* ── WhatsApp CTA ─────────────────────────────── */}
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2.5 w-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-2xl py-4 font-bold text-sm transition-all duration-300 hover:shadow-[0_10px_30px_-10px_rgba(16,185,129,0.55)] hover:scale-[1.02] active:scale-[0.98] min-h-[56px]"
+                className="flex items-center justify-center gap-2.5 w-full bg-gradient-to-r from-[#15803D] to-[#047857] hover:from-[#166534] hover:to-[#065f46] text-white rounded-2xl py-4 font-bold text-sm transition-all duration-300 hover:shadow-[0_10px_30px_-10px_rgba(4,120,87,0.5)] hover:scale-[1.02] active:scale-[0.98] min-h-[56px]"
                 aria-label="Book via WhatsApp">
                 <svg className="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
                 </svg>
                 Book via WhatsApp
               </a>
+              <p className="text-[11px] text-center text-gray-500 -mt-2">
+                Pay at dock (UPI / Cash) · No advance needed · Free 24h cancellation
+              </p>
             </div>
           </div>
 
@@ -487,7 +489,7 @@ export default function BookingWidget() {
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 pt-2 border-t border-gray-100/60">
             <span className="flex items-center gap-1.5 text-[10px] text-gray-500 font-medium whitespace-nowrap">
               <svg className="w-3.5 h-3.5 text-emerald-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
-              Licensed &amp; Insured
+              Direct Operator · Zero Markup
             </span>
             <span className="flex items-center gap-1.5 text-[10px] text-gray-500 font-medium whitespace-nowrap">
               <svg className="w-3.5 h-3.5 text-emerald-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>

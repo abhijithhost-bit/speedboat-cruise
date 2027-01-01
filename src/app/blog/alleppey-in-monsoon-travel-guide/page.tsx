@@ -442,7 +442,7 @@ export default function AlleppeyInMonsoonTravelGuidePage() {
                 href={getWhatsAppUrl("Hi! I'm visiting Alleppey during monsoon and want to check live weather & speed boat slots.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
+                className="rounded-full bg-amber-400 px-6 py-3 font-extrabold text-emerald-950 transition hover:bg-amber-300"
               >
                 Check Live Weather on WhatsApp
               </a>

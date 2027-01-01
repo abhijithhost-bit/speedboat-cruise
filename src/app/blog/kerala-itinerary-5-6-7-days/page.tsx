@@ -499,7 +499,7 @@ export default function KeralaItineraryGuidePage() {
             <div className="mt-7 flex flex-wrap gap-3">
               <a
                 href={getWhatsAppUrl("Hi! I'm planning a 5–7 day Kerala itinerary and want to check private speed boat availability in Alleppey.")}
-                className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
+                className="rounded-full bg-amber-400 px-6 py-3 font-extrabold text-emerald-950 transition hover:bg-amber-300"
               >
                 Check Alleppey slots on WhatsApp
               </a>

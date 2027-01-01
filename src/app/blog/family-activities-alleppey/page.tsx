@@ -37,7 +37,7 @@ const BookingCTA = () => (
       href={getWhatsAppUrl("Hi! I read your family guide and would like to book a family speed boat tour in Alleppey.")}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105"
+      className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm transition-all hover:scale-105"
     >
       Book on WhatsApp →
     </a>

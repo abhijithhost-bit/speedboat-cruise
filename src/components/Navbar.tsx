@@ -36,7 +36,7 @@ export default function Navbar() {
   return (
     <nav
       aria-label="Main navigation"
-      className="fixed top-0 left-0 w-full z-50 flex flex-col items-center pointer-events-none"
+      className="fixed top-0 left-0 w-full z-[55] flex flex-col items-center pointer-events-none"
     >
       {/* Top accent bar — full-width, fades out on scroll */}
       <div
@@ -75,7 +75,11 @@ export default function Navbar() {
             >
               Speed Boat Cruise
             </span>
-            <span className="block text-[9px] text-emerald-400 uppercase tracking-[0.25em] font-semibold">
+            <span
+              className={`block text-[9px] uppercase tracking-[0.25em] font-semibold transition-colors duration-300 ${
+                scrolled ? 'text-emerald-700' : 'text-emerald-300'
+              }`}
+            >
               Alleppey
             </span>
           </div>
@@ -88,7 +92,7 @@ export default function Navbar() {
               key={label}
               href={href}
               className={`relative px-3.5 py-2 text-[12px] font-medium uppercase tracking-widest transition-colors duration-300 rounded-lg group ${
-                scrolled ? 'text-gray-600 hover:text-emerald-600' : 'text-white/80 hover:text-white'
+                scrolled ? 'text-gray-700 hover:text-emerald-700' : 'text-white/90 hover:text-white'
               }`}
             >
               {label}
@@ -103,7 +107,7 @@ export default function Navbar() {
               scrolled ? 'px-5 py-2 text-[11px]' : 'px-6 py-2.5 text-[12px]'
             }`}
           >
-            <span className="absolute inset-0 bg-gradient-to-br from-emerald-500 to-teal-600 group-hover:from-emerald-400 group-hover:to-teal-500 transition-all duration-300" />
+            <span className="absolute inset-0 bg-gradient-to-br from-emerald-700 to-teal-700 group-hover:from-emerald-600 group-hover:to-teal-600 transition-all duration-300" />
             <span className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-md bg-emerald-400/50" />
             <span className="absolute top-0 -left-full h-full w-1/2 bg-gradient-to-r from-transparent via-white/25 to-transparent group-hover:left-full transition-all duration-700 skew-x-12" />
             <svg
@@ -177,7 +181,7 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="mt-3 relative flex items-center justify-center gap-2 py-3.5 rounded-xl text-white text-sm font-bold uppercase tracking-widest overflow-hidden group"
           >
-            <span className="absolute inset-0 bg-gradient-to-r from-emerald-500 to-teal-600" />
+            <span className="absolute inset-0 bg-gradient-to-r from-emerald-700 to-teal-700" />
             <span className="absolute top-0 -left-full h-full w-1/2 bg-gradient-to-r from-transparent via-white/20 to-transparent group-hover:left-full transition-all duration-700 skew-x-12" />
             <svg
               xmlns="http://www.w3.org/2000/svg"

@@ -29,7 +29,7 @@ const BookingCTA = () => (
     <h3 className="text-xl font-bold text-gray-900 mb-2">Private Speed Boat Ride in Alleppey</h3>
     <p className="text-gray-600 text-sm mb-5">From 10 min to 1 hour · Always private · 5.0 ★ on Google</p>
     <a href={getWhatsAppUrl("Hi! I read your guide and would like to book a speed boat tour in Alleppey.")} target="_blank" rel="noopener noreferrer"
-      className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-sm transition-all hover:scale-105">
+      className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm transition-all hover:scale-105">
       Book on WhatsApp →
     </a>
   </div>

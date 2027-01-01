@@ -35,14 +35,14 @@
 .booking-widget-container {
   position: relative;
   border-radius: 1.5rem; /* rounded-3xl */
-  border: 1px solid rgba(255, 255, 255, 0.8); /* border-white/80 */
-  box-shadow: 0 20px 48px -16px rgba(16, 185, 129, 0.18);
+  border: 1px solid #d1d5db; /* visible crisp gray-300 border on white bg */
+  box-shadow: 0 20px 48px -16px rgba(4, 120, 87, 0.16);
   overflow: visible;
   
-  /* Desktop styles with heavy blur */
-  background-color: rgba(255, 255, 255, 0.7); /* bg-white/70 */
-  backdrop-filter: blur(40px); /* backdrop-blur-2xl */
-  -webkit-backdrop-filter: blur(40px);
+  /* Desktop styles with subtle glass over crisp white */
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   
   /* Hardware acceleration */
   transform: translateZ(0);
@@ -78,29 +78,27 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border: 1px solid rgba(255, 255, 255, 0.8);
+  border: 1px solid #d1d5db; /* crisp gray-300 so inputs never disappear on white */
   border-radius: 1rem;
   padding: 0.875rem 1rem;
   transition: all 0.15s ease-in-out;
   min-height: 54px;
   
   /* Base background */
-  background-color: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
+  background-color: #ffffff;
   
   transform: translateZ(0);
 }
 
 .booking-trigger-btn:hover {
-  border-color: #a7f3d0; /* emerald-200 */
-  background-color: rgba(255, 255, 255, 0.9);
+  border-color: #059669; /* emerald-600 */
+  background-color: #f0fdf4; /* emerald-50 subtle tint */
 }
 
 .booking-trigger-btn.active {
-  border-color: #34d399; /* emerald-400 */
+  border-color: #047857; /* emerald-700 */
   background-color: #fff;
-  --tw-ring-color: rgba(16, 185, 129, 0.1);
+  --tw-ring-color: rgba(4, 120, 87, 0.14);
   --tw-ring-shadow: 0 0 0 4px var(--tw-ring-color);
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), 0 0 #0000;
 }

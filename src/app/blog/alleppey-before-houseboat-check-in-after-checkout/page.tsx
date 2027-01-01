@@ -621,7 +621,7 @@ export default function AlleppeyBeforeHouseboatCheckInAfterCheckoutPage() {
                 href={getWhatsAppUrl(
                   "Hi! I have spare time before my houseboat check-in / after checkout in Alleppey and would like to book a private speed boat ride."
                 )}
-                className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
+                className="rounded-full bg-amber-400 px-6 py-3 font-extrabold text-emerald-950 transition hover:bg-amber-300"
               >
                 Book Speed Boat on WhatsApp
               </a>

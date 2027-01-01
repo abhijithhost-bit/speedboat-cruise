@@ -406,7 +406,7 @@ export default function WhereToStayInAlleppeyGuidePage() {
             <div className="mt-7 flex flex-wrap gap-3">
               <a
                 href={getWhatsAppUrl("Hi! I'm planning my stay in Alleppey and would like to book a private speed boat cruise.")}
-                className="rounded-full bg-emerald-400 px-6 py-3 font-bold text-emerald-950 transition hover:bg-emerald-300"
+                className="rounded-full bg-amber-400 px-6 py-3 font-extrabold text-emerald-950 transition hover:bg-amber-300"
               >
                 Book on WhatsApp
               </a>
