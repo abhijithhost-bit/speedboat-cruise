@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Gallery — Speed Boat Photos in Alleppey | Speed Boat Cruise Alleppey",
+  title: "Speed Boat Photos | Alleppey Backwater Gallery",
   description:
-    "See photos and videos from our private speed boat rides in Alleppey. Real customer moments on the Kerala backwaters, Vembanad Lake, and village canals. Rated 5★ on Google.",
+    "Browse real photos from our private speed boat rides in Alleppey across Vembanad Lake, Punnamada Lake, and palm-lined Kerala village canals.",
   alternates: {
     canonical: "https://speedboatalleppey.com/gallery",
   },
@@ -16,6 +16,12 @@ export const metadata: Metadata = {
     description: "Real photos from private speed boat rides through Alleppey's Kerala backwaters. See why we're rated #1.",
     url: "https://speedboatalleppey.com/gallery",
     images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Speed Boat Photos | Alleppey Backwater Gallery",
+    description: "Real photos from private speed boat cruises on Alleppey backwaters and Vembanad Lake.",
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
   },
 };
 

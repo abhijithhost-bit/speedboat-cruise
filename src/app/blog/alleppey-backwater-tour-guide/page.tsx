@@ -5,15 +5,21 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Complete Guide to Alleppey Backwater Tours — Prices, Tips & What to Expect | Speed Boat Cruise Alleppey",
+  title: "Alleppey Backwater Tour Guide: Prices, Tips & What to Expect",
   description:
-    "Everything you need to know about Alleppey backwater tours — types of tours, prices, what's included, how to book, what to bring, and insider tips from local operators.",
+    "Complete guide to Alleppey backwater tours: tour types, prices, what is included, how to book direct, and insider tips from local operators.",
   alternates: { canonical: "https://speedboatalleppey.com/blog/alleppey-backwater-tour-guide" },
   openGraph: {
     title: "Complete Guide to Alleppey Backwater Tours — Prices, Tips & What to Expect",
     description: "The definitive guide to booking and experiencing an Alleppey backwater tour — written by people who run one every single day.",
     url: "https://speedboatalleppey.com/blog/alleppey-backwater-tour-guide",
     images: [{ url: "https://speedboatalleppey.com/alleppey_tour_guide.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alleppey Backwater Tour Guide: Prices, Tips & What to Expect",
+    description: "Complete guide to Alleppey backwater tours: tour types, prices, what is included, and local booking tips.",
+    images: ["https://speedboatalleppey.com/alleppey_tour_guide.webp"],
   },
 };
 
@@ -32,6 +38,7 @@ const BookingCTA = () => (
 export default function AlleppeyTourGuide() {
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","description":"Complete guide to Alleppey backwater tours: tour types, prices, what is included, how to book direct, and insider tips from local operators.","headline":"Alleppey Backwater Tour Guide","image":"https://speedboatalleppey.com/alleppey_tour_guide.webp","datePublished":"2026-09-01","dateModified":"2027-01-01","author":{"@type":"Organization","name":"Speed Boat Cruise Alleppey","url":"https://speedboatalleppey.com"},"publisher":{"@type":"Organization","name":"Speed Boat Cruise Alleppey","logo":{"@type":"ImageObject","url":"https://speedboatalleppey.com/logo.webp"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://speedboatalleppey.com/blog/alleppey-backwater-tour-guide"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Alleppey Backwater Tour Guide","item":"https://speedboatalleppey.com/blog/alleppey-backwater-tour-guide"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best backwater tour in Alleppey if I have only 1–2 hours?","acceptedAnswer":{"@type":"Answer","text":"A private 30-minute or 1-hour speed boat cruise from Finishing Point Jetty covers the maximum scenery—Punnamada Lake, the Nehru Trophy race track, narrow Kainakary village canals, and open Vembanad Lake—without committing an entire day."}},{"@type":"Question","name":"Are life jackets included in Alleppey backwater tours?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every licensed boat operator must supply properly fitted, certified life jackets for both adults and children at no extra charge."}},{"@type":"Question","name":"How do I avoid broker markups when booking an Alleppey boat tour?","acceptedAnswer":{"@type":"Answer","text":"Book directly with the operator via WhatsApp or at Finishing Point Jetty instead of street touts or middlemen, who commonly add 25–40% hidden commissions onto standard rates."}}]}]}) }} />
       <header className="bg-gradient-to-br from-gray-900 via-emerald-950 to-gray-900 text-white pt-20 pb-16 sm:pt-28 sm:pb-20 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
           <div className="absolute top-0 right-0 w-96 h-96 bg-emerald-400 rounded-full blur-[120px]" />
@@ -181,6 +188,21 @@ export default function AlleppeyTourGuide() {
 
             <BookingCTA />
 
+            <div className="mt-10 mb-10">
+              <h2 className="text-2xl font-bold text-gray-900 mb-5">Frequently Asked Questions</h2>
+              <div className="space-y-4">
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50"><h3 className="font-bold text-gray-900 mb-2">What is the best backwater tour in Alleppey if I have only 1–2 hours?</h3><p className="text-sm text-gray-600 leading-relaxed">A private 30-minute or 1-hour speed boat cruise from Finishing Point Jetty covers the maximum scenery—Punnamada Lake, the Nehru Trophy race track, narrow Kainakary village canals, and open Vembanad Lake—without committing an entire day.</p></div>
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50"><h3 className="font-bold text-gray-900 mb-2">Are life jackets included in Alleppey backwater tours?</h3><p className="text-sm text-gray-600 leading-relaxed">Yes. Every licensed boat operator must supply properly fitted, certified life jackets for both adults and children at no extra charge.</p></div>
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50"><h3 className="font-bold text-gray-900 mb-2">How do I avoid broker markups when booking an Alleppey boat tour?</h3><p className="text-sm text-gray-600 leading-relaxed">Book directly with the operator via WhatsApp or at Finishing Point Jetty instead of street touts or middlemen, who commonly add 25–40% hidden commissions onto standard rates.</p></div>
+              </div>
+            </div>
+
+            <div className="mb-10 p-5 rounded-2xl border border-emerald-200 bg-emerald-50 text-sm text-gray-700">
+              Travelling as a couple or visiting in rainy season? Explore our{" "}
+              <Link href="/blog/alleppey-honeymoon-couples-guide" className="text-emerald-700 font-semibold underline">Alleppey honeymoon &amp; couples guide</Link>
+              {" "}and{" "}
+              <Link href="/blog/alleppey-in-monsoon-travel-guide" className="text-emerald-700 font-semibold underline">Alleppey in monsoon travel guide</Link>.
+            </div>
             <div className="mt-12 pt-8 border-t border-gray-200">
               <h3 className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-4">Related Articles</h3>
               <div className="flex flex-col sm:flex-row gap-4">

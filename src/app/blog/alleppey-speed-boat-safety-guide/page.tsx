@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Is Speed Boating Safe in Alleppey? Safety Rules & Guidelines (2026)",
+  title: "Alleppey Speed Boat Safety Rules & Guidelines (2026)",
   description:
-    "Wondering if speed boats are safe in Alleppey? Discover Kerala Maritime Board safety rules, certified life jackets, non-swimmer guidance, child safety & weather protocols.",
+    "Is speed boating safe in Alleppey? Learn Kerala Maritime Board rules, certified life jackets, non-swimmer advice, child safety, and weather checks.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/alleppey-speed-boat-safety-guide",
   },
@@ -151,6 +151,7 @@ export default function AlleppeySpeedBoatSafetyPage() {
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Alleppey Speed Boat Safety Guide","item":"https://speedboatalleppey.com/blog/alleppey-speed-boat-safety-guide"}]}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingJsonLd) }}

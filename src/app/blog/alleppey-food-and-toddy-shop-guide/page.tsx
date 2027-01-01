@@ -8,9 +8,9 @@ const pageUrl = "https://speedboatalleppey.com/blog/alleppey-food-and-toddy-shop
 const imageUrl = "https://speedboatalleppey.com/blog/alleppey-food-and-toddy-shop-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Alleppey Food & Toddy Shop Guide: Karimeen & Backwater Dining (2026–2027)",
+  title: "Alleppey Food & Toddy Shop Guide (2026–2027)",
   description:
-    "What to eat in Alleppey? Discover must-try dishes like Karimeen Pollichathu & Kuttanad duck roast, toddy shop etiquette, 2026–2027 meal prices, and boat-stop lunch plans.",
+    "What to eat in Alleppey: Karimeen Pollichathu, Kuttanad duck roast, toddy shop etiquette, 2026–2027 prices, and boat-stop lunch plans.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Alleppey Food & Toddy Shop Guide: Karimeen & Backwater Dining (2026–2027)",

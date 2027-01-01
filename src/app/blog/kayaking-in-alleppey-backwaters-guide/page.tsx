@@ -8,9 +8,9 @@ const pageUrl = "https://speedboatalleppey.com/blog/kayaking-in-alleppey-backwat
 const imageUrl = "https://speedboatalleppey.com/blog/kayaking-in-alleppey-backwaters-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Kayaking in Alleppey Backwaters: Routes, Prices & Combo (2026–2027)",
+  title: "Kayaking in Alleppey: Routes & Prices (2026–2027)",
   description:
-    "Planning kayaking in Alleppey? Compare sunrise vs sunset routes, 2026–2027 prices (₹600–₹1,500), Kainakary micro-canals, safety tips, and how to pair kayaking with a speed boat.",
+    "Plan kayaking in Alleppey: sunrise vs sunset routes, 2026–2027 prices (₹600–₹1,500), Kainakary micro-canals, safety tips & speed boat combos.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Kayaking in Alleppey Backwaters: Routes, Prices & Combo (2026–2027)",

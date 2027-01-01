@@ -6,7 +6,7 @@ import SubpageFooter from "@/components/SubpageFooter";
 export const metadata: Metadata = {
   title: "Alleppey Travel Blog | Speed Boat Cruise Alleppey",
   description:
-    "Tips, guides and travel advice for visiting Alleppey, Kerala. Read about the best things to do, when to visit, houseboat vs speed boat, and how to explore the backwaters.",
+    "Local Alleppey travel guides: boat comparisons, backwater routes, itineraries, prices, and tips written by our team on Punnamada Lake.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog",
   },
@@ -16,9 +16,27 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/blog",
     images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alleppey Travel Blog | Speed Boat Cruise Alleppey",
+    description: "Local travel guides, routes, itineraries, and pricing tips for Alleppey backwaters.",
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
+  },
 };
 
 export const posts = [
+  {
+    slug: "alleppey-in-monsoon-travel-guide",
+    title: "Alleppey in Monsoon (2027): Worth It, Boat Rules & Tips",
+    excerpt:
+      "Visiting Alleppey in monsoon (June–September 2027)? Real weather by month, 25–40% off-season discounts, boat safety rules, Karkidakam Ayurveda & packing tips.",
+    date: "January 2027",
+    readTime: "8 min read",
+    category: "Seasonal Guide",
+    image: "/blog/alleppey-in-monsoon-travel-guide.webp",
+    imageAlt:
+      "Lush emerald-green Alleppey backwater canal in Kerala during a misty monsoon morning, lined with rain-washed coconut palms as a sleek white private speed boat glides across calm water",
+  },
   {
     slug: "how-to-reach-alleppey-from-mumbai",
     title: "How to Reach Alleppey from Mumbai (2026–2027): Best Routes",
@@ -135,7 +153,7 @@ export const posts = [
     date: "December 2026",
     readTime: "8 min read",
     category: "Route Guide",
-    image: "/blog/alleppey-to-kollam-backwater-boat-guide.jpg",
+    image: "/blog/alleppey-to-kollam-backwater-boat-guide.webp",
     imageAlt:
       "Private white speed boat gliding across calm emerald-green Alleppey backwater canals with a traditional passenger ferry cruising ahead in golden morning light",
   },
@@ -147,7 +165,7 @@ export const posts = [
     date: "December 2026",
     readTime: "8 min read",
     category: "Route Guide",
-    image: "/blog/thekkady-to-alleppey-distance-route-guide.jpg",
+    image: "/blog/thekkady-to-alleppey-distance-route-guide.webp",
     imageAlt:
       "Private white speed boat gliding across calm emerald-green Alleppey backwater canals lined with coconut palms in warm afternoon light with misty Western Ghats hills on the horizon",
   },
@@ -380,8 +398,8 @@ export const posts = [
     date: "October 2026",
     readTime: "6 min read",
     category: "Family Guide",
-    image: "/hero-poster.webp",
-    imageAlt: "Family friendly activities in Alleppey",
+    image: "/blog/family-activities-alleppey.webp",
+    imageAlt: "Indian family wearing orange life jackets smiling on a shaded private speed boat cruising a calm palm-lined Alleppey canal",
   },
   {
     slug: "alleppey-speed-boat-cost-price-guide-2026",
@@ -402,8 +420,8 @@ export const posts = [
     date: "September 2026",
     readTime: "7 min read",
     category: "Travel Guide",
-    image: "/hero-poster.webp",
-    imageAlt: "Speed boat on Alleppey backwaters — things to do in Alleppey",
+    image: "/blog/things-to-do-in-alleppey.webp",
+    imageAlt: "Golden-hour view of Alleppey backwaters meeting Vembanad Lake with a traditional thatched houseboat and a private white speed boat",
   },
   {
     slug: "speed-boat-vs-houseboat-alleppey",

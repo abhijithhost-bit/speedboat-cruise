@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Alleppey 1-Day Trip Itinerary: Best Way to See Backwaters in 24 Hours (2026)",
+  title: "Alleppey 1-Day Itinerary: Backwaters in 24 Hours (2026)",
   description:
-    "Planning a 1-day trip to Alleppey? Follow our local step-by-step 24-hour itinerary covering backwater speed boat rides, traditional Kerala meals, beaches, and insider time-saving tips.",
+    "Plan a 1-day trip to Alleppey: hour-by-hour 24-hour itinerary covering speed boat rides, Kerala seafood, beaches, and local time-saving tips.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/alleppey-1-day-trip-itinerary",
   },
@@ -145,6 +145,7 @@ export default function AlleppeyOneDayItineraryPage() {
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Alleppey 1-Day Trip Itinerary","item":"https://speedboatalleppey.com/blog/alleppey-1-day-trip-itinerary"}]}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingJsonLd) }}

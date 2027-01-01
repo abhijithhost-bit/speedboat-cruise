@@ -10,7 +10,7 @@ const imageAlt =
   "Panoramic golden-morning view uniting misty Munnar tea hills in the background with calm emerald Alleppey backwaters, a traditional thatched kettuvallam houseboat, and a sleek white private speed boat";
 
 export const metadata: Metadata = {
-  title: "Kerala Itinerary (2026–2027): 5, 6 & 7-Day Route with Alleppey",
+  title: "Kerala Itinerary (2026–2027): 5, 6 & 7-Day Route",
   description:
     "Plan the classic Kerala itinerary (5, 6 or 7 days): Kochi, Munnar, Thekkady & Alleppey day-by-day schedule, distances, cab costs, houseboat & speed boat tips.",
   alternates: { canonical: pageUrl },

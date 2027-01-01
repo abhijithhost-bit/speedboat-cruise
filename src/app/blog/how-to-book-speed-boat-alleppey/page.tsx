@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "How to Book a Speed Boat in Alleppey: Jetty Arrival, Parking & Direct Operator Tips (2026)",
+  title: "How to Book a Speed Boat in Alleppey (2026 Guide)",
   description:
-    "Step-by-step guide to booking a speed boat in Alleppey. Learn how to reach Finishing Point jetty, secure parking, avoid 30-40% tout markups, compare walk-in vs advance booking, and get direct operator rates.",
+    "Direct guide to booking a speed boat in Alleppey: Finishing Point arrival, parking, avoiding 30–40% tout markups, and walk-in vs advance tips.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/how-to-book-speed-boat-alleppey",
   },

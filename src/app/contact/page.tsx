@@ -18,6 +18,12 @@ export const metadata: Metadata = {
     url: "https://speedboatalleppey.com/contact",
     images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Us | Speed Boat Cruise Alleppey",
+    description: `Book a private speed boat ride in Alleppey. Call ${PRIMARY_PHONE.display} or WhatsApp us at Finishing Point, Alappuzha.`,
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
+  },
 };
 
 export default function ContactPage() {

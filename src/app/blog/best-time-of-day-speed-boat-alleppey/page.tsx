@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Best Time of Day for a Speed Boat Ride in Alleppey: Morning vs Sunset (2026 Guide)",
+  title: "Best Time of Day for Speed Boating in Alleppey (2026)",
   description:
-    "Deciding when to take a speed boat in Alleppey? Compare early morning sunrise mist (6:30–8:30 AM) vs golden hour sunset (4:30–6:30 PM), midday sun tips, and 6:30 PM jetty closing rules.",
+    "Compare 6:30–8:30 AM sunrise mist vs 4:30–6:30 PM golden hour sunset for speed boating in Alleppey, plus midday tips and 6:30 PM curfew rules.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/best-time-of-day-speed-boat-alleppey",
   },

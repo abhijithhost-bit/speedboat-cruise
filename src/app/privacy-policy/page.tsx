@@ -11,6 +11,19 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://speedboatalleppey.com/privacy-policy",
   },
+  openGraph: {
+    title: "Privacy Policy | Speed Boat Cruise Alleppey",
+    description:
+      "Learn how Speed Boat Cruise Alleppey handles your information when you contact us to book a private speed boat ride in Kerala.",
+    url: "https://speedboatalleppey.com/privacy-policy",
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | Speed Boat Cruise Alleppey",
+    description: "How Speed Boat Cruise Alleppey collects and protects booking inquiry information.",
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
+  },
   robots: {
     index: true,
     follow: true,

@@ -171,7 +171,7 @@ export default function RootLayout({
                   {
                     "@type": "Offer",
                     "name": "Village Discovery – 1-Hour Speed Boat Cruise",
-                    "description": "30 km comprehensive speed boat cruise in Alleppey covering village canals, Kayinakary Photo Point, and Vembanad Lake.",
+                    "description": "30 km comprehensive speed boat cruise in Alleppey covering village canals, Kainakary Photo Point, and Vembanad Lake.",
                     "priceCurrency": "INR",
                     "availability": "https://schema.org/InStock"
                   }
@@ -179,25 +179,6 @@ export default function RootLayout({
               },
               "touristType": ["Family", "Couple", "Adventure Seekers"],
               "keywords": "speed boat in alleppey, speedboat alleppey, backwater speed boat, alleppey boat tour, kerala backwater speed boat"
-            })
-          }}
-        />
-
-        {/* BreadcrumbList Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "Speed Boat Cruise Alleppey",
-                  "item": "https://speedboatalleppey.com"
-                }
-              ]
             })
           }}
         />

@@ -8,9 +8,9 @@ const pageUrl = "https://speedboatalleppey.com/blog/alleppey-honeymoon-couples-g
 const imageUrl = "https://speedboatalleppey.com/blog/alleppey-honeymoon-couples-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Alleppey for Couples & Honeymooners: Romantic Cruises & Guide (2026–2027)",
+  title: "Alleppey Honeymoon & Couples Guide (2026–2027)",
   description:
-    "Planning an Alleppey honeymoon or romantic getaway? Discover private sunset speed boat rides, boutique backwater resorts, quiet canals, and couple-friendly tips for 2026–2027.",
+    "Plan a romantic Alleppey getaway: private sunset speed boat rides, boutique backwater resorts, quiet canals, and couple tips for 2026–2027.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Alleppey for Couples & Honeymooners: Romantic Cruises & Guide (2026–2027)",

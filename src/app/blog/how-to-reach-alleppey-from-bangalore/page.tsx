@@ -8,7 +8,7 @@ const pageUrl = "https://speedboatalleppey.com/blog/how-to-reach-alleppey-from-b
 const imageUrl = "https://speedboatalleppey.com/blog/how-to-reach-alleppey-from-bangalore.webp";
 
 export const metadata: Metadata = {
-  title: "How to Reach Alleppey from Bangalore (2026–2027): Best Routes",
+  title: "Bangalore to Alleppey (2026–2027): Train, Bus & Flight",
   description:
     "Plan Bangalore to Alleppey (560–590 km): daily train 16315 timings (SBC to ALLP), KSRTC AC buses, BLR–COK flights, NH44/NH544 road trip & jetty transfer.",
   alternates: { canonical: pageUrl },
@@ -433,16 +433,16 @@ export default function HowToReachAlleppeyFromBangalorePage() {
             <p className="mb-4 text-sm font-bold uppercase tracking-widest text-gray-500">Continue planning</p>
             <div className="grid gap-4 sm:grid-cols-3">
               <Link
-                href="/blog/how-to-reach-alleppey-from-kochi"
+                href="/blog/how-to-reach-alleppey-from-chennai"
                 className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"
               >
-                Kochi to Alleppey guide →
+                Chennai to Alleppey guide →
               </Link>
               <Link
-                href="/blog/alleppey-1-day-trip-itinerary"
+                href="/blog/how-to-reach-alleppey-from-mumbai"
                 className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"
               >
-                1-day Alleppey itinerary →
+                Mumbai to Alleppey guide →
               </Link>
               <Link
                 href="/blog/alleppey-2-day-itinerary"

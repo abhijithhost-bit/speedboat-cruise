@@ -7,7 +7,7 @@ import { getWhatsAppUrl } from "@/lib/contact";
 export const metadata: Metadata = {
   title: "Munnar to Alleppey: Distance, Route, Cab & Backwater Guide",
   description:
-    "Planning Munnar to Alleppey? Compare the 4 best routes (160–195+ km), cab fares, KSRTC bus timings, train gap, and afternoon speed boat plans at Finishing Point.",
+    "Munnar to Alleppey guide: compare 4 routes (160–195+ km), cab fares, KSRTC bus timings, train gap, and afternoon speed boat slots.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/munnar-to-alleppey-distance-route-guide",
   },

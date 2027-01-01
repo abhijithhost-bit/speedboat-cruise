@@ -459,10 +459,10 @@ export default function HowToReachAlleppeyFromMumbaiPage() {
             <p className="mb-4 text-sm font-bold uppercase tracking-widest text-gray-500">Continue planning</p>
             <div className="grid gap-4 sm:grid-cols-3">
               <Link
-                href="/blog/how-to-reach-alleppey-from-kochi"
+                href="/blog/how-to-reach-alleppey-from-chennai"
                 className="rounded-xl border border-gray-200 p-4 font-semibold text-gray-800 hover:border-emerald-400 hover:text-emerald-700"
               >
-                Kochi to Alleppey guide →
+                Chennai to Alleppey guide →
               </Link>
               <Link
                 href="/blog/evening-boat-ride-alleppey-backwaters"

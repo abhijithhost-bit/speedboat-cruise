@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Alleppey Speed Boat Routes Explained — Punnamada, Kainakary & Vembanad Lake",
+  title: "Alleppey Speed Boat Routes: Punnamada, Kainakary & Vembanad",
   description:
-    "Explore Alleppey speed boat routes: 1-hour village safari (30km), 30-min lake loop (15km), and 10-min thrill ride (7km). Detailed map itinerary, landmarks & canal guide.",
+    "Explore Alleppey speed boat routes: 1-hour village safari (30 km), 30-min lake loop (15 km), and 10-min thrill ride (7 km) with canal landmarks.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/alleppey-speed-boat-routes-guide",
   },
@@ -24,6 +24,13 @@ export const metadata: Metadata = {
         alt: "Speed boat cruising through Alleppey backwater routes",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alleppey Speed Boat Routes: Punnamada, Kainakary & Vembanad",
+    description:
+      "Explore Alleppey speed boat routes: 1-hour village safari (30 km), 30-min lake loop (15 km), and 10-min thrill ride (7 km).",
+    images: ["https://speedboatalleppey.com/alleppey_speedboat_routes.webp"],
   },
 };
 
@@ -87,6 +94,8 @@ export default function AlleppeySpeedBoatRoutesPage() {
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Alleppey speed boat route is best for first-time visitors?","acceptedAnswer":{"@type":"Answer","text":"The 1-hour Village Discovery route (30 km) is the most popular choice because it combines Punnamada Lake, the Nehru Trophy race track, narrow palm-lined Kainakary village canals, and open Vembanad Lake in a single loop."}},{"@type":"Question","name":"Where do all private speed boat routes start and finish?","acceptedAnswer":{"@type":"Answer","text":"Every private speed boat cruise departs from and returns to Finishing Point / Punnamada Jetty in Alappuzha, roughly 10–15 minutes from Alappuzha Railway Station (ALLP)."}},{"@type":"Question","name":"Can speed boats continue all the way to Kollam?","acceptedAnswer":{"@type":"Answer","text":"Private speed boat packages focus on the scenic Punnamada–Kainakary–Vembanad loop rather than the 8-hour inter-district run to Kollam. If you want the full southern ferry journey, see our Alleppey to Kollam backwater boat guide."}}]}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Alleppey Speed Boat Routes","item":"https://speedboatalleppey.com/blog/alleppey-speed-boat-routes-guide"}]}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -472,6 +481,21 @@ export default function AlleppeySpeedBoatRoutesPage() {
 
             {/* CTA Component */}
             <BookingCTA />
+
+            <div className="mt-10 mb-10">
+              <h2 className="text-2xl font-bold text-gray-900 mb-5">Frequently Asked Questions</h2>
+              <div className="space-y-4">
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50"><h3 className="font-bold text-gray-900 mb-2">Which Alleppey speed boat route is best for first-time visitors?</h3><p className="text-sm text-gray-600 leading-relaxed">The 1-hour Village Discovery route (30 km) is the most popular choice because it combines Punnamada Lake, the Nehru Trophy race track, narrow palm-lined Kainakary village canals, and open Vembanad Lake in a single loop.</p></div>
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50"><h3 className="font-bold text-gray-900 mb-2">Where do all private speed boat routes start and finish?</h3><p className="text-sm text-gray-600 leading-relaxed">Every private speed boat cruise departs from and returns to Finishing Point / Punnamada Jetty in Alappuzha, roughly 10–15 minutes from Alappuzha Railway Station (ALLP).</p></div>
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50"><h3 className="font-bold text-gray-900 mb-2">Can speed boats continue all the way to Kollam?</h3><p className="text-sm text-gray-600 leading-relaxed">Private speed boat packages focus on the scenic Punnamada–Kainakary–Vembanad loop rather than the 8-hour inter-district run to Kollam. If you want the full southern ferry journey, see our Alleppey to Kollam backwater boat guide.</p></div>
+              </div>
+              <p className="mt-4 text-sm text-gray-600">
+                Interested in the longer southern ferry route instead? Read our{" "}
+                <Link href="/blog/alleppey-to-kollam-backwater-boat-guide" className="text-emerald-700 font-semibold underline">
+                  Alleppey to Kollam backwater boat guide
+                </Link>.
+              </p>
+            </div>
 
             {/* Internal Links / Related Articles */}
             <div className="mt-12 pt-8 border-t border-gray-200">

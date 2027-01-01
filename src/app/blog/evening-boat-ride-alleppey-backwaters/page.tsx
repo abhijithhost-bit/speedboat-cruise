@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Evening Boat Ride in Alleppey Backwaters: Sunset Experience, Timings & Tips",
+  title: "Evening Boat Ride in Alleppey: Sunset Timings & Tips",
   description:
-    "Experience an enchanting evening boat ride in Alleppey backwaters. Discover golden hour timings, Vembanad Lake sunset views, dusk safety tips, and speed boat packages.",
+    "Plan an evening boat ride in Alleppey backwaters: golden hour sunset timings, Vembanad Lake views, dusk safety rules, and speed boat options.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/evening-boat-ride-alleppey-backwaters",
   },
@@ -143,6 +143,7 @@ export default function EveningBoatRideAlleppeyPage() {
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Evening Boat Ride in Alleppey","item":"https://speedboatalleppey.com/blog/evening-boat-ride-alleppey-backwaters"}]}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingJsonLd) }}

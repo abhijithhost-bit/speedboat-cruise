@@ -11,6 +11,19 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://speedboatalleppey.com/cancellation-and-refund",
   },
+  openGraph: {
+    title: "Cancellation & Refund Policy | Speed Boat Cruise Alleppey",
+    description:
+      "Free 24-hour cancellations, weather rescheduling, no-show rules, and refund timelines for Alleppey speed boat rides.",
+    url: "https://speedboatalleppey.com/cancellation-and-refund",
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cancellation & Refund Policy | Speed Boat Cruise Alleppey",
+    description: "Free 24h cancellation, weather rescheduling, and refund policy for Alleppey speed boat bookings.",
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
+  },
   robots: {
     index: true,
     follow: true,

@@ -6,9 +6,9 @@ import { PRIMARY_PHONE, getWhatsAppUrl } from "@/lib/contact";
 import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 export const metadata: Metadata = {
-  title: "About Us | Speed Boat Cruise Alleppey — Kerala's #1 Private Backwater Tour",
+  title: "About Us | Speed Boat Cruise Alleppey",
   description:
-    "Meet the team behind Speed Boat Cruise Alleppey. Learn our story, our commitment to safety, and why we're Kerala's most trusted private speed boat operator on the Alleppey backwaters.",
+    "Meet the local team behind Speed Boat Cruise Alleppey—licensed pilots, certified safety gear, and trusted private backwater rides on Punnamada Lake.",
   alternates: {
     canonical: "https://speedboatalleppey.com/about",
   },
@@ -17,6 +17,12 @@ export const metadata: Metadata = {
     description: `Meet the local experts behind Alleppey's #1 rated private speed boat experience. Certified pilots, eco-friendly engines, ${GOOGLE_REVIEWS.countLabel} five-star reviews.`,
     url: "https://speedboatalleppey.com/about",
     images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Us | Speed Boat Cruise Alleppey",
+    description: `Licensed pilots and private backwater speed boat tours in Alleppey. Rated 5★ with ${GOOGLE_REVIEWS.countLabel} Google reviews.`,
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
   },
 };
 

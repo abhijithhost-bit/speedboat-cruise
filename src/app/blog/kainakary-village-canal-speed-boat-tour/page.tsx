@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Kainakary Village Backwater Guide: Canals, Paddy Fields & Speed Boat Tour (2026)",
+  title: "Kainakary Village Canal Speed Boat Tour Guide (2026)",
   description:
-    "Explore Kainakary village in Alleppey backwaters by speed boat. Discover narrow palm canals, below-sea-level paddy fields, duck farms, route timings, and 1-hour cruise packages.",
+    "Explore Kainakary village in Alleppey by speed boat: narrow palm canals, below-sea-level paddy fields, duck farms, timings, and 1-hour routes.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/kainakary-village-canal-speed-boat-tour",
   },
@@ -220,6 +220,7 @@ export default function KainakaryVillageSpeedBoatGuidePage() {
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Kainakary Village Speed Boat Tour","item":"https://speedboatalleppey.com/blog/kainakary-village-canal-speed-boat-tour"}]}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingJsonLd) }}

@@ -8,9 +8,9 @@ const pageUrl = "https://speedboatalleppey.com/blog/nehru-trophy-boat-race-allep
 const imageUrl = "https://speedboatalleppey.com/blog/nehru-trophy-boat-race-alleppey-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Nehru Trophy Boat Race Alleppey: Dates, Tickets & Guide (2026–2027)",
+  title: "Nehru Trophy Boat Race Alleppey Guide (2026–2027)",
   description:
-    "Planning for the Nehru Trophy Boat Race in Alleppey? Get Punnamada Lake race dates, ticket pavilion prices, snake boat (Chundan Vallam) categories, and race-day tips.",
+    "Nehru Trophy Boat Race in Alleppey: Punnamada Lake dates, ticket pavilion prices, Chundan Vallam snake boat categories, and race-day tips.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Nehru Trophy Boat Race Alleppey: Dates, Tickets & Guide (2026–2027)",

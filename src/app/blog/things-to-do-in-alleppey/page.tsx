@@ -6,15 +6,21 @@ import { getWhatsAppUrl } from "@/lib/contact";
 import { GOOGLE_REVIEWS } from "@/lib/reviews";
 
 export const metadata: Metadata = {
-  title: "10 Best Things to Do in Alleppey (2026) | Speed Boat Cruise Alleppey",
+  title: "10 Best Things to Do in Alleppey (2026 Local Guide)",
   description:
-    "Planning a trip to Alleppey? Discover the 10 best things to do in Alappuzha — from speed boat rides and houseboat stays to temple visits and backwater kayaking. Local guide for 2026.",
+    "Discover the 10 best things to do in Alleppey (Alappuzha) in 2026—speed boat rides, houseboats, temples, kayaking, beaches, and local food.",
   alternates: { canonical: "https://speedboatalleppey.com/blog/things-to-do-in-alleppey" },
   openGraph: {
     title: "10 Best Things to Do in Alleppey (2026)",
     description: "Local guide to the best experiences in Alappuzha — from speed boat rides to houseboat stays.",
     url: "https://speedboatalleppey.com/blog/things-to-do-in-alleppey",
-    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
+    images: [{ url: "https://speedboatalleppey.com/blog/things-to-do-in-alleppey.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "10 Best Things to Do in Alleppey (2026 Local Guide)",
+    description: "Discover the 10 best things to do in Alappuzha in 2026: speed boat rides, houseboats, kayaking, and local food.",
+    images: ["https://speedboatalleppey.com/blog/things-to-do-in-alleppey.webp"],
   },
 };
 
@@ -37,6 +43,7 @@ const BookingCTA = () => (
 export default function ThingsToDo() {
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","description":"Discover the 10 best things to do in Alleppey (Alappuzha) in 2026—speed boat rides, houseboats, temples, kayaking, beaches, and local food.","headline":"10 Best Things to Do in Alleppey","image":"https://speedboatalleppey.com/blog/things-to-do-in-alleppey.webp","datePublished":"2026-09-01","dateModified":"2026-09-01","author":{"@type":"Organization","name":"Speed Boat Cruise Alleppey","url":"https://speedboatalleppey.com"},"publisher":{"@type":"Organization","name":"Speed Boat Cruise Alleppey","logo":{"@type":"ImageObject","url":"https://speedboatalleppey.com/logo.webp"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://speedboatalleppey.com/blog/things-to-do-in-alleppey"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"10 Best Things to Do in Alleppey","item":"https://speedboatalleppey.com/blog/things-to-do-in-alleppey"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many days do I need in Alleppey?","acceptedAnswer":{"@type":"Answer","text":"Most visitors spend 2–3 days in Alleppey. One day for a backwater experience (speed boat + houseboat), one day to explore the town and surroundings, and one day for day trips to nearby spots like Kuttanad or Kumarakom."}},{"@type":"Question","name":"Is Alleppey worth visiting?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. Alleppey is one of India's most unique destinations — there is literally nowhere else in the country quite like it. The combination of the backwaters, village life, Kerala cuisine, and the boat culture make it a deeply memorable place."}},{"@type":"Question","name":"What is the best way to see the Alleppey backwaters?","acceptedAnswer":{"@type":"Answer","text":"For speed and coverage, a private speed boat is the best. For a slow, immersive experience, a houseboat overnight stay is unbeatable. Many visitors do both — a morning speed boat ride and an evening/night on a houseboat."}}]}]}) }} />
       <header className="bg-gradient-to-br from-gray-900 via-emerald-950 to-gray-900 text-white pt-20 pb-16 sm:pt-28 sm:pb-20 relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
           <div className="absolute top-0 right-0 w-96 h-96 bg-emerald-400 rounded-full blur-[120px]" />
@@ -72,7 +79,7 @@ export default function ThingsToDo() {
           <div className="max-w-3xl mx-auto">
 
             <div className="relative aspect-[16/9] rounded-2xl overflow-hidden mb-10 shadow-md">
-              <Image src="/hero-poster.webp" alt="Speed boat ride in Alleppey — one of the best things to do in Kerala" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" priority />
+              <Image src="/blog/things-to-do-in-alleppey.webp" alt="Golden-hour view of Alleppey backwaters meeting Vembanad Lake with a traditional thatched houseboat and a private white speed boat" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" priority />
             </div>
 
             <div className="prose prose-gray max-w-none prose-headings:font-bold prose-headings:text-gray-900 prose-a:text-emerald-600 prose-strong:text-gray-900">

@@ -5,12 +5,12 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 const pageUrl = "https://speedboatalleppey.com/blog/thekkady-to-alleppey-distance-route-guide";
-const imageUrl = "https://speedboatalleppey.com/blog/thekkady-to-alleppey-distance-route-guide.jpg";
+const imageUrl = "https://speedboatalleppey.com/blog/thekkady-to-alleppey-distance-route-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Thekkady to Alleppey: Distance, Route, Cab & Bus Guide (2026–2027)",
+  title: "Thekkady to Alleppey: Route, Cab & Bus (2026–2027)",
   description:
-    "Travelling from Thekkady (Kumily) to Alleppey? Compare distance (140–150 km), NH 183 KK Road & AC Road routes, cab fares, KSRTC buses, and afternoon speed boat slots.",
+    "Thekkady (Kumily) to Alleppey (140–150 km): compare NH 183 KK Road & AC Road routes, cab fares, KSRTC buses, and afternoon speed boat slots.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Thekkady to Alleppey: Distance, Best Route, Cab & Bus Guide (2026–2027)",
@@ -195,7 +195,7 @@ export default function ThekkadyToAlleppeyRouteGuidePage() {
         <div className="container mx-auto max-w-4xl px-4 sm:px-6">
           <figure className="mb-12 overflow-hidden rounded-3xl bg-gray-100 shadow-xl">
             <Image
-              src="/blog/thekkady-to-alleppey-distance-route-guide.jpg"
+              src="/blog/thekkady-to-alleppey-distance-route-guide.webp"
               alt="Private white speed boat gliding across calm emerald-green Alleppey backwater canals lined with coconut palms in warm afternoon light with misty Western Ghats hills on the horizon"
               width={1344}
               height={756}

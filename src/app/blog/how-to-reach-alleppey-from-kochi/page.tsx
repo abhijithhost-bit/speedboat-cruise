@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "How to Reach Alleppey from Kochi — Distance, Cab Fare & Best Route (2026)",
+  title: "Kochi to Alleppey: Distance, Cab Fare & Route (2026)",
   description:
-    "Traveling from Kochi (Ernakulam) or Cochin Airport to Alleppey? Get exact distance (83 km), travel time, taxi cost, and step-by-step directions for the fastest, most scenic route to Kerala's backwater capital.",
+    "Driving from Kochi or Cochin Airport (COK) to Alleppey? Get the 83 km distance, travel time, 2026 taxi fares, and scenic NH66 directions.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/how-to-reach-alleppey-from-kochi",
   },
@@ -154,6 +154,7 @@ export default function HowToReachAlleppeyFromKochiPage() {
 
   return (
     <main className="min-h-screen bg-white text-gray-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://speedboatalleppey.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://speedboatalleppey.com/blog"},{"@type":"ListItem","position":3,"name":"Kochi to Alleppey Route Guide","item":"https://speedboatalleppey.com/blog/how-to-reach-alleppey-from-kochi"}]}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingJsonLd) }}
@@ -555,7 +556,12 @@ export default function HowToReachAlleppeyFromKochiPage() {
           </h2>
           <p className="text-gray-300 mb-8 leading-relaxed">
             A private 7-seater speed boat gets you deep into Punnamada Lake, Kainakary village canals, and
-            the open Vembanad Lake — all in 30 to 60 minutes. No crowds, no shared tours.
+            the open Vembanad Lake — all in 30 to 60 minutes. No crowds, no shared tours. Coming from the hills instead?
+            See our{" "}
+            <Link href="/blog/thekkady-to-alleppey-distance-route-guide" className="text-emerald-300 underline font-semibold">
+              Thekkady to Alleppey route guide
+            </Link>
+            .
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a

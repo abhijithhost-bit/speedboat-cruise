@@ -10,11 +10,72 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/alleppey-speed-boat-cost-price-guide-2026",
   },
+  openGraph: {
+    title: "Alleppey Speed Boat Cost & Price Guide 2026",
+    description: "Exact 2026 Alleppey speed boat prices, private packages, and tips to avoid hidden tout fees.",
+    url: "https://speedboatalleppey.com/blog/alleppey-speed-boat-cost-price-guide-2026",
+    type: "article",
+    publishedTime: "2026-10-01T00:00:00+05:30",
+    modifiedTime: "2026-10-01T00:00:00+05:30",
+    images: [{ url: "https://speedboatalleppey.com/alleppey_cost_guide.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alleppey Speed Boat Cost & Price Guide 2026",
+    description: "Exact 2026 Alleppey speed boat prices, private packages, and tips to avoid hidden tout fees.",
+    images: ["https://speedboatalleppey.com/alleppey_cost_guide.webp"],
+  },
 };
 
 export default function BlogPost() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        headline: "Alleppey Speed Boat Cost & Price Guide 2026",
+        description: metadata.description,
+        image: "https://speedboatalleppey.com/alleppey_cost_guide.webp",
+        datePublished: "2026-10-01",
+        dateModified: "2026-10-01",
+        author: { "@type": "Organization", name: "Speed Boat Cruise Alleppey", url: "https://speedboatalleppey.com" },
+        publisher: { "@type": "Organization", name: "Speed Boat Cruise Alleppey", logo: { "@type": "ImageObject", url: "https://speedboatalleppey.com/logo.webp" } },
+        mainEntityOfPage: { "@type": "WebPage", "@id": "https://speedboatalleppey.com/blog/alleppey-speed-boat-cost-price-guide-2026" },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://speedboatalleppey.com" },
+          { "@type": "ListItem", position: 2, name: "Blog", item: "https://speedboatalleppey.com/blog" },
+          { "@type": "ListItem", position: 3, name: "Alleppey Speed Boat Cost & Price Guide 2026", item: "https://speedboatalleppey.com/blog/alleppey-speed-boat-cost-price-guide-2026" },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Are there any hidden fees?",
+            acceptedAnswer: { "@type": "Answer", text: "With reputable operators, what you see is what you pay. However, if you book through middle-men or street touts, they often add a hidden commission to the boat operator's base rate. Booking directly online ensures zero hidden fees." },
+          },
+          {
+            "@type": "Question",
+            name: "Is it cheaper to book locally upon arrival?",
+            acceptedAnswer: { "@type": "Answer", text: "No. Because our rates—and specifically the 10-minute ride rates—are standardized and fixed, you won't find seasonal discounts or cheaper rates by haggling at the dock. Booking online simply secures your boat and saves you from wasting time waiting at the crowded docks." },
+          },
+          {
+            "@type": "Question",
+            name: "Do I need to pay extra for life jackets?",
+            acceptedAnswer: { "@type": "Answer", text: "No! High-quality life jackets should always be included in the price. Your safety is paramount, and charging extra for essential safety gear is a major red flag." },
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <main className="min-h-screen bg-white text-gray-900 pb-20">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* Hero Header */}
       <header className="bg-gray-900 text-white pt-24 pb-16 sm:pt-32 sm:pb-24 px-4 sm:px-6 relative">
         <div className="absolute inset-0 overflow-hidden">

@@ -8,9 +8,9 @@ const pageUrl = "https://speedboatalleppey.com/blog/where-to-stay-in-alleppey-gu
 const imageUrl = "https://speedboatalleppey.com/blog/where-to-stay-in-alleppey-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Where to Stay in Alleppey: Best Areas & Homestays (2026–2027)",
+  title: "Where to Stay in Alleppey: Best Areas (2026–2027)",
   description:
-    "Wondering where to stay in Alleppey? Compare Punnamada, Finishing Point, Kainakary, Alappuzha Beach, and Marari Beach—plus homestays vs backwater resorts and 2026–2027 rates.",
+    "Where to stay in Alleppey: compare Punnamada, Finishing Point, Kainakary, Alappuzha Beach & Marari—homestays vs resorts and 2026–2027 rates.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Where to Stay in Alleppey: Best Areas, Backwater Resorts & Homestays (2026–2027)",

@@ -8,9 +8,9 @@ const pageUrl = "https://speedboatalleppey.com/blog/alleppey-to-varkala-distance
 const imageUrl = "https://speedboatalleppey.com/blog/alleppey-to-varkala-distance-route-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Alleppey to Varkala: Distance, Train, Cab & Best Route (2026–2027)",
+  title: "Alleppey to Varkala Route, Train & Cab (2026–2027)",
   description:
-    "Travelling from Alleppey to Varkala? Compare distance (115–125 km), Alappuzha (ALLP) to Varkala Sivagiri (VAK) trains, NH66 cab fares, KSRTC buses, and morning speed boat plans.",
+    "Alleppey to Varkala guide (115–125 km): ALLP to VAK trains, NH66 cab fares, KSRTC buses, and morning speed boat plans before heading south.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Alleppey to Varkala: Distance, Train, Cab & Best Route (2026–2027)",

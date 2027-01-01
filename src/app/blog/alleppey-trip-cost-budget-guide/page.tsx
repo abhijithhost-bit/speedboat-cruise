@@ -10,7 +10,7 @@ const imageAlt =
   "Morning sunlight over Alleppey backwaters with a Kerala lakeside homestay, a moored traditional houseboat, and a white private speed boat on calm emerald water";
 
 export const metadata: Metadata = {
-  title: "Alleppey Trip Cost & Budget Guide (2026–2027): Real Breakdown",
+  title: "Alleppey Trip Cost & Budget Guide (2026–2027)",
   description:
     "Planning an Alleppey trip budget for 2026–2027? Compare real 1-day, 2-day & 3-day costs for solo, couples & families—stays, boats, food & local transport.",
   alternates: { canonical: pageUrl },

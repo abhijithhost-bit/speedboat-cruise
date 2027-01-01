@@ -10,7 +10,7 @@ const PACKAGES = [
     badge: "Most Popular",
     highlight: true,
     urgency: "Full backwater immersion & scenic villages",
-    features: ["Alleppey Terminals", "Boat Race Track", "Village Canals", "Kayinakary Photo Point", "Vembanad Lake Views"],
+    features: ["Alleppey Terminals", "Boat Race Track", "Village Canals", "Kainakary Photo Point", "Vembanad Lake Views"],
     distance: "30 km coverage",
     color: "from-emerald-400 to-teal-500",
     textColor: "text-emerald-600",

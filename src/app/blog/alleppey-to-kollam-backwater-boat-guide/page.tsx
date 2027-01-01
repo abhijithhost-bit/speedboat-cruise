@@ -5,12 +5,12 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 const pageUrl = "https://speedboatalleppey.com/blog/alleppey-to-kollam-backwater-boat-guide";
-const imageUrl = "https://speedboatalleppey.com/blog/alleppey-to-kollam-backwater-boat-guide.jpg";
+const imageUrl = "https://speedboatalleppey.com/blog/alleppey-to-kollam-backwater-boat-guide.webp";
 
 export const metadata: Metadata = {
-  title: "Alleppey to Kollam Boat & Ferry Guide: Timings & Price (2026–2027)",
+  title: "Alleppey to Kollam Boat & Ferry Guide (2026–2027)",
   description:
-    "Planning the Alleppey to Kollam backwater boat? Check 2026–2027 KSWTD & DTPC ferry timings (10:30 AM), ticket prices, 8-hour route stops, and faster speed boat + train options.",
+    "Alleppey to Kollam backwater boat guide: 2026–2027 KSWTD/DTPC ferry timings (10:30 AM), ticket fares, 8-hour route stops, and faster options.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Alleppey to Kollam Backwater Boat & Ferry Guide: Timings, Price & Route (2026–2027)",
@@ -187,7 +187,7 @@ export default function AlleppeyToKollamBackwaterBoatGuidePage() {
         <div className="container mx-auto max-w-4xl px-4 sm:px-6">
           <figure className="mb-12 overflow-hidden rounded-3xl bg-gray-100 shadow-xl">
             <Image
-              src="/blog/alleppey-to-kollam-backwater-boat-guide.jpg"
+              src="/blog/alleppey-to-kollam-backwater-boat-guide.webp"
               alt="Private white speed boat gliding across calm emerald-green Alleppey backwater canals with a traditional passenger ferry cruising ahead in golden morning light"
               width={1344}
               height={756}

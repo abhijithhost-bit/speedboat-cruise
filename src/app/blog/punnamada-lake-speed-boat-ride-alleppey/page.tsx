@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Punnamada Lake Speed Boat Ride: Race Track History, Packages & Timings (2026)",
+  title: "Punnamada Lake Speed Boat Ride: Timings & Rates (2026)",
   description:
-    "Experience Alleppey's famous Punnamada Lake by speed boat. Cruise the historic 1.4 km Nehru Trophy race track, enjoy 10-minute quick thrill sprints from Finishing Point, and get 2026 rates.",
+    "Cruise Punnamada Lake's 1.4 km Nehru Trophy race track by speed boat. 10-min thrill rides from Finishing Point, timings, and 2026 rates.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/punnamada-lake-speed-boat-ride-alleppey",
   },

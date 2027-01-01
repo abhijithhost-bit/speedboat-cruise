@@ -5,9 +5,9 @@ import SubpageFooter from "@/components/SubpageFooter";
 import { getWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Alleppey vs Kumarakom: Which Backwater Destination Is Better?",
+  title: "Alleppey vs Kumarakom: Which Backwaters Are Better?",
   description:
-    "Alleppey vs Kumarakom — which Kerala backwater destination is better for boat rides, narrow canals, budgets & day trips? Compare scenery, speed boats, costs & travel times.",
+    "Alleppey vs Kumarakom compared: narrow village canals vs open Vembanad Lake resorts, boat rates, budgets, Kochi access, and day-trip value.",
   alternates: {
     canonical: "https://speedboatalleppey.com/blog/alleppey-vs-kumarakom",
   },

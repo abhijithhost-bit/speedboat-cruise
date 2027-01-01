@@ -11,6 +11,19 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://speedboatalleppey.com/terms-and-conditions",
   },
+  openGraph: {
+    title: "Terms & Conditions | Speed Boat Cruise Alleppey",
+    description:
+      "Booking terms, safety guidelines, and liability rules for private speed boat rides in Alleppey, Kerala.",
+    url: "https://speedboatalleppey.com/terms-and-conditions",
+    images: [{ url: "https://speedboatalleppey.com/hero-poster.webp", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms & Conditions | Speed Boat Cruise Alleppey",
+    description: "Booking terms and safety rules for Speed Boat Cruise Alleppey rides.",
+    images: ["https://speedboatalleppey.com/hero-poster.webp"],
+  },
   robots: {
     index: true,
     follow: true,

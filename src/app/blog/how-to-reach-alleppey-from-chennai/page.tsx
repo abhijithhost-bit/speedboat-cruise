@@ -420,7 +420,9 @@ export default function HowToReachAlleppeyFromChennaiPage() {
                 before houseboat check-in &amp; after checkout guide
               </Link>
               , plan your schedule with our{" "}
-              <Link href="/blog/alleppey-1-day-trip-itinerary">Alleppey 1-day trip itinerary</Link>, or check exact
+              <Link href="/blog/alleppey-1-day-trip-itinerary">Alleppey 1-day trip itinerary</Link>, compare routes in our{" "}
+              <Link href="/blog/how-to-reach-alleppey-from-bangalore">Bangalore to Alleppey</Link> and{" "}
+              <Link href="/blog/how-to-reach-alleppey-from-mumbai">Mumbai to Alleppey</Link> guides, or check exact
               broker-free rates in our{" "}
               <Link href="/blog/alleppey-speed-boat-cost-price-guide-2026">
                 Alleppey speed boat price guide

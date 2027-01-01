@@ -10,7 +10,7 @@ const imageAlt =
   "Classic Kerala SWTD public passenger ferry gliding across calm emerald-green Alleppey Kuttanad backwaters lined with coconut palms in golden morning light";
 
 export const metadata: Metadata = {
-  title: "Alleppey Public Ferry Guide (2026–2027): SWTD Timings & Fares",
+  title: "Alleppey Public Ferry Guide (2026–2027): Timings & Fares",
   description:
     "Alleppey SWTD government public ferry guide: Alappuzha to Kottayam, Nedumudy, Kainakary & Changanassery timings, fares, jetty tips & boat comparison.",
   alternates: { canonical: pageUrl },
