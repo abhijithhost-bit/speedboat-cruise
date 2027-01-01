@@ -80,10 +80,10 @@ export default function BackgroundCarousel({
   return (
     <div className="absolute inset-0 bg-black">
 
-      {/* LCP Poster Image — stays ON TOP until video is actively playing moving frames */}
+      {/* LCP Poster Image — stays ON TOP of video until actively playing */}
       {posterSrc && mode === "video" && (
         <div
-          className={`absolute inset-0 z-10 transition-opacity duration-700 ${videoReady ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
+          className={`absolute inset-0 z-[2] transition-opacity duration-700 ${videoReady ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
         >
           <Image
             src={posterSrc}
@@ -99,7 +99,7 @@ export default function BackgroundCarousel({
 
       {/* Video Mode */}
       {mode === "video" && loadVideos && activeVideos.length > 0 && (
-        <>
+        <div id="hero-video-layer" className="contents">
           {activeVideos.map((video, i) => (
             <div
               key={video.playbackId + i}
@@ -132,12 +132,49 @@ export default function BackgroundCarousel({
             </div>
           ))}
 
-          {/* Mute Toggle Button */}
-          <div className="absolute bottom-36 md:bottom-28 right-5 md:right-8 z-30 animate-fade-in pointer-events-auto">
+          {/* Mute Toggle Button — clear of hero CTAs & Navbar, z-30 above z-10 hero text */}
+          <div className="absolute top-20 right-4 sm:top-24 sm:right-6 md:top-auto md:bottom-28 md:right-8 z-30 animate-fade-in pointer-events-auto">
             <button
-              onClick={() => setIsMuted(!isMuted)}
-              className="p-3 rounded-full bg-black/40 hover:bg-black/60 text-white backdrop-blur-md border border-white/20 transition-all hover:scale-105 hover:border-emerald-500/50 group"
+              type="button"
+              onClick={() => {
+                const nextMuted = !isMuted;
+                setIsMuted(nextMuted);
+                // Toggle muted synchronously inside the user-gesture handler for iOS Safari/WKWebView
+                const layer = document.getElementById("hero-video-layer");
+                if (layer) {
+                  layer.querySelectorAll("video").forEach((vid) => {
+                    vid.muted = nextMuted;
+                    vid.defaultMuted = nextMuted;
+                    if (nextMuted) vid.setAttribute("muted", "");
+                    else {
+                      vid.removeAttribute("muted");
+                      vid.volume = 1;
+                    }
+                    if (!nextMuted && vid.paused) vid.play().catch(() => {});
+                  });
+                  layer.querySelectorAll("mux-player").forEach((mp) => {
+                    const el = mp as HTMLMediaElement & { shadowRoot?: ShadowRoot | null };
+                    el.muted = nextMuted;
+                    if (nextMuted) el.setAttribute("muted", "");
+                    else el.removeAttribute("muted");
+                    const inner =
+                      (el.shadowRoot?.querySelector("mux-video")?.shadowRoot?.querySelector("video") as HTMLVideoElement | null) ??
+                      (el.shadowRoot?.querySelector("video") as HTMLVideoElement | null);
+                    if (inner) {
+                      inner.muted = nextMuted;
+                      inner.defaultMuted = nextMuted;
+                      if (!nextMuted) {
+                        inner.removeAttribute("muted");
+                        inner.volume = 1;
+                        if (inner.paused) inner.play().catch(() => {});
+                      }
+                    }
+                  });
+                }
+              }}
+              className="p-3 rounded-full bg-black/55 hover:bg-black/75 active:scale-95 text-white backdrop-blur-md border border-white/25 shadow-lg transition-all hover:scale-105 hover:border-emerald-400/60 min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-label={isMuted ? "Unmute video" : "Mute video"}
+              aria-pressed={!isMuted}
             >
               {isMuted ? (
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -153,7 +190,7 @@ export default function BackgroundCarousel({
               )}
             </button>
           </div>
-        </>
+        </div>
       )}
 
       {/* Image Mode */}
@@ -180,7 +217,7 @@ export default function BackgroundCarousel({
       {/* Overlay */}
       {overlay && (
         <div
-          className="absolute inset-0 z-20 pointer-events-none"
+          className="absolute inset-0 z-[5] pointer-events-none"
           style={{
             backgroundColor: `rgba(0, 0, 0, ${overlayOpacity})`,
           }}

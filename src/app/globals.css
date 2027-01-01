@@ -30,10 +30,10 @@
   .hero-gradient {
     background: linear-gradient(
       to top,
-      rgba(0, 0, 0, 0.78) 0%,
-      rgba(0, 0, 0, 0.32) 38%,
-      rgba(0, 0, 0, 0.1) 68%,
-      rgba(0, 0, 0, 0.42) 100%
+      rgba(0, 0, 0, 0.82) 0%,
+      rgba(0, 0, 0, 0.36) 38%,
+      rgba(0, 0, 0, 0.12) 66%,
+      rgba(0, 0, 0, 0.62) 100%
     );
   }
 

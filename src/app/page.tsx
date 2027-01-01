@@ -53,9 +53,9 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative min-h-[92vh] sm:min-h-screen flex items-end justify-center overflow-hidden">
         <Navbar />
-        <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0">
           <BackgroundCarousel videos={videoData} posterSrc="/hero-poster.webp" overlay={false} />
-          <div className="absolute inset-0 hero-gradient pointer-events-none" />
+          <div className="absolute inset-0 z-[5] hero-gradient pointer-events-none" />
         </div>
 
         <div className="container mx-auto px-4 sm:px-6 relative z-10 pt-28 pb-16 sm:pt-36 sm:pb-32 md:pb-36 pointer-events-none">
