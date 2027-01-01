@@ -5,17 +5,18 @@ import { useState } from 'react';
 const faqData = [
     {
         question: "How do I book a speed boat in Alleppey, and what is the cancellation policy?",
-        plainAnswer: "Booking is easy! You can check availability and book directly through our website form or WhatsApp. We offer a 100% Full Refund if you cancel at least 24 hours before your trip. If we have to cancel due to bad weather or safety reasons, you will receive an immediate full refund.",
+        plainAnswer: "Booking is easy! Message us on WhatsApp or use our website booking form. A 25% advance confirms and locks your preferred time slot (balance paid at the dock via UPI or cash). Walk-ins without an advance are welcome, subject to boat availability at that time. You get a 100% full refund if you cancel at least 24 hours before your trip, or an immediate full refund if we cancel due to bad weather or safety reasons.",
         answer: (
             <div className="space-y-4">
-                <p><strong>Booking is easy!</strong> You can check availability and book directly through our website form or WhatsApp.</p>
+                <p><strong>Booking is easy!</strong> Check availability through our website booking form or WhatsApp. A <strong>25% advance</strong> confirms and locks your preferred slot (pay the remaining balance at the dock via UPI or cash).</p>
+                <p className="text-sm text-gray-600">Prefer not to pay an advance? <strong>Walk-ins are welcome</strong>—we&apos;ll gladly take you out if a boat is free at that time, though we can&apos;t guarantee slot availability without a booking.</p>
                 <div>
-                    <p className="font-semibold text-emerald-600 mb-1">Cancellation:</p>
+                    <p className="font-semibold text-emerald-700 mb-1">Cancellation:</p>
                     <p>We understand plans change. You get a <strong>100% Full Refund</strong> if you cancel at least 24 hours before your trip.</p>
                 </div>
                 <div>
-                    <p className="font-semibold text-emerald-600 mb-1">In our side:</p>
-                    <p> The rare case we have to cancel due to bad weather or safety reasons, you will receive an immediate full refund.</p>
+                    <p className="font-semibold text-emerald-700 mb-1">On our side:</p>
+                    <p>In the rare case we have to cancel due to bad weather or safety reasons, you will receive an immediate full refund.</p>
                 </div>
             </div>
         )

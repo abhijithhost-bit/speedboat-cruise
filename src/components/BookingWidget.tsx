@@ -479,8 +479,10 @@ export default function BookingWidget() {
                 </svg>
                 Book via WhatsApp
               </a>
-              <p className="text-[11px] text-center text-gray-500 -mt-2">
-                Pay at dock (UPI / Cash) · No advance needed · Free 24h cancellation
+              <p className="text-[11px] text-center text-gray-600 -mt-2 leading-relaxed">
+                <strong>25% advance</strong> locks your slot (balance at dock via UPI / Cash) · Free 24h cancellation.
+                <br />
+                Walk-ins welcome without advance (subject to availability).
               </p>
             </div>
           </div>

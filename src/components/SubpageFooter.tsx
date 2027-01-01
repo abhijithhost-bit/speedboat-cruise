@@ -40,7 +40,7 @@ export default function SubpageFooter({ className = "" }: SubpageFooterProps) {
         <div className="bg-white/95 backdrop-blur-xl border border-gray-200/80 shadow-[0_8px_32px_rgba(0,0,0,0.14)] rounded-2xl p-2.5 flex items-center justify-between gap-2.5">
           <div className="pl-1.5 flex-1 min-w-0">
             <p className="text-[12.5px] font-bold text-gray-900 leading-tight truncate">Private Speed Boat</p>
-            <p className="text-[10.5px] text-emerald-700 font-medium truncate">From ₹1,300 · Pay at dock</p>
+            <p className="text-[10.5px] text-emerald-700 font-medium truncate">From ₹1,300 · Free 24h cancel</p>
           </div>
           <Link
             href="/#booking-widget"

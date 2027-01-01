@@ -65,7 +65,7 @@ export default function StickyBookingBar() {
         {/* Price anchor */}
         <div className="pl-2 flex-1 min-w-0">
           <p className="text-[13px] font-bold text-gray-900 leading-tight truncate">From ₹1,300 · Private Boat</p>
-          <p className="text-[10.5px] text-emerald-700 font-medium mt-0.5 truncate">Pay at dock · No broker fees</p>
+          <p className="text-[10.5px] text-emerald-700 font-medium mt-0.5 truncate">25% advance locks slot · Direct rate</p>
         </div>
 
         {/* Direct WhatsApp quick tap */}

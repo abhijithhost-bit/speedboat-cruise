@@ -74,7 +74,7 @@ const PathiramanalSpotlight = () => (
           <span className="text-emerald-500 font-bold">✔</span> Licensed local captain &amp; certified life jackets
         </div>
         <div className="flex items-center gap-2">
-          <span className="text-emerald-500 font-bold">✔</span> Pay at dock via UPI, GPay, PhonePe or Cash
+          <span className="text-emerald-500 font-bold">✔</span> 25% advance locks your slot (balance at dock via UPI/Cash)
         </div>
       </div>
 

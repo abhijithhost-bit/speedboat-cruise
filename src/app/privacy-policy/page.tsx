@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
 };
 
-const lastUpdated = "30 September 2026";
+const lastUpdated = "1 January 2027";
 const businessName = "Speed Boat Cruise Alleppey";
 const email = "abhijithabcd74@gmail.com";
 const siteUrl = "https://speedboatalleppey.com";
@@ -137,7 +137,7 @@ export default function PrivacyPolicyPage() {
                   Website Analytics
                 </h2>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  Our website uses <strong>Litlyx</strong>, a privacy-friendly analytics tool, to understand how visitors find and use our site. Litlyx collects anonymous data such as the number of visitors and which pages are viewed. It does <strong>not</strong> use cookies or track individual users. No personally identifiable information is collected through analytics.
+                  We do <strong>not</strong> currently use third-party tracking cookies or advertising analytics scripts on this website. If we introduce privacy-friendly analytics in the future, this policy will be updated accordingly.
                 </p>
               </div>
 

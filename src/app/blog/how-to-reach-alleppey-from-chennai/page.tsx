@@ -449,7 +449,7 @@ export default function HowToReachAlleppeyFromChennaiPage() {
             <p className="mt-4 max-w-2xl leading-relaxed text-emerald-50">
               Reach Finishing Point Jetty just 10–15 minutes after arriving at ALLP. Enjoy 100% private rides with zero
               broker markups: ₹1,300 min (10-min Quick Thrill, ₹400/person), ₹3,000 (30-min Lake Explorer, up to 3
-              guests), or ₹5,000 (1-hour Village Discovery, up to 3 guests). Pay at dock via UPI or cash.
+              guests), or ₹5,000 (1-hour Village Discovery, up to 3 guests). 25% advance reserves your slot (balance at dock via UPI or cash), or walk in subject to availability.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a

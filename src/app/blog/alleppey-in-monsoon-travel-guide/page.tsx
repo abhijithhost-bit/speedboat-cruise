@@ -434,8 +434,7 @@ export default function AlleppeyInMonsoonTravelGuidePage() {
             <p className="mt-4 max-w-2xl leading-relaxed text-emerald-50">
               Message us on WhatsApp for live Punnamada Lake weather checks before heading to Finishing Point Jetty.
               100% private boats with flat direct rates: ₹1,300 min (10-min Quick Thrill, ₹400/person), ₹3,000 (30-min
-              Lake Explorer, up to 3 guests), or ₹5,000 (1-hour Village Discovery, up to 3 guests). Pay at dock via UPI
-              or cash.
+              Lake Explorer, up to 3 guests), or ₹5,000 (1-hour Village Discovery, up to 3 guests). 25% advance reserves your slot (balance at dock via UPI or cash), or walk in subject to availability.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a

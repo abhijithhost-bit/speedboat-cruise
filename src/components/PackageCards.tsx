@@ -123,7 +123,7 @@ export default function PackageCards() {
                     </svg>
                     {pkg.distance}
                   </span>
-                  <span className="font-medium text-emerald-700">Pay at dock · Free cancel</span>
+                  <span className="font-medium text-emerald-700">25% advance locks slot</span>
                 </div>
               </div>
             </div>

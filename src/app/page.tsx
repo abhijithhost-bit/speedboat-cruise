@@ -110,7 +110,7 @@ export default function Home() {
               </a>
             </div>
             <p className="mt-3 text-[11px] sm:text-xs font-medium text-white/85 hero-text-shadow animate-slide-up" style={{ animationDelay: '0.35s' }}>
-              From ₹1,300 · 100% Private Boat · Pay at Dock (UPI / Cash) · Free 24h Cancel
+              From ₹1,300 · 100% Private Boat · 25% Advance Locks Slot · Free 24h Cancel
             </p>
           </div>
         </div>
