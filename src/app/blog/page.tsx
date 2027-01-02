@@ -26,6 +26,18 @@ export const metadata: Metadata = {
 
 export const posts = [
   {
+    slug: "how-to-reach-alleppey-from-hyderabad",
+    title: "How to Reach Alleppey from Hyderabad (2027): Best Routes",
+    excerpt:
+      "Plan Hyderabad to Alleppey (~1,100–1,245 km road): Sabari SF 20629 timings via Ernakulam/Kottayam, HYD–COK flights, AC buses, fares & jetty transfer tips.",
+    date: "January 2027",
+    readTime: "8 min read",
+    category: "Route Guide",
+    image: "/blog/how-to-reach-alleppey-from-hyderabad.webp",
+    imageAlt:
+      "Crisp late-afternoon golden light over emerald Punnamada Lake in Alleppey as a sleek white private speed boat approaches a palm-lined backwater jetty",
+  },
+  {
     slug: "alleppey-in-monsoon-travel-guide",
     title: "Alleppey in Monsoon (2027): Worth It, Boat Rules & Tips",
     excerpt:
